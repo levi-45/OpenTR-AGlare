@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <parameters>
+    <parameter name="ChoicelistButtonIcon" value="14,14,54,34" />
+    <parameter name="ChoicelistIcon" value="14,12,54,38" />
+    <parameter name="ChoicelistName" value="84,13,790,38" />
+    <parameter name="ChoicelistNameSingle" value="20,13,850,38" />
+    <parameter name="FileListIcon" value="16,5,40,40" />
+    <parameter name="FileListName" value="70,8,790,38" />
+  </parameters>
+  <screen name="HarddiskSelection" position="0,0" size="1920,1080" title="Select HDD" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <widget name="hddlist" position="36,98" size="890,880" itemHeight="50" textOffset="20,8" enableWrapAround="1" transparent="1" font="Regular; 30" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5tsel" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1"  itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" />
+      <panel name="pigscreen885" />
+  </screen>
+  <screen name="NetworkMountsMenu" title="Mounts Setup" position="fill" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="menulist" position="36,98" size="890,880" itemHeight="50" textOffset="20,8" enableWrapAround="1" transparent="1" font="Regular; 30" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5tsel" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1"  itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" />
+    <widget source="introduction" render="Label" position="1320,642" size="580,348" font="Regular; 26" valign="bottom" halign="left" backgroundColor="background" transparent="1" zPosition="44" />
+      <panel name="pigscreen885" />
+  </screen>
+  <screen name="TimeshiftState" position="510,30" size="900,120" zPosition="10" flags="wfNoBorder" backgroundColor="transparent">
+    <eLabel name="" position="0,0" size="900,120" backgroundColor="mcolor2t" cornerRadius="12" borderColor="mcolor4" borderWidth="2" zPosition="-1" />
+    <widget name="statusicon" position="24,18" size="32,32" alphatest="blend" pixmaps="icons/ico_mp_play.png,icons/ico_mp_pause.png,icons/ico_mp_stop.png,icons/ico_mp_forward.png,icons/ico_mp_rewind.png,icons/ico_mp_play.png" zPosition="5" transparent="1" />
+    <widget name="state" position="66,14" size="80,40" font="Regular;30" backgroundColor="mcolor2t" transparent="1" halign="left" valign="center" foregroundColor="gold" zPosition="5" />
+    <widget name="speed" position="150,14" size="90,40" backgroundColor="mcolor2t" font="Regular;30" foregroundColor="gold" halign="left" valign="center" transparent="1" zPosition="5" />
+    <widget source="session.RecordState" render="Pixmap" pixmap="main/rec1.png" position="246,16" size="36,36" alphatest="blend" zPosition="5">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="eventname" position="292,14" size="380,40" font="Regular;28" halign="left" valign="center" noWrap="1" foregroundColor="white" backgroundColor="mcolor2t" transparent="1" zPosition="5" />
+    <widget source="session.CurrentService" render="Label" position="682,14" size="194,40" font="Regular;30" halign="right" valign="center" transparent="1" backgroundColor="mcolor2t" foregroundColor="silver" zPosition="5">
+      <convert type="ServicePosition">Remaining</convert>
+    </widget>
+    <widget name="PTSSeekBack" position="24,66" size="852,12" zPosition="4" transparent="1" />
+    <widget source="session.CurrentService" render="Progress" position="24,66" size="852,12" backgroundColor="progbg" foregroundColor="mcolor5tsel" cornerRadius="6" zPosition="5">
+      <convert type="ServicePosition">Position</convert>
+    </widget>
+    <widget name="PTSSeekPointer" position="24,60" size="16,24" zPosition="6" transparent="1" />
+    <widget source="session.CurrentService" render="Label" position="24,84" size="220,30" font="Regular;24" halign="left" valign="center" transparent="1" backgroundColor="mcolor2t" foregroundColor="white" zPosition="5">
+      <convert type="ServicePosition">Position</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="656,84" size="220,30" font="Regular;24" halign="right" valign="center" transparent="1" backgroundColor="mcolor2t" foregroundColor="silver" zPosition="5">
+      <convert type="ServicePosition">Length</convert>
+    </widget>
+  </screen>
+  <screen name="UnhandledKey" position="50,50" size="68,69" title="UnhandledKey" zPosition="100" backgroundColor="transparent" flags="wfNoBorder">
+    <widget alphatest="blend" name="UnhandledKeyPixmap" pixmap="icons/unhandled_key.png" position="0,0" size="68,69" scale="1" zPosition="99" />
+  </screen>
+  <screen name="VIXBackupManager" position="fill" flags="wfNoBorder" backgroundColor="background">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="backupstatus" position="36,914" size="890,80" font="Regular;33" zPosition="5" foregroundColor="yellow" transparent="1" />
+    <widget name="lab1" position="36,100" halign="left" size="890,100" zPosition="1" font="Regular;33" valign="center" foregroundColor="yellow" transparent="1" backgroundColor="background" />
+    <widget name="list" position="36,220" size="890,675" itemHeight="45" font="Regular;30" transparent="1" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" textOffset="15,4" />
+    <eLabel name="" position="1658,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="VIXBackupManagerLogView" position="fill" flags="wfNoBorder">
+    <panel name="menutemp2" />
+    <widget name="list" position="36,122" size="1840,855" font="Regular;24" itemHeight="45" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" />
+  </screen>
+  <screen name="VIXDevicesPanel" position="fill" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget source="list" render="Listbox" position="36,98" size="890,720" transparent="1" itemHeight="120" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="14" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1">
+      <convert type="TemplatedMultiContent">
+				{"template": [
+MultiContentEntryText(pos = (100,7),size = (775,39),font=0,flags = RT_HALIGN_LEFT,text = 0),# index 0 is the name
+MultiContentEntryText(pos = (100,52),size = (775,57),font=1,flags = RT_HALIGN_LEFT,text = 1),# index 1 is the state
+MultiContentEntryPixmapAlphaTest(pos = (10,20),size = (80,80),png = 2,flags=BT_SCALE),# index 2 is the status pixmap
+					],
+				"fonts": [gFont("Regular",33),gFont("Regular",25)],
+				"itemHeight": 120
+				}
+	</convert>
+    </widget>
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="lab1" zPosition="2" position="36,911" size="890,90" font="Regular; 28" halign="left" transparent="1" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="VIXIPKInstaller" position="fill" flags="wfNoBorder">
+    <panel name="menutemp2short" />
+    <widget name="list" position="36,98" size="1210,900" itemHeight="45" font="Regular;30" zPosition="3" transparent="1" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" textOffset="15,4" />
+    <widget source="introduction" render="Label" position="1278,501" size="550,50" font="Regular; 32" halign="left" backgroundColor="background" transparent="1" zPosition="5" valign="center" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="VIXImageManager" position="fill" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="list" position="36,100" size="890,810" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" textOffset="15,4" />
+    <widget name="lab1" position="36,910" halign="left" size="890,80" zPosition="1" font="Regular;33" valign="bottom" foregroundColor="yellow" transparent="1" />
+    <eLabel name="" position="1658,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="VIXMenu" position="fill" flags="wfNoBorder" backgroundColor="background">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget source="menu" render="Listbox" position="36,100" size="890,900" zPosition="3" transparent="1" enableWrapAround="1" itemHeight="75" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10">
+      <convert type="TemplatedMultiContent">
+			{"template": [
+MultiContentEntryText(pos = (20,0),size = (800,75),flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,text = 1),# index 0 is the MenuText,
+				],
+			"fonts": [gFont("Regular",36)],
+			"itemHeight": 75
+			}
+			</convert>
+    </widget>
+    <widget source="menu" render="Listbox" position="997,642" size="510,240" backgroundColor="background" zPosition="3" selectionDisabled="1" transparent="1" foregroundColor="white" scrollbarMode="showNever" itemHeight="240">
+      <convert type="TemplatedMultiContent">
+			{"template": [
+					MultiContentEntryText(pos = (0,0),size = (720,240),flags = RT_HALIGN_LEFT|RT_VALIGN_TOP|RT_WRAP,text = 2),# index 0 is the MenuText,
+				],
+			"fonts": [gFont("Regular",30)],
+			"itemHeight": 240
+			}
+			</convert>
+    </widget>
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="VIXScriptRunner" position="fill" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="list" position="36,160" size="890,810" itemHeight="45" font="Regular;30" zPosition="3" transparent="1" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" textOffset="20,6" />
+    <widget source="introduction" render="Label" position="36,100" size="890,50" backgroundColor="background" zPosition="1" transparent="1" font="Regular;33" halign="left" />
+    <ePixmap name="" position="1660,788" size="180,180" zPosition="1" pixmap="main/ico/script.png" transparent="1" alphatest="on" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="VIXSoftcamLog" position="fill" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="list" position="36,100" size="890,900" itemHeight="45" font="Regular; 30" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" textOffset="15,4" />
+  </screen>
+  <screen name="VIXSoftcamManager" position="fill" flags="wfNoBorder" backgroundColor="background">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="list" position="60,388" size="850,585" font="Regular;34" valign="center" enableWrapAround="1" transparent="1" itemHeight="45" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" />
+    <widget name="lab2" position="40,140" size="255,45" font="Regular;34" halign="left" zPosition="2" valign="center" foregroundColor="white" backgroundColor="background" transparent="1" />
+    <widget name="lab1" position="40,330" size="255,40" font="Regular;34" halign="left" zPosition="2" foregroundColor="yellow" backgroundColor="background" transparent="1" />
+    <widget name="activecam" position="290,140" size="624,45" font="Regular;30" halign="left" zPosition="2" noWrap="1" foregroundColor="white" backgroundColor="background" transparent="1" />
+    <applet type="onLayoutFinish">
+		self["list"].instance.setItemHeight(45)
+</applet>
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+    <eLabel name="" position="1658,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+  </screen>
+  <screen name="VIXSwap" position="fill" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="autostart_off" position="100,133" zPosition="1" pixmap="icons/lock_off.png" size="36,36" alphatest="on" />
+    <widget name="autostart_on" position="100,133" zPosition="2" pixmap="icons/lock_on.png" size="36,36" alphatest="on" />
+    <widget name="lab1" position="195,126" size="700,50" font="Regular;30" valign="center" />
+    <widget name="lab2" position="70,250" size="225,45" font="Regular;30" valign="center" />
+    <widget name="labplace" position="300,250" size="330,45" font="Regular;30" valign="center" />
+    <widget name="lab3" position="70,320" size="225,45" font="Regular;30" valign="center" />
+    <widget name="labsize" position="300,320" size="330,45" font="Regular;30" valign="center" />
+    <widget name="lab4" position="70,390" size="225,45" font="Regular;30" valign="center" />
+    <widget name="inactive" position="300,390" size="150,45" font="Regular;30" valign="center" halign="center" backgroundColor="red" />
+    <widget name="active" position="300,390" size="150,45" font="Regular;30" valign="center" zPosition="1" halign="center" backgroundColor="green" />
+    <ePixmap name="" position="1660,788" size="180,180" zPosition="1" pixmap="main/ico/swapp.png" transparent="1" alphatest="on" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+</skin>

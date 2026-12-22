@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <screen name="BPanel" position="center,center" size="1320,900" title="PKTeam BluePanel">
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="1320,900" zPosition="-99" />
+    <widget name="Level" position="50,5" size="1220,50" font="Regular; 34" halign="center" valign="center" foregroundColor="white" transparent="1" />
+    <widget name="Opis" position="50,845" size="1220,50" font="Regular; 34" halign="center" valign="center" foregroundColor="yellow" transparent="1" />
+    <widget source="global.Immidiet" render="Pixmap" position="50,70" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">0,0</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="380,70" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">1,1</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="710,70" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">2,2</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="1040,70" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">3,3</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="50,320" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">4,4</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="380,320" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">5,5</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="710,320" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">6,6</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="1040,320" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">7,7</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="50,570" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">8,8</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="380,570" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">9,9</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="710,570" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">10,10</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="global.Immidiet" render="Pixmap" position="1040,570" size="230,160" pixmap="icons/PKT/icon/frame.png" alphatest="on" zPosition="-1">
+      <convert type="BP_PKT">frame</convert>
+      <convert type="ValueRange">11,11</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="0" position="35,240" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="1" position="365,240" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="2" position="695,240" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="3" position="1025,240" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="4" position="35,490" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="5" position="365,490" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="6" position="695,490" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="7" position="1025,490" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="8" position="35,740" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="9" position="365,740" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="10" position="695,740" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="11" position="1025,740" size="260,60" font="Regular; 26" halign="center" valign="top" foregroundColor="white" transparent="1" />
+    <widget name="I0" position="75,100" size="180,100" pixmap="icons/PKT/icon/hdd.png" alphatest="on" />
+    <widget name="I1" position="405,100" size="180,100" pixmap="icons/PKT/icon/system.png" alphatest="on" />
+    <widget name="I2" position="735,100" size="180,100" pixmap="icons/PKT/icon/multi.png" alphatest="on" />
+    <widget name="I3" position="1065,100" size="180,100" pixmap="icons/PKT/icon/plugins.png" alphatest="on" />
+    <widget name="I4" position="75,350" size="180,100" pixmap="icons/PKT/icon/settings.png" alphatest="on" />
+    <widget name="I5" position="405,350" size="180,100" pixmap="icons/PKT/icon/network.png" alphatest="on" />
+    <widget name="I6" position="735,350" size="180,100" pixmap="icons/PKT/icon/actual.png" alphatest="on" />
+    <widget name="I7" position="1065,350" size="180,100" pixmap="icons/PKT/icon/info.png" alphatest="on" />
+    <widget name="I8" position="75,600" size="180,100" pixmap="icons/PKT/icon/addons.png" alphatest="on" />
+    <widget name="I9" position="405,600" size="180,100" pixmap="icons/PKT/icon/green.png" alphatest="on" />
+    <widget name="I10" position="735,600" size="180,100" pixmap="icons/PKT/icon/yellow.png" alphatest="on" />
+    <widget name="I11" position="1065,600" size="180,100" pixmap="icons/PKT/icon/blue.png" alphatest="on" />
+  </screen>
+  <screen name="MakeBackup" position="0,0" size="1920,1080" title="PKT Backup Manager" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <panel name="configlist45" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="MemoryCleaner" position="0,0" size="1920,1080" title="PKT Memory Cleaner v1.4" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <panel name="configlist45" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+</skin>

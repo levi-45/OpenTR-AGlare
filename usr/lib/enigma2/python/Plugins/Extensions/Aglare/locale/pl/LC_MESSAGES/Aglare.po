@@ -1,0 +1,2569 @@
+# Aglare translations
+# Copyright (C) 2025-2026 Lululla Team
+# This file is distributed under the same license as the Aglare package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Aglare\n"
+"POT-Creation-Date: 2025-05-24 16:07+0200\n"
+"PO-Revision-Date: 2025-05-24 16:07+0200\n"
+"Last-Translator: Warder <ciksa@seznam.cz>\n"
+"Language-Team: lululla\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SourceCharset: iso-8859-1\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: plugin.py:1740
+msgid "  Export Custom1 colors (OK)"
+msgstr ""
+
+#: plugin.py:1782
+msgid "  Export Custom2 colors (OK)"
+msgstr ""
+
+#: plugin.py:1749
+msgid "  Import Custom1 colors"
+msgstr ""
+
+#: plugin.py:1791
+msgid "  Import Custom2 colors"
+msgstr ""
+
+#: plugin.py:1720 plugin.py:1764
+msgid "  odem{} color"
+msgstr ""
+
+#: plugin.py:1771
+msgid "  odem{} transparency"
+msgstr ""
+
+#: plugin.py:1727
+msgid "  odem{} transparency %"
+msgstr ""
+
+#: AglareImageBrowser.py:166 AglareImageBrowser.py:251
+msgid "%s Downloader v%s"
+msgstr ""
+
+#: plugin.py:2644
+msgid "%s key imported!"
+msgstr "Klucz %s zaimportowany!"
+
+#: api_config.py:701 api_config.py:711 plugin.py:1607 plugin.py:1634
+msgid "1 poster"
+msgstr "1 plakat"
+
+#: api_config.py:655 api_config.py:1044
+msgid "1-Column List (Classic / All Images)"
+msgstr ""
+
+#: api_config.py:390
+msgid "10%"
+msgstr ""
+
+#: api_config.py:656 api_config.py:1045
+msgid "2-Column Grid (New OpenBH / OpenViX)"
+msgstr ""
+
+#: api_config.py:391
+msgid "20%"
+msgstr ""
+
+#: api_config.py:392
+msgid "30%"
+msgstr ""
+
+#: api_config.py:393
+msgid "40%"
+msgstr ""
+
+#: api_config.py:394
+msgid "50%"
+msgstr ""
+
+#: api_config.py:395
+msgid "60%"
+msgstr ""
+
+#: api_config.py:396
+msgid "70%"
+msgstr ""
+
+#: api_config.py:397
+msgid "80%"
+msgstr ""
+
+#: api_config.py:398
+msgid "90%"
+msgstr ""
+
+#: api_config.py:697 api_config.py:757 plugin.py:1613
+msgid "ALL1"
+msgstr "WSZYSTKO1"
+
+#: api_config.py:698 plugin.py:1614
+msgid "ALL2"
+msgstr "WSZYSTKO2"
+
+#: Aglare_Substitute.py:143
+msgid "API Key Search"
+msgstr "Wyszukiwanie klucza API"
+
+#: addons/WeatherSearch.py:306
+msgid "Add"
+msgstr "Dodać"
+
+#: api_config.py:229
+msgid "Aero Slate"
+msgstr "Łupek Aero"
+
+#: plugin.py:3011
+msgid "Aglare skin directory not found at %s."
+msgstr ""
+
+#: plugin.py:2817
+msgid "Aglare skin.xml compiled for %s (%s) and reloaded successfully."
+msgstr ""
+
+#: plugin.py:2837
+msgid ""
+"Aglare skin.xml compiled successfully for %s (%s)!\n"
+"\n"
+"GUI needs a restart to apply changes. Restart now?"
+msgstr ""
+
+#: plugin.py:2388
+msgid "All png are removed from folder!"
+msgstr "Wszystkie png zostały usunięte z folderu!"
+
+#: api_config.py:647 api_config.py:1035
+msgid "Android 3D"
+msgstr ""
+
+#: plugin.py:1815
+msgid "Animation Speed"
+msgstr ""
+
+#: plugin.py:1809
+msgid "Animation Style"
+msgstr ""
+
+#: api_config.py:230
+msgid "Anthracite Blue"
+msgstr "Antracytowy błękit"
+
+#: api_config.py:231
+msgid "Arctic Blue Gray"
+msgstr "Arktyczny niebieski szary"
+
+#: Aglare_Substitute.py:674
+msgid ""
+"Are you sure you want to delete all Poster, Backdrop, Logo, and Info files for:\n"
+"\n"
+"'{}' ?"
+msgstr ""
+
+#: AglareTVKeyboard.py:579
+msgid "Arrows: Navigate   |   {hist}0-9: Digits   |   OK: Select"
+msgstr ""
+
+#: api_config.py:232
+msgid "Ash Fog"
+msgstr "Popielna mgła"
+
+#: api_config.py:233
+msgid "Asphalt Blue"
+msgstr "Asfaltowy błękit"
+
+#: api_config.py:197 api_config.py:1019
+msgid "Auto-Detect Image (Recommended)"
+msgstr ""
+
+#: plugin.py:2236
+msgid "Automatic download of backdrop"
+msgstr "Automatyczne pobieranie tła"
+
+#: plugin.py:2210
+msgid "Automatic download of poster"
+msgstr "Automatyczne pobieranie plakatu"
+
+#: plugin.py:2238
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Automatycznie pobieraj tło dla ulubionych wydarzeń w oparciu o EPG"
+
+#: plugin.py:2212
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Automatycznie pobieraj plakaty z ulubionych wydarzeń w oparciu o EPG"
+
+#: addons/WeatherSearch.py:305 addons/WeatherSearch.py:649
+msgid "Back"
+msgstr "Z powrotem"
+
+#: api_config.py:710 plugin.py:1643
+msgid "Backdrop"
+msgstr "Zasłona"
+
+#: plugin.py:2595
+msgid "Backdrop download error: {}"
+msgstr "Błąd pobierania tła: {}"
+
+#: plugin.py:2572
+msgid ""
+"Backdrop download will start in 2 minutes.\n"
+"You can safely exit this menu."
+msgstr ""
+
+#: Aglare_Substitute.py:243
+msgid "Backup Folder (Press OK to change)"
+msgstr "Folder kopii zapasowej (naciśnij OK, aby zmienić)"
+
+#: api_config.py:665
+msgid "BebasNeue"
+msgstr "BezpłatneNeue"
+
+#: plugin.py:2058
+msgid "Bitrate Unit:"
+msgstr "Jednostka przepływności:"
+
+#: api_config.py:234 api_config.py:213
+msgid "Black"
+msgstr "Czarny"
+
+#: api_config.py:217
+msgid "Blue"
+msgstr "Niebieski"
+
+#: api_config.py:235
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Niebieski"
+
+#: api_config.py:236
+msgid "Blue Charcoal"
+msgstr "Niebieski węgiel"
+
+#: api_config.py:237
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Niebieski"
+
+#: api_config.py:238
+msgid "Blue Granite"
+msgstr "Niebieski granit"
+
+#: api_config.py:239
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Niebieski"
+
+#: api_config.py:240
+msgid "Blue Gray 700"
+msgstr "Niebiesko-szary 700"
+
+#: api_config.py:241
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Niebieski"
+
+#: api_config.py:242
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Niebieski"
+
+#: api_config.py:243
+msgid "Blue Smoke"
+msgstr "Niebieski dym"
+
+#: api_config.py:244
+msgid "Brick Red"
+msgstr "Ceglasty"
+
+#: api_config.py:245
+msgid "Bronze Night"
+msgstr "Brązowa Noc"
+
+#: api_config.py:214
+msgid "Brown"
+msgstr "Brązowy"
+
+#: api_config.py:246
+#, fuzzy
+msgid "Brown Night"
+msgstr "Brązowy"
+
+#: api_config.py:247
+msgid "Burgundy Night"
+msgstr "Burgundowa noc"
+
+#: plugin.py:661
+msgid "Buttons background color."
+msgstr "Kolor tła przycisków."
+
+#: api_config.py:709 plugin.py:1629
+msgid "CD"
+msgstr "płyta CD"
+
+#: api_config.py:699 plugin.py:1601
+msgid "CD1"
+msgstr ""
+
+#: api_config.py:700 plugin.py:1602
+msgid "CD2"
+msgstr ""
+
+#: api_config.py:1001 plugin.py:108
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr "Caid + Protokół + Serwer + Czas ECM"
+
+#: api_config.py:1000 plugin.py:106
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr "Caid + czytnik + protokół + serwer + czas ECM"
+
+#: AglareImageBrowser.py:171 Aglare_Substitute.py:227 Aglare_Substitute.py:229 plugin.py:299 addons/WeatherSearch.py:474
+msgid "Cancel"
+msgstr "Anulować"
+
+#: AglareTVKeyboard.py:477 AglareTVKeyboard.py:561 AglareTVKeyboard.py:568
+msgid "Cancel (Red)"
+msgstr ""
+
+#: api_config.py:248
+msgid "Carbon Gray"
+msgstr "Węglowy szary"
+
+#: plugin.py:2028
+msgid "Channel Description Color:"
+msgstr "Opis kanału Kolor:"
+
+#: plugin.py:2014
+msgid "Channel Foreground Color:"
+msgstr "Kolor pierwszego planu kanału:"
+
+#: plugin.py:2042
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Kolor pierwszego planu kanału:"
+
+#: plugin.py:2035
+msgid "Channel Selected Description Color:"
+msgstr "Wybrany kanał Opis Kolor:"
+
+#: plugin.py:2021
+msgid "Channel Selected Foreground Color:"
+msgstr "Wybrany kanał Kolor pierwszego planu:"
+
+#: plugin.py:1909
+msgid "ChannelSelection Style:"
+msgstr "Styl wyboru kanału:"
+
+#: plugin.py:1916
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:790
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:793
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:789
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:777
+msgid "ChannelSelection_1_Poster_EX"
+msgstr ""
+
+#: api_config.py:776
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:779
+msgid "ChannelSelection_4_Posters_EX"
+msgstr ""
+
+#: api_config.py:778
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:782
+msgid "ChannelSelection_6_Posters_EX"
+msgstr ""
+
+#: api_config.py:780
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:781
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "Styl wyboru kanału:"
+
+#: api_config.py:774
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr ""
+
+#: api_config.py:775
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr ""
+
+#: api_config.py:772
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr ""
+
+#: api_config.py:773
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr ""
+
+#: api_config.py:770
+msgid "ChannelSelection_NO_Posters"
+msgstr ""
+
+#: api_config.py:771
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr ""
+
+#: api_config.py:783
+msgid "ChannelSelection_big_mini_tv"
+msgstr ""
+
+#: api_config.py:249
+msgid "Charcoal"
+msgstr "Węgiel drzewny"
+
+#: api_config.py:250
+msgid "Chestnut"
+msgstr "Kasztan"
+
+#: plugin.py:2060
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr "Wybierz, czy szybkość transmisji ma być pokazywana w Kb/s czy Mb/s."
+
+#: addons/WeatherSearch.py:303 addons/WeatherSearch.py:485
+msgid "City"
+msgstr "Miasto"
+
+#: api_config.py:251
+msgid "Classic Gray"
+msgstr "Klasyczny szary"
+
+#: api_config.py:649 api_config.py:1037
+msgid "Classic TV Keyboard"
+msgstr ""
+
+#: api_config.py:252
+msgid "Cloud Blue"
+msgstr "Chmurny Błękit"
+
+#: api_config.py:253
+msgid "Cloud Navy"
+msgstr "Chmurna Marynarka Wojenna"
+
+#: api_config.py:254
+msgid "Clouded Steel"
+msgstr "Zachmurzona stal"
+
+#: api_config.py:255
+msgid "Coal"
+msgstr "Węgiel"
+
+#: api_config.py:256
+msgid "Cocoa"
+msgstr "Kakao"
+
+#: api_config.py:257
+msgid "Coffee Brown"
+msgstr "Kawowy Brąz"
+
+#: api_config.py:258
+msgid "Cold Fog"
+msgstr "Zimna mgła"
+
+#: api_config.py:259
+msgid "Cold Mist"
+msgstr "Zimna Mgła"
+
+#: api_config.py:260
+msgid "Cold Steel"
+msgstr "Biała broń"
+
+#: plugin.py:1684
+msgid "Color Style:"
+msgstr "Styl kolorów:"
+
+#: plugin.py:2222 plugin.py:2248
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Skonfiguruj czas opóźnienia (w minutach) przed rozpoczęciem automatycznego pobierania plakatu"
+
+#: api_config.py:670
+msgid "Conthrax"
+msgstr ""
+
+#: plugin.py:735
+msgid "Could not create preset folder: {}"
+msgstr "Nie można utworzyć gotowego folderu: {}"
+
+#: api_config.py:823 api_config.py:844 api_config.py:865 api_config.py:886 api_config.py:908
+msgid "Crimson"
+msgstr "Karmazynowy"
+
+#: api_config.py:223
+msgid "Custom"
+msgstr "Zwyczaj"
+
+#: plugin.py:2127
+msgid "Custom base path for poster, backdrop, logo, imovie, cast & company (e.g. /media/hdd/myfolder)"
+msgstr ""
+
+#: api_config.py:224
+msgid "Custom2"
+msgstr "Niestandardowe2"
+
+#: api_config.py:261
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Ciemnozielony"
+
+#: api_config.py:262
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Ciemnozielony"
+
+#: api_config.py:263
+msgid "Dark Silver Blue"
+msgstr "Ciemny Srebrny Niebieski"
+
+#: api_config.py:264
+#, fuzzy
+msgid "Dark Steel Blue"
+msgstr "Stalowy Niebieski"
+
+#: api_config.py:265
+msgid "Dark Teal Gray"
+msgstr "Ciemny turkusowy szary"
+
+#: api_config.py:266
+msgid "Dark Walnut"
+msgstr "Ciemny Orzech"
+
+#: api_config.py:267
+msgid "Deep Indigo"
+msgstr "Głęboki indygo"
+
+#: api_config.py:268
+msgid "Deep Ochre"
+msgstr "Głęboka ochra"
+
+#: api_config.py:269
+msgid "Deep Olive Green"
+msgstr "Głęboka oliwkowa zieleń"
+
+#: api_config.py:270
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Fioletowy"
+
+#: api_config.py:271
+msgid "Deep Slate"
+msgstr "Głęboki Łupek"
+
+#: api_config.py:272
+msgid "Deep Wine"
+msgstr "Głębokie Wino"
+
+#: api_config.py:212 api_config.py:662 api_config.py:674 api_config.py:679 api_config.py:737 api_config.py:806 api_config.py:810 api_config.py:902 plugin.py:1652
+msgid "Default"
+msgstr "Domyślny"
+
+#: Aglare_Substitute.py:143
+msgid "Default Search (No API)"
+msgstr "Domyślne wyszukiwanie (bez interfejsu API)"
+
+#: addons/File_Commander.py:202
+msgid "Del Line"
+msgstr "Linia Del"
+
+#: addons/WeatherSearch.py:308 addons/WeatherSearch.py:476
+msgid "Delete"
+msgstr "Usuwać"
+
+#: AglareTVKeyboard.py:479 AglareTVKeyboard.py:570
+msgid "Delete (Yellow)"
+msgstr ""
+
+#: Aglare_Substitute.py:371
+msgid "Delete Info"
+msgstr ""
+
+#: Aglare_Substitute.py:720
+msgid "Deleted {} cached file(s) for '{}'"
+msgstr ""
+
+#: api_config.py:273
+msgid "Dim Mist"
+msgstr "Ciemna mgła"
+
+#: api_config.py:274
+msgid "Dim Navy"
+msgstr "Ciemna marynarka wojenna"
+
+#: Aglare_Substitute.py:744 Aglare_Substitute.py:890
+msgid "Directory creation error: "
+msgstr ""
+
+#: plugin.py:2362
+msgid "Disabled"
+msgstr ""
+
+#: plugin.py:2196
+msgid "Download Backdrop Size"
+msgstr ""
+
+#: plugin.py:2189
+msgid "Download Poster Size"
+msgstr ""
+
+#: DownloadControl.py:40 DownloadControl.py:70
+msgid "Download error: {}"
+msgstr "Błąd pobierania: {}"
+
+#: plugin.py:2229
+msgid "Download now backdrop"
+msgstr "Pobierz teraz tło"
+
+#: plugin.py:2203
+msgid "Download now poster"
+msgstr "Pobierz teraz plakat"
+
+#: api_config.py:275
+msgid "Dusk Gray"
+msgstr "Szarość zmierzchu"
+
+#: api_config.py:276
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Niebieski"
+
+#: api_config.py:277
+msgid "Dust Gold"
+msgstr "Pyłowe złoto"
+
+#: api_config.py:278
+msgid "Dust Haze"
+msgstr "Mgła kurzu"
+
+#: api_config.py:279
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Fioletowy"
+
+#: api_config.py:280
+msgid "Dust Slate"
+msgstr "Pyłowy łupek"
+
+#: api_config.py:281
+msgid "Dusty Red"
+msgstr "Zakurzona czerwień"
+
+#: api_config.py:282
+msgid "Dusty Teal"
+msgstr "Zakurzony turkusowy"
+
+#: plugin.py:2049
+msgid "ECM Short Format:"
+msgstr "Krótki format ECM:"
+
+#: api_config.py:199 api_config.py:1021
+msgid "EGAMI"
+msgstr ""
+
+#: api_config.py:810
+msgid "EMC PX"
+msgstr ""
+
+#: plugin.py:2068
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Styl kolorów:"
+
+#: Aglare_Substitute.py:368
+msgid "EPG Title Substitution"
+msgstr ""
+
+#: Aglare_Substitute.py:233
+msgid "EPG: Close"
+msgstr ""
+
+#: Aglare_Substitute.py:375
+msgid "EPG: Del Sub"
+msgstr ""
+
+#: plugin.py:304
+msgid "EPG: Substitute"
+msgstr ""
+
+#: addons/WeatherSearch.py:307
+msgid "Edit"
+msgstr "Redagować"
+
+#: addons/File_Commander.py:248
+msgid "Edit Line"
+msgstr ""
+
+#: Aglare_Substitute.py:369
+msgid "Edit Query"
+msgstr ""
+
+#: Aglare_Substitute.py:581
+msgid "Edit Search Query"
+msgstr "Edytuj zapytanie"
+
+#: plugin.py:1940
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Zasłona"
+
+#: plugin.py:1997
+msgid "Enable Cast Info:"
+msgstr ""
+
+#: plugin.py:1990
+msgid "Enable Cast:"
+msgstr ""
+
+#: plugin.py:2004
+msgid "Enable Company:"
+msgstr ""
+
+#: plugin.py:1981
+msgid "Enable Display Genre icons:"
+msgstr "Włącz wyświetlanie ikon gatunku:"
+
+#: plugin.py:1972
+msgid "Enable Display InfoEvents:"
+msgstr "Włącz zdarzenia informacyjne dotyczące wyświetlania:"
+
+#: plugin.py:2080
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:2108
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:2094
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:2087
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:2115
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:2073
+msgid "Enable Display XMC Poster:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:2101
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:1947
+msgid "Enable Logo:"
+msgstr "Włącz logo:"
+
+#: plugin.py:1963
+msgid "Enable Parental Icons:"
+msgstr "Włącz ikony rodzicielskie:"
+
+#: plugin.py:1933
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Włącz wyświetlanie plakatu XMC:"
+
+#: plugin.py:1954
+msgid "Enable Rating Star:"
+msgstr "Włącz gwiazdkę oceny:"
+
+#: plugin.py:1700
+msgid "Enable WebUI:"
+msgstr ""
+
+#: plugin.py:1702
+msgid "Enable or disable WebUI interface (port %d by default)."
+msgstr ""
+
+#: plugin.py:2182
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Włącz lub wyłącz buforowanie podczas pobierania zdarzeń, aby przyspieszyć powtarzające się wyszukiwania."
+
+#: plugin.py:1942
+msgid "Enable or disable the display of backdrops."
+msgstr "Włącz lub wyłącz wyświetlanie tła."
+
+#: plugin.py:1999
+msgid "Enable or disable the display of cast name."
+msgstr ""
+
+#: plugin.py:1992
+msgid "Enable or disable the display of cast pictures."
+msgstr ""
+
+#: plugin.py:1949
+msgid "Enable or disable the display of channel/event logos."
+msgstr "Włącz lub wyłącz wyświetlanie logo kanału/wydarzenia."
+
+#: plugin.py:1935
+msgid "Enable or disable the display of posters."
+msgstr "Włącz lub wyłącz wyświetlanie plakatów."
+
+#: plugin.py:2006
+msgid "Enable or disable the display of production companies."
+msgstr ""
+
+#: plugin.py:1974
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Włącz wyświetlanie rozszerzonych informacji o wydarzeniu, w tym pełnej obsady, ekipy, szczegółów fabuły i innych metadanych, w widgecie informacyjnym."
+
+#: plugin.py:1079
+msgid "Enter {} color style name"
+msgstr "Wprowadź nazwę stylu koloru {}"
+
+#: plugin.py:2797
+msgid ""
+"Error compiling Aglare skin:\n"
+"{}"
+msgstr ""
+
+#: api_config.py:143
+msgid "Error loading: {}"
+msgstr "Błąd ładowania: {}"
+
+#: plugin.py:2652
+msgid "Error {0}: {1}"
+msgstr "Błąd {0}: {1}"
+
+#: AglareImageBrowser.py:507
+msgid "Error: %s"
+msgstr ""
+
+#: plugin.py:2521 plugin.py:2586
+msgid "Error: {}"
+msgstr "Błąd: {}"
+
+#: api_config.py:283
+msgid "Espresso Brown"
+msgstr "Brązowy espresso"
+
+#: Aglare_Substitute.py:549
+msgid "Event ({}/{}) < >:"
+msgstr ""
+
+#: Aglare_Substitute.py:377 Aglare_Substitute.py:552
+msgid "Event Name (< / >):"
+msgstr "Nazwa wydarzenia (< / >):"
+
+#: Aglare_Substitute.py:764
+msgid "Event added to skip.json successfully!"
+msgstr ""
+
+#: Aglare_Substitute.py:760
+msgid "Event removed from skip.json (Un-Skipped)!"
+msgstr ""
+
+#: plugin.py:1923
+msgid "EventView Style:"
+msgstr "Styl EventView:"
+
+#: api_config.py:801
+msgid "EventView_7_Posters"
+msgstr ""
+
+#: api_config.py:802
+msgid "EventView_7_Posters_ALL1"
+msgstr ""
+
+#: api_config.py:800
+msgid "EventView_NO_Posters"
+msgstr ""
+
+#: api_config.py:284
+msgid "Evergreen"
+msgstr "Zimozielony"
+
+#: addons/File_Commander.py:200
+msgid "Exit"
+msgstr "Wyjście"
+
+#: plugin.py:1742
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr "Eksportuj wartości kolorów Custom1 do /etc/enigma2/aglare jako <nazwa>_custum1_color.json."
+
+#: plugin.py:1784
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr "Eksportuj nazwane wybory kolorów i przezroczystości Custom2 do pliku /etc/enigma2/aglare jako <nazwa>_custum2_color.json."
+
+#: plugin.py:1070
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Sprawdzanie aktualizacji nie powiodło się: {}"
+
+#: api_config.py:642
+msgid "FHD (1920x1080)"
+msgstr ""
+
+#: Aglare_Substitute.py:837
+msgid "Failed to remove substitution: "
+msgstr ""
+
+#: addons/File_Commander.py:50
+msgid "File Commander - Addon"
+msgstr "Dowódca plików - dodatek"
+
+#: api_config.py:285
+msgid "Fjord Gray"
+msgstr "Szary fiord"
+
+#: api_config.py:286
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Niebieski"
+
+#: api_config.py:287
+msgid "Forest Night"
+msgstr "Leśna Noc"
+
+#: api_config.py:288
+msgid "Gentle Haze"
+msgstr "Delikatna mgła"
+
+#: api_config.py:289
+msgid "Granite Blue"
+msgstr "Granitowy błękit"
+
+#: api_config.py:290
+#, fuzzy
+msgid "Graphite"
+msgstr "Biały"
+
+#: api_config.py:291
+msgid "Graphite Blue"
+msgstr "Grafitowy błękit"
+
+#: api_config.py:215
+msgid "Green"
+msgstr "Zielony"
+
+#: api_config.py:220
+#, fuzzy
+msgid "Green2"
+msgstr "Zielony"
+
+#: api_config.py:666
+msgid "Greta"
+msgstr ""
+
+#: api_config.py:292
+msgid "Gunmetal"
+msgstr "Brązowy"
+
+#: api_config.py:203 api_config.py:1025
+msgid "HDSatelit"
+msgstr ""
+
+#: api_config.py:663
+msgid "HandelGotD"
+msgstr ""
+
+#: api_config.py:293
+msgid "Honey Bronze"
+msgstr "Miodowy Brąz"
+
+#: Aglare_Substitute.py:374
+msgid "INFO: Del Sub"
+msgstr ""
+
+#: Aglare_Substitute.py:232
+msgid "INFO: Help"
+msgstr ""
+
+#: AglareImageBrowser.py:176 plugin.py:303
+msgid "INFO: Info"
+msgstr ""
+
+#: AglareImageBrowser.py:304
+msgid "Image %d/%d (< / >) - Press GREEN to Save"
+msgstr ""
+
+#: plugin.py:1185
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Sprawdzanie aktualizacji nie powiodło się: {}"
+
+#: plugin.py:2611
+msgid "Import key {0} from {1}?"
+msgstr "Zaimportować klucz {0} z {1}?"
+
+#: plugin.py:1176
+msgid "Imported {} color style: {}"
+msgstr "Zaimportowany styl koloru {}: {}"
+
+#: api_config.py:294
+msgid "Indigo Plum"
+msgstr "Indygo Śliwka"
+
+#: plugin.py:2391
+msgid "Info..."
+msgstr "Informacje..."
+
+#: plugin.py:1865
+msgid "InfoBar Date:"
+msgstr "Data paska informacyjnego:"
+
+#: plugin.py:1846
+msgid "InfoBar ECM:"
+msgstr "Pasek informacyjny ECM:"
+
+#: plugin.py:1852
+msgid "InfoBar PosterX:"
+msgstr ""
+
+#: plugin.py:1837
+msgid "InfoBar Style:"
+msgstr "Styl paska informacyjnego:"
+
+#: plugin.py:1871
+msgid "InfoBar Weather:"
+msgstr "InfoBar Pogoda:"
+
+#: plugin.py:1858
+msgid "InfoBar Xtraevent:"
+msgstr ""
+
+#: plugin.py:667
+msgid "Infobar lower color."
+msgstr "Dolny kolor paska informacyjnego."
+
+#: plugin.py:668
+msgid "Infobar upper color."
+msgstr "Górny kolor paska informacyjnego."
+
+#: api_config.py:718
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Informacja"
+
+#: api_config.py:719
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Informacja"
+
+#: api_config.py:720
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Informacja"
+
+#: api_config.py:721
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Informacja"
+
+#: api_config.py:722
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Informacja"
+
+#: api_config.py:730
+#, fuzzy
+msgid "Infobar_MSNWeather"
+msgstr "Informacja"
+
+#: api_config.py:717
+msgid "Infobar_NO_Date"
+msgstr "Pasek informacyjny_NO_Data"
+
+#: api_config.py:729
+msgid "Infobar_NO_Weather"
+msgstr "Pasek informacyjny_NO_Pogoda"
+
+#: api_config.py:731
+#, fuzzy
+msgid "Infobar_OAWeather"
+msgstr "Informacja"
+
+#: api_config.py:296
+msgid "Ink Steel"
+msgstr "Atramentowa stal"
+
+#: addons/File_Commander.py:203
+msgid "Ins Line"
+msgstr "Linia Ins"
+
+#: plugin.py:523
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr "Nieprawidłowa wartość koloru. Użyj #RRGGBB lub #AARRGGBB, na przykład ff0000 lub #80ff0000"
+
+#: plugin.py:542
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr "Nieprawidłowa wartość koloru. Użyj dokładnie 6 cyfr szesnastkowych, na przykład ff0000"
+
+#: plugin.py:1017
+msgid "Invalid preset name."
+msgstr "Nieprawidłowa nazwa ustawienia wstępnego."
+
+#: api_config.py:297
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Niebieski"
+
+#: api_config.py:298
+msgid "Iron Mist"
+msgstr "Żelazna Mgła"
+
+#: Aglare_Substitute.py:777 Aglare_Substitute.py:935
+msgid "JSON Write Error: "
+msgstr ""
+
+#: api_config.py:299
+msgid "Jade Smoke"
+msgstr "Jadeitowy dym"
+
+#: plugin.py:2634
+msgid "Key empty"
+msgstr "Klucz pusty"
+
+#: api_config.py:141
+msgid "Key file not found or empty"
+msgstr ""
+
+#: api_config.py:140
+msgid "Key {} successfully loaded!"
+msgstr "Klucz {} pomyślnie załadowany!"
+
+#: AglareTVKeyboard.py:564
+msgid "Keys (Blue)"
+msgstr ""
+
+#: api_config.py:664
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtboldRegularny"
+
+#: api_config.py:813
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+#: AglareTVKeyboard.py:480
+msgid "Language (Blue)"
+msgstr ""
+
+#: AglareTVKeyboard.py:574
+msgid "Language: ABC (Blue)"
+msgstr ""
+
+#: AglareTVKeyboard.py:572
+msgid "Language: abc (Blue)"
+msgstr ""
+
+#: AglareTVKeyboard.py:576
+msgid "Language: عربي (Blue)"
+msgstr ""
+
+#: api_config.py:300
+msgid "Lavender Smoke"
+msgstr "Lawendowy Dym"
+
+#: api_config.py:301
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Niebieski"
+
+#: api_config.py:302
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Limonkowy"
+
+#: api_config.py:828 api_config.py:849 api_config.py:870 api_config.py:891 api_config.py:913
+msgid "LightGray"
+msgstr "Jasnoszary"
+
+#: api_config.py:826 api_config.py:847 api_config.py:868 api_config.py:889 api_config.py:911
+msgid "LimeGreen"
+msgstr "Limonkowy"
+
+#: plugin.py:662
+msgid "List background color."
+msgstr "Kolor tła listy."
+
+#: AglareImageBrowser.py:167
+msgid "Loading..."
+msgstr ""
+
+#: addons/WeatherSearch.py:486
+msgid "Location code"
+msgstr "Kod lokalizacji"
+
+#: api_config.py:669
+msgid "Lucida"
+msgstr ""
+
+#: AglareImageBrowser.py:175 Aglare_Substitute.py:231
+msgid "MENU: Close"
+msgstr ""
+
+#: Aglare_Substitute.py:373
+msgid "MENU: Set"
+msgstr ""
+
+#: addons/WeatherSearch.py:648
+msgid "MSN location search result"
+msgstr "Wynik wyszukiwania lokalizacji MSN"
+
+#: api_config.py:668
+msgid "MV Boli"
+msgstr ""
+
+#: api_config.py:216
+msgid "Magenta"
+msgstr ""
+
+#: api_config.py:303
+msgid "Marine Gray"
+msgstr "Morski szary"
+
+#: plugin.py:2125
+msgid "Media Data Folder (OK to browse, empty = Auto):"
+msgstr ""
+
+#: api_config.py:304
+msgid "Medium Gray"
+msgstr "Średni szary"
+
+#: api_config.py:813
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+#: plugin.py:665
+msgid "Menu selector middle color."
+msgstr "Środkowy kolor selektora menu."
+
+#: plugin.py:666
+msgid "Menu selector upper and lower color."
+msgstr "Górny i dolny kolor selektora menu."
+
+#: api_config.py:305
+msgid "Midnight Ink"
+msgstr "Atrament o północy"
+
+#: api_config.py:295
+msgid "Midnight Navy"
+msgstr "Marynarka Północy"
+
+#: api_config.py:306
+msgid "Mild Steel"
+msgstr "Łagodna stal"
+
+#: api_config.py:819 api_config.py:840 api_config.py:861 api_config.py:882 api_config.py:904
+msgid "Mint"
+msgstr "Mennica"
+
+#: api_config.py:307
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Niebieski"
+
+#: api_config.py:221
+msgid "Mix1"
+msgstr "Mieszanka 1"
+
+#: api_config.py:648 api_config.py:1036
+msgid "Modern Dark Glass"
+msgstr ""
+
+#: api_config.py:308
+#, fuzzy
+msgid "Moss Green"
+msgstr "Zielony"
+
+#: api_config.py:309
+#, fuzzy
+msgid "Muted Brown"
+msgstr "Brązowy"
+
+#: api_config.py:310
+#, fuzzy
+msgid "Muted Crimson"
+msgstr "Karmazynowy"
+
+#: api_config.py:311
+msgid "Muted Denim"
+msgstr "Stonowany dżins"
+
+#: api_config.py:312
+msgid "Muted Emerald"
+msgstr "Wyciszony szmaragd"
+
+#: api_config.py:313
+msgid "Muted Fog"
+msgstr "Stłumiona mgła"
+
+#: api_config.py:314
+msgid "Muted Gold"
+msgstr "Stonowane złoto"
+
+#: api_config.py:315
+msgid "Muted Graphite"
+msgstr "Stonowany grafit"
+
+#: api_config.py:316
+#, fuzzy
+msgid "Muted Green"
+msgstr "Zielony"
+
+#: api_config.py:317
+msgid "Muted Haze"
+msgstr "Wyciszona mgła"
+
+#: api_config.py:318
+msgid "Muted Indigo Gray"
+msgstr "Stonowany szary indygo"
+
+#: api_config.py:319
+msgid "Muted Navy"
+msgstr "Wyciszona marynarka wojenna"
+
+#: api_config.py:320
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Fioletowy"
+
+#: api_config.py:321
+msgid "Muted Purple Gray"
+msgstr "Stonowany fioletowo-szary"
+
+#: api_config.py:322
+msgid "Muted Rose"
+msgstr "Stłumiona róża"
+
+#: api_config.py:323
+msgid "Muted Saffron"
+msgstr "Wyciszony szafran"
+
+#: api_config.py:324
+msgid "Muted Slate"
+msgstr "Wyciszony łupek"
+
+#: api_config.py:325
+msgid "Muted Storm"
+msgstr "Wyciszona burza"
+
+#: api_config.py:326
+msgid "Muted Violet"
+msgstr "Stonowany fiolet"
+
+#: AglareImageBrowser.py:168 AglareImageBrowser.py:229
+msgid "Navigate events, then press OK to Search"
+msgstr ""
+
+#: api_config.py:327
+msgid "Navy Slate"
+msgstr "Łupek Marynarki Wojennej"
+
+#: api_config.py:328
+msgid "Near Black Blue"
+msgstr "Blisko Czarnego Błękitu"
+
+#: api_config.py:329
+msgid "Neutral Gray"
+msgstr "Neutralny szary"
+
+#: AglareImageBrowser.py:174
+msgid "Next Event"
+msgstr ""
+
+#: api_config.py:330
+#, fuzzy
+msgid "Night Navy"
+msgstr "Jasnoszary"
+
+#: AglareImageBrowser.py:204
+msgid "No Channel Selected"
+msgstr ""
+
+#: AglareImageBrowser.py:213
+msgid "No EPG Data"
+msgstr ""
+
+#: AglareImageBrowser.py:334
+msgid "No EPG data available to search."
+msgstr ""
+
+#: AglareImageBrowser.py:323
+msgid "No TMDB API Key Configured"
+msgstr ""
+
+#: plugin.py:2493 plugin.py:2558
+msgid "No active providers enabled"
+msgstr "Brak włączonych aktywnych dostawców"
+
+#: Aglare_Substitute.py:788
+msgid ""
+"No active substitution found for:\n"
+"'{}'"
+msgstr ""
+
+#: plugin.py:606
+msgid "No description available for this option."
+msgstr "Brak opisu dla tej opcji."
+
+#: AglareTVKeyboard.py:641
+msgid "No history yet"
+msgstr ""
+
+#: AglareTVKeyboard.py:485
+msgid ""
+"No previous entries yet\n"
+"Type and confirm to save"
+msgstr ""
+
+#: plugin.py:1090
+msgid "No saved {} color style available to import."
+msgstr "Brak zapisanego stylu kolorów {} do zaimportowania."
+
+#: plugin.py:797 plugin.py:815 plugin.py:825
+msgid "No saved {} color styles"
+msgstr "Brak zapisanych stylów kolorów {}"
+
+#: api_config.py:331
+msgid "Nord Blue Gray"
+msgstr "Nord-niebieski szary"
+
+#: api_config.py:332
+msgid "Nord Gray"
+msgstr "Nord Grey"
+
+#: api_config.py:389 api_config.py:690 api_config.py:695 api_config.py:707 api_config.py:755 api_config.py:763 plugin.py:1596 plugin.py:1624 plugin.py:1600 plugin.py:1628 plugin.py:1606 plugin.py:1611 plugin.py:1633 plugin.py:1638
+msgid "OFF"
+msgstr "WYŁĄCZONY"
+
+#: addons/WeatherSearch.py:475 addons/WeatherSearch.py:650
+msgid "OK"
+msgstr ""
+
+#: AglareTVKeyboard.py:478 AglareTVKeyboard.py:569
+msgid "OK / Confirm (Green)"
+msgstr ""
+
+#: AglareTVKeyboard.py:645
+msgid "OK / GREEN: Select | YELLOW: Delete"
+msgstr ""
+
+#: AglareTVKeyboard.py:486
+msgid "OK: Select | YELLOW: Delete"
+msgstr ""
+
+#: api_config.py:690 api_config.py:696 api_config.py:708 api_config.py:756 api_config.py:764 plugin.py:1612 plugin.py:1639
+#, fuzzy
+msgid "ON"
+msgstr "LEW"
+
+#: plugin.py:1846
+msgid "ON/OFF ECM in infobar style."
+msgstr "WŁ./WYŁ. ECM w stylu paska informacyjnego."
+
+#: api_config.py:333
+msgid "Obsidian Blue"
+msgstr "Obsydianowy błękit"
+
+#: api_config.py:334
+msgid "Ocean Mist"
+msgstr "Mgła oceaniczna"
+
+#: api_config.py:335
+msgid "Ocean Steel"
+msgstr "Stal oceaniczna"
+
+#: api_config.py:336
+msgid "Old Gold"
+msgstr "Stare złoto"
+
+#: api_config.py:198 api_config.py:1020
+msgid "OpenATV / OpenPLi Foxbob"
+msgstr ""
+
+#: api_config.py:204 api_config.py:1026
+msgid "OpenBH / BlackHole"
+msgstr ""
+
+#: api_config.py:206 api_config.py:1028
+msgid "OpenPLi / SatLodge / TeamBlue / PLi-based"
+msgstr ""
+
+#: api_config.py:201 api_config.py:1023
+msgid "OpenSPA"
+msgstr ""
+
+#: api_config.py:205 api_config.py:1027
+msgid "OpenViX"
+msgstr ""
+
+#: api_config.py:830 api_config.py:851 api_config.py:872 api_config.py:893 api_config.py:915
+msgid "Orange"
+msgstr "Pomarańczowy"
+
+#: Aglare_Substitute.py:151
+msgid "Original Name (Native)"
+msgstr "Oryginalna nazwa (natywna)"
+
+#: api_config.py:337
+msgid "Oxblood"
+msgstr ""
+
+#: api_config.py:202 api_config.py:1024
+msgid "PKTeam / Hyperion"
+msgstr ""
+
+#: api_config.py:338
+msgid "Pale Slate"
+msgstr "Blady łupek"
+
+#: api_config.py:339
+#, fuzzy
+msgid "Petrol Blue"
+msgstr "Stalowy Niebieski"
+
+#: api_config.py:340
+msgid "Pine Night"
+msgstr "Sosnowa Noc"
+
+#: api_config.py:832 api_config.py:853 api_config.py:874 api_config.py:895 api_config.py:917
+msgid "Pink"
+msgstr "Różowy"
+
+#: addons/WeatherSearch.py:570 addons/WeatherSearch.py:544
+msgid "Please enter a valid city name."
+msgstr "Proszę wprowadzić poprawną nazwę miasta."
+
+#: addons/WeatherSearch.py:575 addons/WeatherSearch.py:549
+msgid "Please enter a valid location code for the city."
+msgstr "Proszę wprowadzić prawidłowy kod lokalizacji dla miasta."
+
+#: plugin.py:1828
+msgid "PluginBrowser Style (OpenBH/OpenViX):"
+msgstr ""
+
+#: api_config.py:341
+msgid "Plum Smoke"
+msgstr "Śliwkowy dym"
+
+#: plugin.py:1710
+msgid "Port used by WebUI server (default: 4004)."
+msgstr ""
+
+#: plugin.py:2530
+msgid "Poster download error: {}"
+msgstr "Błąd pobierania plakatu: {}"
+
+#: plugin.py:2507
+msgid ""
+"Poster download will start in 2 minutes.\n"
+"You can safely exit this menu."
+msgstr ""
+
+#: AglareImageBrowser.py:173
+msgid "Prev Event"
+msgstr ""
+
+#: plugin.py:670
+msgid "Progress bar background color."
+msgstr "Kolor tła paska postępu."
+
+#: api_config.py:200 api_config.py:1022
+msgid "PurE2"
+msgstr ""
+
+#: api_config.py:219 api_config.py:831 api_config.py:852 api_config.py:873 api_config.py:894 api_config.py:916
+msgid "Purple"
+msgstr "Fioletowy"
+
+#: AglareTVKeyboard.py:577
+msgid "RIGHT: History   |   "
+msgstr ""
+
+#: addons/WeatherSearch.py:364 addons/WeatherSearch.py:594
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Naprawdę usunąć ten wpis WeatherPlugin?"
+
+#: AglareTVKeyboard.py:483 AglareTVKeyboard.py:636
+msgid "Recent History"
+msgstr ""
+
+#: AglareTVKeyboard.py:636
+msgid "Recent History ({count}/10)"
+msgstr ""
+
+#: api_config.py:218 api_config.py:822 api_config.py:843 api_config.py:864 api_config.py:885 api_config.py:907
+msgid "Red"
+msgstr "Czerwony"
+
+#: api_config.py:342
+msgid "Red Night"
+msgstr "Czerwona Noc"
+
+#: AglareTVKeyboard.py:563
+msgid "Remove (Yellow)"
+msgstr ""
+
+#: plugin.py:2132
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Usuń wszystko png (plakat - tło) (OK)"
+
+#: Aglare_Substitute.py:798
+msgid ""
+"Remove substitution rule?\n"
+"\n"
+"'{}' -> '{}' [{}]"
+msgstr ""
+
+#: plugin.py:302
+msgid "Renderer"
+msgstr ""
+
+#: plugin.py:2843
+msgid "Restart GUI now?"
+msgstr "Zrestartować GUI teraz?"
+
+#: api_config.py:343
+msgid "Rosewood"
+msgstr "Drzewo różane"
+
+#: plugin.py:664
+msgid "Rounded icon background lower color."
+msgstr "Zaokrąglony dolny kolor tła ikony."
+
+#: plugin.py:663
+msgid "Rounded icon background upper color."
+msgstr "Zaokrąglony górny kolor tła ikony."
+
+#: Aglare_Substitute.py:228 plugin.py:300 addons/File_Commander.py:201
+msgid "Save"
+msgstr "Ratować"
+
+#: AglareImageBrowser.py:172
+msgid "Save Image"
+msgstr ""
+
+#: AglareImageBrowser.py:547
+msgid ""
+"Saved successfully to:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:660
+msgid "Screen background lower color."
+msgstr "Dolny kolor tła ekranu."
+
+#: plugin.py:659
+msgid "Screen background middle color."
+msgstr "Środkowy kolor tła ekranu."
+
+#: plugin.py:658
+msgid "Screen background upper color."
+msgstr "Kolor górnego tła ekranu."
+
+#: plugin.py:671
+msgid "Screen icon background left color."
+msgstr "Kolor tła ikony ekranu po lewej stronie."
+
+#: plugin.py:672
+msgid "Screen icon background right color."
+msgstr "Prawy kolor tła ikony ekranu."
+
+#: api_config.py:344
+msgid "Sea Ash"
+msgstr "Popiół morski"
+
+#: api_config.py:345
+msgid "Sea Slate"
+msgstr "Łupek morski"
+
+#: addons/WeatherSearch.py:477
+msgid "Search Code"
+msgstr "Szukaj kodu"
+
+#: Aglare_Substitute.py:240
+#, fuzzy
+msgid "Search Method"
+msgstr "Szukaj kodu"
+
+#: Aglare_Substitute.py:378
+#, fuzzy
+msgid "Search Query:"
+msgstr "Szukaj kodu"
+
+#: Aglare_Substitute.py:370
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Szukaj kodu"
+
+#: AglareImageBrowser.py:280
+msgid "Searching TMDB..."
+msgstr ""
+
+#: plugin.py:669
+msgid "Second Infobar background color."
+msgstr "Drugi kolor tła paska informacyjnego."
+
+#: api_config.py:748
+msgid "Second Infobar_MSNWeather"
+msgstr "Drugi pasek informacyjny_MSNWeather"
+
+#: api_config.py:747
+msgid "Second Infobar_NO_Weather"
+msgstr "Drugi pasek informacyjny_NO_Weather"
+
+#: api_config.py:749
+#, fuzzy
+msgid "Second Infobar_OAWeather"
+msgstr "Informacja"
+
+#: plugin.py:1892
+msgid "SecondInfobar Posterx:"
+msgstr "Drugi pasek informacyjny Posterx:"
+
+#: plugin.py:1878
+msgid "SecondInfobar Style:"
+msgstr "Drugi styl paska informacyjnego:"
+
+#: plugin.py:1885
+msgid "SecondInfobar Weather:"
+msgstr "Drugi Infobar Pogoda:"
+
+#: plugin.py:1899
+msgid "SecondInfobar Xtraevent:"
+msgstr "Drugie wydarzenie Infobar Xtraevent:"
+
+#: api_config.py:667
+msgid "Segoe UI light"
+msgstr "Światło interfejsu użytkownika Segoe"
+
+#: Aglare_Substitute.py:230
+msgid "Select"
+msgstr ""
+
+#: plugin.py:1830
+msgid "Select 1-column classic list or 2-column grid for new OpenBH/OpenViX PluginBrowser."
+msgstr ""
+
+#: plugin.py:1815
+msgid "Select Animation Speed"
+msgstr ""
+
+#: plugin.py:1809
+msgid "Select Animation Style"
+msgstr ""
+
+#: plugin.py:2198
+msgid "Select Backdrop Size"
+msgstr ""
+
+#: Aglare_Substitute.py:277
+msgid "Select Backup Folder"
+msgstr "Wybierz Folder kopii zapasowej"
+
+#: plugin.py:2068
+msgid "Select EMC style."
+msgstr "Wybierz styl EMC."
+
+#: Aglare_Substitute.py:278
+#, fuzzy
+msgid "Select Folder"
+msgstr "Wybierz swoją czcionkę:"
+
+#: plugin.py:2870
+msgid "Select Media Data Folder"
+msgstr ""
+
+#: plugin.py:2191
+msgid "Select Poster Size"
+msgstr ""
+
+#: plugin.py:1802
+msgid "Select Your Font:"
+msgstr "Wybierz swoją czcionkę:"
+
+#: plugin.py:1751
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Wybierz zapisany styl kolorów JSON Custom1 z pliku /etc/enigma2/aglare, a następnie naciśnij przycisk OK, aby go zaimportować."
+
+#: plugin.py:1793
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Wybierz zapisany styl kolorów Custom2 JSON z /etc/enigma2/aglare, a następnie naciśnij OK, aby go zaimportować."
+
+#: plugin.py:2030
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Opis kanału Kolor:"
+
+#: plugin.py:2016
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Kolor pierwszego planu kanału:"
+
+#: plugin.py:2044
+msgid "Select channel list scrollbar foreground color."
+msgstr "Wybierz kolor pierwszego planu paska przewijania listy kanałów."
+
+#: plugin.py:2037
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Wybrany kanał Opis Kolor:"
+
+#: plugin.py:2023
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Wybrany kanał Kolor pierwszego planu:"
+
+#: plugin.py:1918
+msgid "Select channel selection PIG screen style."
+msgstr "Wybierz wybór kanału w stylu ekranu PIG."
+
+#: plugin.py:1911
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Styl wyboru kanału:"
+
+#: plugin.py:1925
+msgid "Select event view screen style."
+msgstr "Wybierz styl ekranu widoku zdarzeń."
+
+#: plugin.py:2871
+msgid "Select folder for Poster, Backdrop, Logo & Info"
+msgstr ""
+
+#: plugin.py:1802
+#, fuzzy
+msgid "Select font style."
+msgstr "Styl wyboru kanału:"
+
+#: plugin.py:1839
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr "Wybierz styl paska informacyjnego. Style5 wymusza wyłączenie ECM i umożliwia jedynie wyłączenie/CD dla PosterX i Xtraevent. Style6 wymusza WYŁĄCZENIE dla ECM, PosterX i Xtraevent."
+
+#: plugin.py:1686
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr "Wybierz główny kolor skóry. Niestandardowe = zapisz wartość szesnastkową RGB i procent przezroczystości. Niestandardowe2 = wybierz predefiniowany kolor i przezroczystość."
+
+#: plugin.py:1852 plugin.py:1894
+#, fuzzy
+msgid "Select posterx."
+msgstr "1 plakat"
+
+#: plugin.py:1880
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Drugi styl paska informacyjnego:"
+
+#: plugin.py:1672
+msgid "Select target Enigma2 image profile or Auto-Detect."
+msgstr ""
+
+#: plugin.py:1679
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr "Wybierz rozdzielczość skóry. Wymaga ponownego uruchomienia GUI."
+
+#: plugin.py:1773
+msgid "Select transparency for odem{}."
+msgstr "Wybierz przezroczystość dla odem{}."
+
+#: plugin.py:1695
+msgid "Select virtual keyboard style (Android 3D, Modern Dark Glass, or Classic)."
+msgstr ""
+
+#: plugin.py:1821
+msgid "Select volume style."
+msgstr "Wybierz styl głośności."
+
+#: plugin.py:2051
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr "Wybierz, które pola ECM będą wyświetlane, gdy skórka używa krótkiego MYEMUPARA."
+
+#: plugin.py:1860 plugin.py:1901
+msgid "Select xtraevent."
+msgstr "Wybierz xtraevent."
+
+#: plugin.py:1102
+msgid "Select {} color style to import"
+msgstr "Wybierz styl koloru {} do zaimportowania"
+
+#: plugin.py:2246
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Ustaw czas - minuta na pobranie tła"
+
+#: plugin.py:2220
+msgid "Set Time our - minute for Poster download"
+msgstr "Ustaw czas - minuta na pobranie plakatu"
+
+#: plugin.py:2144
+msgid "Settings Apikey Server"
+msgstr "Ustawienia serwera Apikey"
+
+#: plugin.py:2370
+msgid "Setup Aglare Skin Info"
+msgstr "Skonfiguruj informacje o skórze Aglare"
+
+#: plugin.py:2365
+msgid ""
+"Setup Aglare Skin v{1}\n"
+"Universal Image: {0}\n"
+"\n"
+"by Lululla @2020 & MNASR\n"
+"\n"
+"Support forum on linuxsat-support.com\n"
+"\n"
+"Skinner creator: Odem2014\n"
+"\n"
+"WebUI Interface:\n"
+"{2}"
+msgstr ""
+
+#: api_config.py:346
+msgid "Shadow Blue"
+msgstr "Cień Niebieski"
+
+#: plugin.py:2082
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#: plugin.py:2110
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#: plugin.py:1983
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Pokaż ikony reprezentujące gatunek każdego wydarzenia (np. akcja, komedia, dramat)"
+
+#: plugin.py:2096
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#: plugin.py:2089
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#: plugin.py:2117
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#: plugin.py:1965
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Wyświetlaj ikony wskazówek dla rodziców podczas wydarzeń, aby wskazać ocenę treści i dostosowanie do wieku."
+
+#: plugin.py:2075
+msgid "Show poster from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#: plugin.py:2103
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Pokaż plakat z filmu w folderze lokalnym"
+
+#: plugin.py:1865
+msgid "Shows date on infobar."
+msgstr "Pokazuje datę na pasku informacyjnym."
+
+#: plugin.py:1873
+msgid "Shows weather on infobar."
+msgstr "Pokazuje pogodę na pasku informacyjnym."
+
+#: plugin.py:1887
+msgid "Shows weather on second infobar."
+msgstr "Pokazuje pogodę na drugim pasku informacyjnym."
+
+#: api_config.py:829 api_config.py:850 api_config.py:871 api_config.py:892 api_config.py:914
+msgid "Sienna"
+msgstr ""
+
+#: api_config.py:347
+msgid "Silver Haze"
+msgstr "Srebrna Mgła"
+
+#: api_config.py:348
+msgid "Silver Slate"
+msgstr "Srebrny Łupek"
+
+#: plugin.py:1677
+msgid "Skin Resolution:"
+msgstr "Rozdzielczość skóry:"
+
+#: plugin.py:1806
+msgid "Skin Style:"
+msgstr "Styl skóry:"
+
+#: Aglare_Substitute.py:372 Aglare_Substitute.py:559
+msgid "Skip Event"
+msgstr ""
+
+#: api_config.py:349
+msgid "Slate Carbon"
+msgstr "Łupek węglowy"
+
+#: api_config.py:350
+msgid "Slate Dust"
+msgstr "Łupkowy pył"
+
+#: api_config.py:351
+msgid "Slate Fog"
+msgstr "Łupkowa mgła"
+
+#: api_config.py:352
+msgid "Slate Haze"
+msgstr "Łupkowa mgła"
+
+#: api_config.py:353
+msgid "Slate Mist"
+msgstr "Łupkowa mgła"
+
+#: api_config.py:354
+msgid "Slate Night"
+msgstr "Łupkowa noc"
+
+#: api_config.py:355
+msgid "Slate Ocean"
+msgstr "Łupkowy Ocean"
+
+#: api_config.py:356
+msgid "Smoke Slate"
+msgstr "Łupek dymny"
+
+#: api_config.py:357
+msgid "Smoky Blue"
+msgstr "Dymny błękit"
+
+#: api_config.py:358
+msgid "Smoky Steel"
+msgstr "Dymiąca stal"
+
+#: api_config.py:820 api_config.py:841 api_config.py:862 api_config.py:883 api_config.py:905
+msgid "SnowWhite"
+msgstr "Śnieżka"
+
+#: api_config.py:359
+#, fuzzy
+msgid "Soft Black"
+msgstr "Czarny"
+
+#: api_config.py:360
+#, fuzzy
+msgid "Soft Brown"
+msgstr "Brązowy"
+
+#: api_config.py:361
+#, fuzzy
+msgid "Soft Green"
+msgstr "Zielony"
+
+#: api_config.py:362
+msgid "Soft Haze"
+msgstr "Miękka mgła"
+
+#: api_config.py:363
+msgid "Soft Indigo"
+msgstr "Miękki indygo"
+
+#: api_config.py:364
+msgid "Soft Lavender"
+msgstr "Miękka lawenda"
+
+#: api_config.py:365
+msgid "Soft Mustard"
+msgstr "Miękka musztarda"
+
+#: api_config.py:366
+msgid "Soft Red"
+msgstr "Miękki czerwony"
+
+#: api_config.py:367
+msgid "Soft Steel"
+msgstr "Miękka stal"
+
+#: api_config.py:368
+#, fuzzy
+msgid "Soft White"
+msgstr "Śnieżka"
+
+#: plugin.py:102
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr "Źródło + Caid + Czytnik + Protokół + Serwer + Port + Czas ECM"
+
+#: api_config.py:995
+msgid "Source + Caid + ECM Time"
+msgstr ""
+
+#: api_config.py:997 plugin.py:95
+msgid "Source + Caid + Reader + ECM Time"
+msgstr "Źródło + Caid + Czytelnik + Czas ECM"
+
+#: api_config.py:999
+msgid "Source + Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr ""
+
+#: api_config.py:994 plugin.py:90
+msgid "Source + Prov + Caid + ECM Time"
+msgstr "Źródło + Prow. + Caid + Czas ECM"
+
+#: api_config.py:998 plugin.py:98
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr "Źródło + Prov + Caid + Protokół + Serwer + Port + Czas ECM"
+
+#: api_config.py:996
+msgid "Source + Prov + Caid + Reader + ECM Time"
+msgstr ""
+
+#: plugin.py:93
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr "Źródło + Prov + Caid + Serwer + Port + Czas ECM"
+
+#: Aglare_Substitute.py:150
+msgid "Standard Name (Translated)"
+msgstr "Nazwa standardowa (przetłumaczona)"
+
+#: plugin.py:2231
+msgid "Start downloading backdrop immediately"
+msgstr "Natychmiast rozpocznij pobieranie tła"
+
+#: plugin.py:2205
+msgid "Start downloading poster immediately"
+msgstr "Natychmiast rozpocznij pobieranie plakatu"
+
+#: api_config.py:369
+msgid "Steel Fog"
+msgstr "Stalowa mgła"
+
+#: api_config.py:370
+msgid "Steel Gray"
+msgstr "Stalowy szary"
+
+#: api_config.py:371
+msgid "Steel Mist"
+msgstr "Stalowa mgła"
+
+#: api_config.py:825 api_config.py:846 api_config.py:867 api_config.py:888 api_config.py:910
+msgid "SteelBlue"
+msgstr "Stalowy Niebieski"
+
+#: api_config.py:372
+#, fuzzy
+msgid "Stone Blue"
+msgstr "Stalowy Niebieski"
+
+#: api_config.py:373
+msgid "Stone Gray"
+msgstr "Kamienny szary"
+
+#: api_config.py:374
+#, fuzzy
+msgid "Storm Blue"
+msgstr "Stalowy Niebieski"
+
+#: api_config.py:375
+msgid "Storm Fog"
+msgstr "Burzowa mgła"
+
+#: api_config.py:376
+msgid "Storm Gray"
+msgstr "Burzowa Szarość"
+
+#: api_config.py:377
+msgid "Storm Haze"
+msgstr "Burzowa Mgła"
+
+#: api_config.py:378
+msgid "Storm Mist"
+msgstr "Burzowa Mgła"
+
+#: api_config.py:680 api_config.py:738 plugin.py:1653
+msgid "Style2"
+msgstr "Styl2"
+
+#: api_config.py:681 api_config.py:739 plugin.py:1654
+msgid "Style3"
+msgstr "Styl 3"
+
+#: api_config.py:682 api_config.py:740 plugin.py:1655
+msgid "Style4"
+msgstr "Styl 4"
+
+#: api_config.py:683 plugin.py:1656
+#, fuzzy
+msgid "Style5 CD"
+msgstr "Styl2"
+
+#: api_config.py:684 plugin.py:1657
+#, fuzzy
+msgid "Style6"
+msgstr "Styl2"
+
+#: api_config.py:685 api_config.py:741 plugin.py:1658
+msgid "Style7"
+msgstr ""
+
+#: Aglare_Substitute.py:226
+msgid "Substitution Settings"
+msgstr ""
+
+#: Aglare_Substitute.py:830
+msgid "Substitution removed successfully!"
+msgstr ""
+
+#: Aglare_Substitute.py:929
+msgid "Substitution saved to JSON successfully!"
+msgstr ""
+
+#: AglareImageBrowser.py:253
+msgid "Switched to %s. Press OK to Search"
+msgstr ""
+
+#: addons/WeatherSearch.py:304 addons/WeatherSearch.py:487
+msgid "System"
+msgstr ""
+
+#: plugin.py:306
+msgid "TEXT: Keybd"
+msgstr ""
+
+#: plugin.py:305
+msgid "TV/5: Check"
+msgstr ""
+
+#: api_config.py:379
+msgid "Tailwind Gray"
+msgstr "Szary wiatr tylny"
+
+#: plugin.py:1670
+msgid "Target Image Profile:"
+msgstr ""
+
+#: api_config.py:821 api_config.py:842 api_config.py:863 api_config.py:884 api_config.py:906
+msgid "Teal"
+msgstr "Cyraneczka"
+
+#: api_config.py:380
+msgid "Teal Smoke"
+msgstr "Turkusowy dym"
+
+#: plugin.py:2617
+msgid "The file %s is empty."
+msgstr "Plik %s jest pusty."
+
+#: plugin.py:2624
+msgid "The file %s was not found."
+msgstr "Nie znaleziono pliku %s."
+
+#: Aglare_Substitute.py:866
+msgid ""
+"This event name already exists in substitutions.json.\n"
+"Do you want to override it?"
+msgstr ""
+
+#: plugin.py:1956
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ta operacja umożliwia wyświetlenie gwiazdek ocen dla wydarzeń w oparciu o wybrane źródło ocen."
+
+#: plugin.py:2134
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ta operacja usuwa wszystkie pliki PNG z urządzenia folderu (tło plakatu)"
+
+#: Aglare_Substitute.py:241
+msgid "Title Preference"
+msgstr "Preferencje dotyczące tytułu"
+
+#: api_config.py:824 api_config.py:845 api_config.py:866 api_config.py:887 api_config.py:909
+msgid "Tomato"
+msgstr "Pomidor"
+
+#: plugin.py:1729
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr "Procent przejrzystości dla odem{}. 0 = WYŁ., 100 = całkowicie przezroczysty."
+
+#: api_config.py:381
+msgid "Twilight Blue"
+msgstr "Błękit Zmierzchu"
+
+#: AglareTVKeyboard.py:566
+msgid "UP/DOWN: Select Item   |   OK / GREEN: Confirm   |   YELLOW: Delete   |   LEFT: Back to Keys"
+msgstr ""
+
+#: Aglare_Substitute.py:557
+msgid "Un-Skip Event"
+msgstr ""
+
+#: plugin.py:3038
+msgid "Universal Customization Tool for Aglare Skin v%s"
+msgstr ""
+
+#: plugin.py:301
+msgid "Update"
+msgstr ""
+
+#: AglareTVKeyboard.py:562
+msgid "Use Selected (Green)"
+msgstr ""
+
+#: api_config.py:382
+msgid "Violet Night"
+msgstr "Fioletowa noc"
+
+#: AglareTVKeyboard.py:462
+msgid "Virtual Keyboard"
+msgstr ""
+
+#: plugin.py:1693
+msgid "Virtual Keyboard Style:"
+msgstr ""
+
+#: plugin.py:1821
+msgid "VolumeBar Style:"
+msgstr "Styl paska głośności:"
+
+#: api_config.py:642
+msgid "WQHD (2560x1440)"
+msgstr ""
+
+#: api_config.py:383
+msgid "Walnut"
+msgstr "Orzech włoski"
+
+#: api_config.py:384
+msgid "Warm Brass"
+msgstr "Ciepły mosiądz"
+
+#: api_config.py:385
+#, fuzzy
+msgid "Warm Brown"
+msgstr "Brązowy"
+
+#: plugin.py:2498 plugin.py:2563
+msgid ""
+"Warning: You are using default API keys!\n"
+"We strongly recommend configuring your own API keys in the plugin settings."
+msgstr ""
+
+#: addons/WeatherSearch.py:461
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Edytuj wpis"
+
+#: addons/WeatherSearch.py:302
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Lista wpisów"
+
+#: plugin.py:1708
+msgid "WebUI Port:"
+msgstr ""
+
+#: api_config.py:386 api_config.py:818 api_config.py:839 api_config.py:860 api_config.py:881 api_config.py:903
+msgid "White"
+msgstr "Biały"
+
+#: api_config.py:827 api_config.py:848 api_config.py:869 api_config.py:890 api_config.py:912
+msgid "YellowGreen"
+msgstr "ŻółtyZielony"
+
+#: addons/WeatherSearch.py:496
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Aby móc wyszukać kod lokalizacji, należy wprowadzić prawidłową nazwę miasta."
+
+#: plugin.py:2264
+msgid ""
+"[Checkskin] This operation checks if the skin has its components (not guaranteed)...\n"
+"Do you really want to continue?"
+msgstr ""
+
+#: plugin.py:2376
+msgid ""
+"[RemovePng] This operation will remove all PNGs from the device folder (Poster-Backdrop)...\n"
+"Do you really want to continue?"
+msgstr ""
+
+#: addons/WeatherSearch.py:280
+msgid "imperial system"
+msgstr "system imperialny"
+
+#: addons/WeatherSearch.py:280
+msgid "metric system"
+msgstr "system metryczny"
+
+#: addons/File_Commander.py:51
+msgid "play/show Files"
+msgstr "odtwarzaj/pokaż pliki"
+
+#: api_config.py:222
+msgid "tfrc"
+msgstr ""
+
+#: api_config.py:806
+msgid "volume2"
+msgstr "tom2"
+
+#: plugin.py:673
+msgid "window title foreground."
+msgstr "tytuł okna na pierwszym planie."
+
+#: plugin.py:1061
+msgid "{} color style exported to {}"
+msgstr "{} styl kolorów wyeksportowany do {}"
+
+#: plugin.py:1165
+msgid "{} preset data was not found in this file."
+msgstr "W tym pliku nie znaleziono gotowych danych {}."
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktywuj/Dezaktywuj ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktywuj/Dezaktywuj GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktywuj/dezaktywuj IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktywuj/Dezaktywuj MOŁOTOWA"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktywuj/Dezaktywuj PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktywuj/Dezaktywuj {}"
+
+msgid "Automatic"
+msgstr "Automatyczny"
+
+msgid "Customization tool for %s Skin"
+msgstr "Narzędzie do dostosowywania skórki %s"
+
+msgid "Directory creation error:"
+msgstr "Błąd tworzenia katalogu:"
+
+msgid "Download in progress…"
+msgstr "Pobieranie w toku…"
+
+msgid "Downloading Aglare..."
+msgstr "Pobieram Aglare..."
+
+msgid "Edit Event Name"
+msgstr "Edytuj nazwę wydarzenia"
+
+msgid "Error by processing the skin file: {}"
+msgstr "Błąd podczas przetwarzania pliku skórki: {}"
+
+msgid "Error downloading files!"
+msgstr "Błąd podczas pobierania plików!"
+
+msgid "Export Custom1 colors (OK)"
+msgstr "Eksportuj kolory niestandardowe 1 (OK)"
+
+msgid "Export Custom2 colors (OK)"
+msgstr "Eksportuj niestandardowe 2 kolory (OK)"
+
+msgid "File {} not found or empty"
+msgstr "Nie znaleziono pliku {} lub jest on pusty"
+
+msgid "Import Custom1 colors"
+msgstr "Importuj kolory niestandardowe1"
+
+msgid "Import Custom2 colors"
+msgstr "Importuj niestandardowe2 kolory"
+
+msgid "Installing updates..."
+msgstr "Instaluję aktualizacje..."
+
+msgid "JSON Write Error:"
+msgstr "Błąd zapisu JSON:"
+
+msgid "Load from /tmp/{}key.txt"
+msgstr "Załaduj z /tmp/{}key.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Kompilacja lokalna ({}) jest nowsza niż kompilacja serwerowa ({})."
+
+msgid "MENU: Settings"
+msgstr "MENU: Ustawienia"
+
+msgid "OMDB Only"
+msgstr "Tylko OMDB"
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Wsparcie skórek E2iplayer:"
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr "WŁ./WYŁ. Skórki wsparcia pomocniczego."
+
+msgid "Off"
+msgstr "Wyłączony"
+
+msgid "Personal API key for {}"
+msgstr "Osobisty klucz API dla {}"
+
+msgid "Save Selected"
+msgstr "Zapisz wybrane"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Wsparcie skórek E2iplayer:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Wsparcie skórek E2iplayer:"
+
+msgid "TMDB Only"
+msgstr "Tylko TMDB"
+
+msgid "Update URL not initialised – open the plugin once from the Plugins menu first."
+msgstr "Aktualizuj adres URL niezainicjowany – najpierw otwórz wtyczkę raz z menu Wtyczki."
+
+msgid "Update check failed: {}"
+msgstr "Sprawdzanie aktualizacji nie powiodło się: {}"
+
+msgid "Update package not found!"
+msgstr "Nie znaleziono pakietu aktualizacji!"
+
+msgid "You already have the latest version ({})."
+msgstr "Masz już najnowszą wersję ({})."
+
+msgid "odem{} color"
+msgstr "odem{} kolor"
+
+msgid "odem{} transparency"
+msgstr "odem{} przezroczystość"
+
+msgid "odem{} transparency %"
+msgstr "odem{} przezroczystość%"
+

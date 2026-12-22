@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <screen name="PluginBrowser" position="0,0" size="1920,1080" title="Plugin Browser" backgroundColor="background" flags="wfNoBorder">
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="1920,1080" zPosition="-99" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+    <eLabel position="36,96" size="1848,898" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="titletemp" />
+    <panel name="timedate" />
+    <widget source="list" render="Listbox" position="56,112" size="1808,820" foregroundColor="white" foregroundColorSelected="yellow" backgroundColor="mcolor2" backgroundColorSelected="mcolor5" transparent="1" enableWrapAround="1" zPosition="11" scrollbarMode="showOnDemand" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarWidth="10" scrollbarSliderBorderWidth="1">
+      <convert type="TemplatedMultiContent">{
+  "template": [
+    MultiContentEntryPixmapAlphaBlend(pos=(16, 18), size=(120, 60), png=3, flags=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER, cornerRadius=10),
+    MultiContentEntryText(pos=(152, 10), size=(710, 40), font=0, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=1, color=0x00ffffff, color_sel=0x00ffff00),
+    MultiContentEntryText(pos=(152, 52), size=(710, 34), font=1, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=2, color=0x007ee8b7, color_sel=0x00ffffff),
+    MultiContentEntryText(pos=(12, 96), size=(866, 2), text="", font=1, flags=RT_HALIGN_LEFT | RT_VALIGN_TOP, border_width=1, border_color=0x0050647c)
+  ],
+  "fonts": [gFont("Regular", 32), gFont("Regular", 24)],
+  "itemWidth": 890,
+  "itemHeight": 100,
+  "orientation": "orGrid"
+}</convert>
+    </widget>
+    <eLabel name="" position="1718,996" size="50,50" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget source="global.CurrentTime" position="1310,1016" size="380,46" render="Label" font="Regular; 26" transparent="1" halign="right" valign="center" zPosition="10" foregroundColor="yellow">
+      <convert type="AglareReceiverInfo">FlashInfo</convert>
+    </widget>
+  </screen>
+</skin>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <screen name="OpenSPAPlug" position="0,0" size="1920,1080" title="Plugins OpenSPA" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="menu" position="36,162" size="890,700" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" transparent="1" itemHeight="70" itemCornerRadius="14" />
+    <widget name="texto" position="50,100" size="850,45" valign="center" transparent="1" foregroundColor="green" backgroundColor="background" font="Regular; 28" halign="left" zPosition="77" />
+    <widget name="space" position="36,948" size="890,45" halign="center" font="Regular;30" transparent="1" foregroundColor="yellow" backgroundColor="background" />
+    <widget name="progreso" position="36,916" size="890,20" zPosition="3" borderWidth="1" borderColor="wpmc" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="10" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="spaEPGSelection" position="0,0" size="1920,1080" title="EPG Selection" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="menutemp3" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <eLabel name="" position="1598,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="OK" />
+    <eLabel name="" position="1658,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1718,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EPG" />
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1538,1018" size="52,52" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="1-9" />
+    <widget source="session.VideoPicture" render="Pig" position="1391,120" zPosition="1" size="494,272" backgroundColor="transparent" transparent="0" />
+    <widget source="Event" render="Label" position="1200,410" zPosition="2" size="570,40" font="Regular; 30" halign="left" backgroundColor="background" transparent="1">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1754,410" size="142,40" font="Regular; 30" transparent="1" halign="right" valign="center" zPosition="99" backgroundColor="background">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText" />
+    </widget>
+    <widget source="Event" render="Label" position="1200,460" zPosition="2" size="220,40" font="Regular; 30" halign="left" backgroundColor="background" transparent="1" valign="center">
+      <convert type="EventTime">StartTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="Progress" position="1425,475" size="345,10" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="10" zPosition="33">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1774,460" zPosition="2" size="120,40" font="Regular; 30" halign="right" backgroundColor="background" transparent="1" valign="center">
+      <convert type="EventTime">EndTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="1200,532" zPosition="2" size="692,469" font="Regular; 28" halign="left" backgroundColor="background" transparent="1" valign="top">
+      <convert type="EventName">ExtendedDescription</convert>
+    </widget>
+    <widget source="Event" render="AglarePoster" position="1200,118" size="184,276" zPosition="88" cornerRadius="14" />
+    <widget name="list" position="34,120" size="1099,850" itemHeight="50" EventFontSingle="Regular;30" EntryForegroundColor="white" EntryForegroundColorSelected="white" EntryForegroundColorNow="green" EntryForegroundColorNowSelected="yellow" EntryForegroundColorPast="hellgreen" EntryForegroundColorPastSelected="fresh" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" enableWrapAround="1" transparent="0" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" />
+  </screen>
+  <screen name="openSPATVGuide" position="0,0" size="1920,1080" title="Electronic Program Guide" backgroundColor="transparent" flags="wfNoBorder">
+    <widget source="session.VideoPicture" render="Pig" position="1391,120" zPosition="1" size="494,272" backgroundColor="transparent" transparent="0" />
+    <panel name="menutemp3" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="timeline_text" position="54,434" size="1830,30" font="Regular; 22" selectionDisabled="1" halign="top" transparent="1" zPosition="2" BackgroundColor="background" />
+    <widget name="list" position="54,471" size="1830,500" itemHeight="60" scrollbarMode="showNever" EntryBackgroundColor="#07444a" EntryBackgroundColorSelected="#c70dc9" EntryBorderColor="grey" transparent="1" />
+    
+    <widget name="lab1" position="54,491" size="1830,390" halign="center" transparent="0" valign="center" zPosition="20" backgroundColor="background" />
+    <widget name="timeline_now" position="74,471" size="13,500" pixmap="epg/timeline-now2.png" alphatest="blend" zPosition="21" />
+    <widget name="bouquetlist" position="54,471" size="1830,500" itemHeight="35" scrollbarMode="showNever" foregroundColor="gold" backgroundColor="background" transparent="0" zPosition="4" />
+    <widget name="timeline_now" position="34,471" size="18,495" pixmap="epg/timeline-now.png" alphatest="blend" zPosition="3" transparent="1" />
+    
+    <widget source="Event" render="AglarePoster" position="1200,118" size="184,276" zPosition="88" cornerRadius="14" />
+    <widget source="Event" render="Label" position="56,120" zPosition="2" size="970,40" font="Regular; 30" halign="left" backgroundColor="background" transparent="1">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="Event" render="Label" position="56,168" zPosition="2" size="220,40" font="Regular; 30" halign="left" backgroundColor="background" transparent="1" valign="center">
+      <convert type="EventTime">StartTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="Progress" position="284,183" size="750,10" backgroundColor="progbg" foregroundColor="red,yellow,green,horizontal" cornerRadius="10" zPosition="33">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1040,168" zPosition="2" size="120,40" font="Regular; 30" halign="right" backgroundColor="background" transparent="1">
+      <convert type="EventTime">EndTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="56,216" zPosition="2" size="1128,140" font="Regular; 28" halign="left" backgroundColor="background" transparent="1" valign="top">
+      <convert type="EventName">ExtendedDescription</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1040,120" size="142,40" font="Regular; 30" transparent="1" halign="left" valign="center" zPosition="99" backgroundColor="background">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText" />
+    </widget>
+    <widget alphatest="blend" name="timeline0" pixmap="epg/timeline.png" position="37,471" size="1,495" zPosition="2" />
+    <widget alphatest="blend" name="timeline1" pixmap="epg/timeline.png" position="37,471" size="1,495" zPosition="2" />
+    <widget alphatest="blend" name="timeline2" pixmap="epg/timeline.png" position="37,471" size="1,495" zPosition="2" />
+    <widget alphatest="blend" name="timeline3" pixmap="epg/timeline.png" position="37,471" size="1,495" zPosition="2" />
+    <widget alphatest="blend" name="timeline4" pixmap="epg/timeline.png" position="37,471" size="1,495" zPosition="2" />
+    <widget alphatest="blend" name="timeline5" pixmap="epg/timeline.png" position="37,471" size="1,495" zPosition="2" />
+    <widget source="Event" render="Label" position="56,358" size="1128,38" halign="right" font="Regular; 28" transparent="1" backgroundColor="background" zPosition="5" foregroundColor="yellow">
+      <convert type="EventName">GenreList</convert>
+    </widget>
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="40,412" size="850,3" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="1030,412" size="850,3" zPosition="99" />
+    <eLabel name="" position="895,396" size="132,40" font="icomoon; 36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    <eLabel name="" position="1598,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="OK" />
+    <eLabel name="" position="1658,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1718,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EPG" />
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1538,1018" size="52,52" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="1-9" />
+  </screen>
+  <screen flags="wfNoBorder" name="spazeTeamMenu" position="0,100" size="1920,1080" title="Home Menu" zPosition="10" backgroundColor="transparent">
+    
+    
+    <widget name="seleccion" position="3,922" size="0,0" zPosition="16" transparent="0" alphatest="blend" />
+    <widget name="estado" position="288,1060" zPosition="1" size="1500,1" font="Regular;24" valign="center" halign="center" transparent="1" foregroundColor="transparent" backgroundColor="transparent" />
+    <widget pixmap="icons/sep2.png" name="imagen1" position="353,862" size="0,0" alphatest="blend" zPosition="-8" halign="center" />
+    <widget name="texto1p" position="275,862" size="194,60" halign="center" transparent="1" zPosition="6" font="Regular; 27" foregroundColor="foreground" valign="center" noWrap="1" backgroundColor="black" />
+    <widget name="texto1" position="276,862" size="194,60" halign="center" transparent="0" zPosition="7" font="Regular; 26" valign="center" foregroundColor="white" backgroundColor="igsd" />
+    <widget name="imagen2" pixmap="icons/sep2.png" position="510,862" size="0,0" alphatest="blend" zPosition="-8" halign="center" />
+    <widget name="texto2p" position="494,862" size="194,60" halign="center" transparent="1" zPosition="6" font="Regular; 27" foregroundColor="white" valign="center" noWrap="1" backgroundColor="black" />
+    <widget name="texto2" position="494,862" size="194,60" halign="center" transparent="0" zPosition="7" font="Regular; 26" valign="center" foregroundColor="white" backgroundColor="igsd" />
+    <widget name="imagen3" pixmap="icons/sep2.png" position="722,862" size="0,0" alphatest="blend" zPosition="-8" halign="center" />
+    <widget name="texto3p" position="707,862" size="194,60" halign="center" transparent="1" zPosition="6" font="Regular; 27" foregroundColor="white" valign="center" noWrap="1" backgroundColor="black" />
+    <widget name="texto3" position="707,862" size="194,60" halign="center" transparent="0" zPosition="7" font="Regular; 26" valign="center" foregroundColor="white" backgroundColor="igsd" />
+    <widget name="imagen4" pixmap="icons/sep2.png" position="936,862" size="0,0" alphatest="blend" zPosition="-8" valign="center" halign="center" />
+    <widget name="texto4p" position="920,862" size="194,60" halign="center" transparent="1" zPosition="6" font="Regular; 27" foregroundColor="white" valign="center" noWrap="1" backgroundColor="black" />
+    <widget name="texto4" position="920,862" size="194,60" halign="center" transparent="0" zPosition="7" font="Regular; 26" valign="center" foregroundColor="white" backgroundColor="igsd" />
+    <widget name="imagen5" pixmap="icons/sep2.png" position="1150,862" size="0,0" alphatest="blend" zPosition="-8" halign="center" />
+    <widget name="texto5p" position="1133,862" size="194,60" halign="center" transparent="1" zPosition="6" font="Regular; 27" foregroundColor="white" valign="center" noWrap="1" backgroundColor="black" />
+    <widget name="texto5" position="1133,862" size="194,60" halign="center" transparent="0" zPosition="7" font="Regular; 26" valign="center" foregroundColor="white" backgroundColor="igsd" />
+    <widget name="imagen6" pixmap="icons/sep2.png" position="1361,862" size="0,0" alphatest="blend" zPosition="-8" halign="center" />
+    <widget name="texto6p" position="1346,862" size="194,60" halign="center" transparent="1" zPosition="6" font="Regular; 27" foregroundColor="white" valign="center" noWrap="1" backgroundColor="black" />
+    <widget name="texto6" position="1346,862" size="194,60" halign="center" transparent="0" zPosition="7" font="Regular; 26" valign="center" foregroundColor="white" backgroundColor="igsd" />
+    <widget name="imagen7" pixmap="icons/sep2.png" position="1576,862" size="0,0" alphatest="blend" zPosition="-8" halign="center" />
+    <widget name="texto7p" position="1559,862" size="194,60" halign="center" transparent="1" zPosition="6" font="Regular; 27" foregroundColor="white" valign="center" noWrap="1" backgroundColor="black" />
+    <widget name="texto7" position="1559,862" size="194,60" halign="center" transparent="0" zPosition="7" font="Regular; 26" valign="center" foregroundColor="white" backgroundColor="igsd" />
+    <ePixmap pixmap="top_logo.png" position="107,872" size="40,40" alphatest="on" transparent="0" zPosition="98" />
+    <eLabel name="" position="269,862" size="1,60" backgroundColor="white" />
+    <eLabel name="" position="483,862" size="1,60" backgroundColor="white" />
+    <eLabel name="" position="696,862" size="1,60" backgroundColor="white" />
+    <eLabel name="" position="909,862" size="1,60" backgroundColor="white" />
+    <eLabel name="" position="1122,862" size="1,60" backgroundColor="white" />
+    <eLabel name="" position="1335,862" size="1,60" backgroundColor="white" />
+    <eLabel name="" position="1548,862" size="1,60" backgroundColor="white" />
+    <eLabel name="" position="0,854" size="1920,76" zPosition="-10" transparent="0" />
+    <eLabel name="" position="0,852" size="1920,80" zPosition="-11" foregroundColor="white" />
+    <eLabel name="" position="0,850" size="1920,84" zPosition="-12" backgroundColor="white" />
+    <eLabel name="" position="1761,862" size="1,60" backgroundColor="white" />
+    <widget name="estado2" position="1806,868" zPosition="-1" size="63,48" font="Regular; 25" valign="center" halign="center" transparent="1" backgroundColor="black" text="1/7" foregroundColor="yellow" />
+  </screen>
+  <screen name="spzCAMD" position="center,center" size="1920,1080" title="" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="36,506" size="400,3" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="524,506" size="400,3" zPosition="99" />
+    <eLabel name="" position="416,490" size="132,40" font="icomoon; 36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    <widget name="config" position="36,98" size="850,360" font="Regular; 28" itemHeight="45" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <widget alphatest="blend" name="check" pixmap="icons/selectioncross.png" position="888,100" size="45,45" transparent="1" zPosition="2" />
+    <widget font="Regular; 27" name="info" position="36,538" size="890,455" backgroundColor="background" halign="left" transparent="1" foregroundColor="grdd7" />
+    <widget name="HelpWindow" position="1021,598" size="758,170" alphatest="blend" transparent="1" conditional="HelpWindow" zPosition="99" />
+    <widget name="list" position="0,0" size="0,0" font="Regular;10" transparent="1" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+</skin>

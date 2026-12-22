@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <screen name="GraphMultiEPG" position="0,0" size="1920,1080" title="Electronic Program Guide" backgroundColor="background" flags="wfNoBorder">
+    <panel name="timedate" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget source="Title" render="Label" position="90,34" size="1223,52" font="Regular; 32" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+    <ePixmap pixmap="top_logo.png" position="42,39" size="40,40" alphatest="on" transparent="0" zPosition="98" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="3" position="36,90" size="1280,3" zPosition="99" />
+    <eLabel name="" position="29,30" size="1305,386" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+    <widget source="session.VideoPicture" render="Pig" position="1376,126" zPosition="1" size="494,272" backgroundColor="transparent" transparent="0" cornerRadius="14" />
+    <widget source="Event" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="170,200" zPosition="2" size="850,180" font="Regular; 28" halign="left" backgroundColor="background" transparent="1" valign="top">
+      <convert type="EventName">ExtendedDescription</convert>
+    </widget>
+    <widget source="Event" render="Label" position="44,140" zPosition="2" size="220,40" font="Regular;30" halign="right" backgroundColor="background" transparent="1">
+      <convert type="EventTime">StartTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1028,140" zPosition="2" size="120,40" font="Regular;30" halign="left" backgroundColor="background" transparent="1">
+      <convert type="EventTime">EndTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="Progress" position="274,152" size="746,10" backgroundColor="progbg" cornerRadius="5" zPosition="33" foregroundColor="yellow">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="Event" render="AglarePoster" position="1138,126" size="184,276" zPosition="99" cornerRadius="14" />
+    <widget name="timeline0" pixmap="epg/timeline.png" position="54,455" size="2,500" zPosition="1" />
+    <widget name="timeline1" pixmap="epg/timeline.png" position="54,455" size="2,500" zPosition="1" />
+    <widget name="timeline2" pixmap="epg/timeline.png" position="54,455" size="2,500" zPosition="1" />
+    <widget name="timeline3" pixmap="epg/timeline.png" position="54,455" size="2,500" zPosition="1" />
+    <widget name="timeline4" pixmap="epg/timeline.png" position="54,455" size="2,500" zPosition="1" />
+    <widget name="timeline5" pixmap="epg/timeline.png" position="54,455" size="2,500" zPosition="1" />
+    <widget source="session.CurrentService" render="Label" position="1376,88" size="492,40" font="Regular; 30" borderWidth="1" backgroundColor="background" transparent="1" halign="center" zPosition="5" valign="center" noWrap="1" foregroundColor="foreground">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <eLabel backgroundColor="wpmc" cornerRadius="0" position="0,0" size="1920,1080" zPosition="-99" />
+    <widget source="Event" render="Label" position="170,90" zPosition="2" size="850,40" font="Regular; 30" halign="left" backgroundColor="background" transparent="1">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1022,90" size="142,40" font="Regular;30" transparent="1" halign="left" valign="center" zPosition="99" backgroundColor="background">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText">InMinutes</convert>
+    </widget>
+    <widget name="timeline_text" position="54,418" size="1780,30" font="Regular; 22" selectionDisabled="1" halign="left" transparent="1" zPosition="2" backgroundColor="background" foregroundColor="white" />
+    <widget name="list" position="54,455" size="1780,500" itemHeight="60" ServiceFont="Regular;28" EntryFont="Regular;22" ServiceForegroundColor="foreground" ServiceForegroundColorSelected="white" ServiceBackgroundColor="mcolor2" ServiceBackgroundColorSelected="mcolor5" ServiceBorderColor="grey" EntryForegroundColor="white" EntryForegroundColorSelected="white" EntryForegroundColorNow="yellow" EntryBackgroundColor="mcolor2" EntryBackgroundColorNow="mcolor3" EntryBackgroundColorSelected="mcolor5" EntryBorderColor="grey" EventBorderWidth="1" ServiceBorderWidth="1" EventNamePadding="6" ServiceNamePadding="6" scrollbarMode="showNever" transparent="1" />
+    <widget name="timeline_now" position="50,455" size="5,500" pixmap="epg/timeline-now_3.png" alphatest="blend" zPosition="21" transparent="1" />
+    <widget source="Event" render="Label" position="720,384" size="300,30" foregroundColor="yellow" backgroundColor="background" transparent="1" font="Regular;27" halign="right">
+      <convert type="EventName">SmallRating</convert>
+    </widget>
+    <widget source="Event" render="Label" position="170,384" size="540,30" foregroundColor="grdd7" backgroundColor="background" transparent="1" font="Regular;27" halign="left">
+      <convert type="EventName">Genre</convert>
+    </widget>
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="GraphMultiEPGList" position="0,0" size="1920,1080" title="Electronic Program Guide" backgroundColor="background" flags="wfNoBorder">
+    <panel name="timedate" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget source="Title" render="Label" position="90,34" size="1223,52" font="Regular; 32" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+    <ePixmap pixmap="top_logo.png" position="42,39" size="40,40" alphatest="on" transparent="0" zPosition="98" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="3" position="36,90" size="1280,3" zPosition="99" />
+    <eLabel backgroundColor="wpmc" cornerRadius="0" position="0,0" size="1920,1080" zPosition="-99" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+    <widget source="Event" render="Progress" position="1564,478" size="220,10" backgroundColor="progbg" foregroundColor="yellow" cornerRadius="5" zPosition="33">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1787,461" zPosition="2" size="120,40" font="Regular;30" halign="left" backgroundColor="background" transparent="1">
+      <convert type="EventTime">EndTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1339,461" zPosition="2" size="220,40" font="Regular;30" halign="right" backgroundColor="background" transparent="1">
+      <convert type="EventTime">StartTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1339,416" zPosition="2" size="450,40" font="Regular; 30" halign="left" backgroundColor="background" transparent="1" noWrap="1">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="Event" render="Label" position="1768,416" size="142,40" font="Regular;30" transparent="1" halign="right" valign="center" zPosition="99" backgroundColor="background">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText">InMinutes</convert>
+    </widget>
+    <widget name="timeline_text" position="34,92" size="1290,40" selectionDisabled="1" zPosition="1" transparent="1" halign="left" font="Regular; 24" backgroundColor="background" foregroundColor="white" />
+    <widget name="list" position="34,132" size="1290,840" itemHeight="60" ServiceFont="Regular;28" EntryFont="Regular;22" ServiceForegroundColor="foreground" ServiceForegroundColorSelected="white" ServiceBackgroundColor="mcolor2" ServiceBackgroundColorSelected="mcolor5" ServiceBorderColor="grey" EntryForegroundColor="white" EntryForegroundColorSelected="white" EntryForegroundColorNow="yellow" EntryBackgroundColor="mcolor2" EntryBackgroundColorNow="mcolor3" EntryBackgroundColorSelected="mcolor5" EntryBorderColor="grey" EventBorderWidth="1" ServiceBorderWidth="1" EventNamePadding="6" ServiceNamePadding="6" scrollbarMode="showNever" transparent="1" />
+    <widget name="timeline_now" position="34,132" zPosition="10" size="5,840" pixmap="epg/timeline-now_3.png" alphatest="blend" />
+    <widget name="timeline0" pixmap="epg/timeline.png" position="38,132" size="2,840" zPosition="1" />
+    <widget name="timeline1" pixmap="epg/timeline.png" position="38,132" size="2,840" zPosition="1" />
+    <widget name="timeline2" pixmap="epg/timeline.png" position="38,132" size="2,840" zPosition="1" />
+    <widget name="timeline3" pixmap="epg/timeline.png" position="38,132" size="2,840" zPosition="1" />
+    <widget name="timeline4" pixmap="epg/timeline.png" position="38,132" size="2,840" zPosition="1" />
+    <widget name="timeline5" pixmap="epg/timeline.png" position="38,132" size="2,840" zPosition="1" />
+    <widget source="session.VideoPicture" render="Pig" position="1376,102" zPosition="1" size="494,272" backgroundColor="transparent" transparent="0" cornerRadius="14" />
+    <widget source="Event" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="1339,532" zPosition="2" size="556,448" font="Regular; 28" halign="left" backgroundColor="background" transparent="1" valign="top">
+      <convert type="EventName">ExtendedDescription</convert>
+    </widget>
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="29,30" size="1305,977" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  </screen>
+</skin>

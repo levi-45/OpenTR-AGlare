@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+<screen name="FNChbbTV" position="0,0" size="1920,1080" title="HbbTVplay" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp2short" />
+    
+    <widget name="pic" position="1320,180" size="320,192" zPosition="12" alphatest="blend" transparent="1" />
+    
+    <widget name="Lista" position="36,110" size="1220,760" zPosition="2" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemHeight="52" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" backgroundColor="background" transparent="1" valign="center" font="Regular;30" />
+    
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="40,900" size="534,3" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="706,900" size="534,3" zPosition="99" />
+    <eLabel position="574,882" size="132,40" font="icomoon;36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    
+    <ePixmap position="45,935" size="44,44" zPosition="10" pixmap="menu/item-count.png" alphatest="blend" transparent="1" />
+    <widget name="count" position="100,928" size="760,56" backgroundColor="background" transparent="1" font="Regular;28" valign="center" halign="left" zPosition="10" foregroundColor="yellow" />
+    <eLabel position="960,928" size="180,56" backgroundColor="background" transparent="1" font="Regular;28" text="Info" valign="center" zPosition="10" halign="right" foregroundColor="white" />
+    <ePixmap position="1160,935" size="44,44" zPosition="10" pixmap="menu/item-count.png" alphatest="blend" transparent="1" />
+    
+    <widget name="key_red" position="32,1016" size="300,45" zPosition="11" font="Regular;30" halign="center" valign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <widget name="key_green" position="342,1016" size="300,45" zPosition="11" font="Regular;30" halign="center" valign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <widget name="key_yellow" position="652,1016" size="300,45" zPosition="11" font="Regular;30" halign="center" valign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <widget name="key_blue" position="962,1016" size="300,45" zPosition="11" font="Regular;30" halign="center" valign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="3" position="42,994" size="280,8" zPosition="11" />
+    <eLabel backgroundColor="buttonsc,green,buttonsc,horizontal" cornerRadius="3" position="352,994" size="280,8" zPosition="11" />
+    <eLabel backgroundColor="buttonsc,yellow,buttonsc,horizontal" cornerRadius="3" position="662,994" size="280,8" zPosition="11" />
+    <eLabel backgroundColor="buttonsc,blue,buttonsc,horizontal" cornerRadius="3" position="972,994" size="280,8" zPosition="11" />
+    
+    <widget font="Regular;24" render="Label" position="1577,80" size="202,41" source="session.MSNWeather" transparent="1" zPosition="3" halign="right" valign="center" backgroundColor="background">
+      <convert type="MSNWeather">temperature_current</convert>
+    </widget>
+    <widget alphatest="blend" render="MSNWeatherPixmap" position="1797,83" size="35,35" source="session.MSNWeather" transparent="1" zPosition="5" backgroundColor="transparent">
+      <convert type="MSNWeather">weathericon,current,/usr/share/enigma2/Estuary/weather_icons/small/,png</convert>
+    </widget>
+    
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" zPosition="-1" />
+    <eLabel position="1660,826" size="180,180" font="icomoon;100" text="" halign="center" zPosition="99" transparent="1" />
+    
+    <eLabel position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="12" text="EXIT" />
+  </screen>
+  <screen name="FNCinfo" position="0,0" size="1920,1080" title="System Info" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp2short" />
+    
+    <widget name="myText" position="370,120" size="880,720" font="Console;28" halign="left" valign="top" backgroundColor="background" transparent="1" zPosition="5" />
+    
+    <widget source="list" render="Listbox" position="36,120" size="300,720" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" zPosition="10" itemHeight="80">
+      <convert type="TemplatedMultiContent">
+            {
+                "template": [
+                    MultiContentEntryText(
+                        pos=(30,0),
+                        size=(820,80),
+                        flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER,
+                        text=0
+                    )
+                ],
+
+                "fonts": [
+                    gFont("Regular",32)
+                ],
+
+                "itemHeight": 80
+            }
+        </convert>
+    </widget>
+    
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="36,858" size="534,3" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="706,858" size="534,3" zPosition="99" />
+    <eLabel position="574,840" size="132,40" font="icomoon;36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    
+    <widget name="cpuUsage" position="60,880" size="300,40" backgroundColor="background" font="Regular;28" transparent="1" halign="left" valign="center" foregroundColor="white" zPosition="5" />
+    <widget source="session.CurrentService" render="Label" position="380,880" size="120,40" font="Regular;28" transparent="1" zPosition="5" halign="left" valign="center" backgroundColor="background" foregroundColor="yellow">
+      <convert type="FNCpuUge">$0</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Progress" position="520,895" size="680,10" borderWidth="1" borderColor="mcolor5" backgroundColor="mcolor2" foregroundColor="mcolor5" zPosition="5">
+      <convert type="FNCpuUge">$0</convert>
+    </widget>
+    
+    <widget name="MemFreeShort" position="60,940" size="440,40" zPosition="5" font="Regular;28" halign="left" valign="center" transparent="1" backgroundColor="background" foregroundColor="white" text="System memory usage:" />
+    <widget source="session.Event_Now" render="Progress" position="520,955" size="680,10" borderWidth="1" borderColor="mcolor5" backgroundColor="mcolor2" foregroundColor="mcolor5" zPosition="5">
+      <convert type="FNCpiLayInfo">MemTotal</convert>
+    </widget>
+    
+    <eLabel position="1285,880" size="260,40" backgroundColor="background" font="Regular;28" transparent="1" text="Version Info" halign="left" valign="center" foregroundColor="yellow" zPosition="5" />
+    <eLabel position="1285,930" size="110,40" backgroundColor="background" font="Regular;26" transparent="1" text="Build:" halign="left" valign="center" foregroundColor="white" zPosition="5" />
+    <widget name="imageInfo" position="1400,930" size="480,40" font="Regular;26" halign="left" transparent="1" valign="center" backgroundColor="background" foregroundColor="yellow" zPosition="5" />
+    <eLabel position="1285,970" size="150,40" backgroundColor="background" font="Regular;26" transparent="1" text="Upgrade:" halign="left" valign="center" foregroundColor="white" zPosition="5" />
+    <widget name="lastUpgrade" position="1440,970" size="440,40" font="Regular;26" halign="left" transparent="1" valign="center" backgroundColor="background" foregroundColor="yellow" zPosition="5" />
+    
+    <widget font="Regular;24" render="Label" position="1577,80" size="202,41" source="session.MSNWeather" transparent="1" zPosition="3" halign="right" valign="center" backgroundColor="background">
+      <convert type="MSNWeather">temperature_current</convert>
+    </widget>
+    <widget alphatest="blend" render="MSNWeatherPixmap" position="1797,83" size="35,35" source="session.MSNWeather" transparent="1" zPosition="5" backgroundColor="transparent">
+      <convert type="MSNWeather">weathericon,current,/usr/share/enigma2/Estuary/weather_icons/small/,png</convert>
+    </widget>
+    
+    <eLabel position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="12" text="EXIT" />
+  </screen>
+  <screen name="DreamCC" position="0,0" size="1920,1080" title="PB Camd Manager" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <eLabel position="36,126" size="890,38" transparent="1" halign="left" text="CAM" zPosition="2" font="Regular; 32" backgroundColor="background" foregroundColor="yellow" padding="20,0" textPadding="20,0" />
+    <widget name="menu" position="36,180" size="890,650" font="Regular; 28" itemHeight="50" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" padding="20,0" textPadding="20,0" />
+    <eLabel position="997,615" size="608,35" transparent="1" halign="left" text="ECM Info" zPosition="2" font="Regular; 27" backgroundColor="background" foregroundColor="yellow" />
+    <widget name="ecminfo" position="997,654" size="608,328" zPosition="5" font="Regular; 24" backgroundColor="background" transparent="1" scrollbarMode="showOnDemand" foregroundColor="green" valign="top" />
+    <widget name="description" position="36,896" size="890,100" halign="center" valign="center" font="Regular; 26" transparent="1" backgroundColor="background" />
+    <eLabel name="" position="1598,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="OK" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="3" position="42,994" size="280,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,green,buttonsc,horizontal" cornerRadius="3" position="352,994" size="280,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,yellow,buttonsc,horizontal" cornerRadius="3" position="662,994" size="280,8" zPosition="-11" />
+    <eLabel backgroundColor="buttonsc,blue,buttonsc,horizontal" cornerRadius="3" position="972,994" size="280,8" zPosition="-11" />
+    <eLabel text="Stop" position="32,1016" size="300,45" zPosition="11" font="Regular; 30" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <eLabel text="Start" position="342,1016" size="300,45" zPosition="11" font="Regular; 30" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <eLabel text="Cron Manager" position="652,1016" size="300,45" zPosition="11" font="Regular; 30" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <eLabel text="Install" position="962,1016" size="300,45" zPosition="11" font="Regular; 30" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="36,866" size="400,3" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="524,866" size="400,3" zPosition="99" />
+    <eLabel name="" position="416,850" size="132,40" font="icomoon; 36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="pManager" position="0,0" size="1920,1080" title="pManager" flags="wfNoBorder" backgroundColor="transparent">
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="1920,1080" zPosition="-99" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+    <panel name="titletemp" />
+    <panel name="timedate" />
+    
+    <eLabel position="36,96" size="900,808" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" />
+    
+    <eLabel position="1000,96" size="900,808" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" />
+    <widget name="myPic0" position="42,98" size="888,804" zPosition="12" alphatest="blend" borderWidth="2" borderColor="background" transparent="1" backgroundColor="igsd" cornerRadius="8" />
+    <widget name="myPic1" position="1010,98" size="888,804" zPosition="7" alphatest="blend" borderWidth="2" borderColor="background" transparent="1" backgroundColor="background" cornerRadius="8" />
+    <widget source="mainList" render="Listbox" position="46,100" size="880,800" enableWrapAround="1" transparent="1" scrollbarMode="showNever" zPosition="99" itemHeight="100" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" itemCornerRadiusSelected="8" valign="center">
+      <convert type="TemplatedMultiContent">
+            {
+                "template": [
+                    MultiContentEntryPixmapAlphaBlend(
+                        pos=(16,29),
+                        size=(32,32),
+                        png=0,
+                        flags=BT_SCALE
+                    ),
+
+                    MultiContentEntryText(
+                        pos=(75,3),
+                        size=(750,44),
+                        font=0,
+                        flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER,
+                        text=1,
+                        color=0x00ffffff,
+                        color_sel=0x00ffffff
+                    ),
+
+                    MultiContentEntryText(
+                        pos=(75,51),
+                        size=(750,38),
+                        font=1,
+                        flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER,
+                        text=2,
+                        color=0x0067b0c2,
+                        color_sel=0x00ffffff
+                    )
+                ],
+
+                "fonts": [
+                    gFont("Regular", 32),
+                    gFont("Regular", 26)
+                ],
+
+                "itemHeight": 100
+            }
+        </convert>
+    </widget>
+    <widget source="extraList" render="Listbox" position="1014,100" size="880,800" enableWrapAround="1" transparent="1" scrollbarMode="showNever" zPosition="99" itemHeight="73" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" itemCornerRadiusSelected="8" valign="center">
+      <convert type="TemplatedMultiContent">
+            {
+                "template": [
+                    MultiContentEntryPixmapAlphaBlend(
+                        pos=(16,20),
+                        size=(32,32),
+                        png=0,
+                        flags=BT_SCALE
+                    ),
+
+                    MultiContentEntryText(
+                        pos=(72,0),
+                        size=(680,73),
+                        font=0,
+                        flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER,
+                        text=1,
+                        color=0x00ffffff,
+                        color_sel=0x00ffffff
+                    )
+                ],
+
+                "fonts": [
+                    gFont("Regular", 30)
+                ],
+
+                "itemHeight": 73
+            }
+        </convert>
+    </widget>
+    <widget name="description" position="46,913" size="1236,90" zPosition="10" font="Regular;27" halign="left" valign="center" transparent="1" backgroundColor="background" foregroundColor="yellow" />
+    <eLabel position="1313,1028" size="115,35" transparent="1" backgroundColor="background" font="Regular;27" text="Items:" halign="right" valign="center" />
+    <widget name="countR" position="1429,1028" size="43,35" zPosition="99" valign="center" halign="center" foregroundColor="yellow" backgroundColor="background" font="Regular;27" transparent="1" />
+    <eLabel position="1598,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="1" text="OK" />
+    <eLabel position="1658,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="1" text="MENU" />
+  </screen>
+  <screen name="UserScript" position="0,0" size="1920,1080" title="PurE2 Script Starter" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <widget source="list" render="Listbox" position="36,89" size="890,553" enableWrapAround="1" transparent="1" scrollbarMode="showOnDemand" zPosition="3" itemHeight="79">
+      <convert type="TemplatedMultiContent">
+                {"template":[
+                MultiContentEntryPixmapAlphaBlend(pos=(12,4),size=(90,70),png=0),
+                MultiContentEntryText(pos=(130,2),size=(750,60),font=0,flags=RT_HALIGN_LEFT|RT_VALIGN_TOP,text=1, color = 0x00e2e2e2, color_sel = 0x00ffffff), 
+                MultiContentEntryText(pos=(130,40),size=(750,70),font=1,flags=RT_HALIGN_LEFT|RT_VALIGN_TOP,text=2, color = 0x000e6583, color_sel = 0x00ffffff), 
+                 ],
+                "fonts": [gFont("Regular", 32), gFont("Regular", 26)],
+                "itemHeight": 79
+                  }
+              </convert>
+    </widget>
+    <widget name="page" position="997,960" size="180,35" zPosition="3" valign="center" halign="left" font="Regular; 26" transparent="1" backgroundColor="background" />
+    <widget name="key_red" position="32,1016" size="300,45" zPosition="11" font="Regular; 30" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
+    <eLabel name="" position="1598,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="OK" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <ePixmap position="1180,955" size="44,44" zPosition="10" pixmap="menu/item-count.png" alphatest="blend" />
+    <eLabel backgroundColor="buttonsc,red,buttonsc,horizontal" cornerRadius="3" position="42,994" size="280,8" zPosition="-11" />
+  </screen>
+  <screen name="camrestartdialog" position="419,72" size="1081,127" title="Cam Restarter" flags="wfNoBorder">
+    <widget source="Title" render="Label" position="114,20" size="955,52" zPosition="2" halign="left" font="Regular; 36" backgroundColor="background" transparent="1" valign="center" foregroundColor="white" />
+    <widget name="text" position="114,70" size="955,35" font="Regular;27" transparent="1" />
+    <widget name="QuestionPixmap" pixmap="icons/input_question.png" position="11,23" size="80,80" />
+    <widget name="list" position="121,121" size="945,393" transparent="1" font="Regular;26" itemHeight="32" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" scrollbarMode="showNever" />
+    <applet type="onLayoutFinish">
+# this should be factored out into some helper code, but currently demonstrates applets.
+from enigma import eSize, ePoint
+
+orgwidth = self.instance.size().width()
+orgpos = self.instance.position()
+textsize = self["text"].getSize()
+
+# y size still must be fixed in font stuff...
+textsize = (textsize[0] + 80, textsize[1] + 80)
+offset = 127
+wsizex = textsize[0] + 85 + offset
+wsizey = textsize[1] + offset
+if (600 &gt; wsizex):
+	wsizex = 600
+wsize = (wsizex, wsizey)
+
+# resize label
+self["text"].instance.resize(eSize(*textsize))
+
+# move list
+listsize = (wsizex - 20, 80 + offset)
+self["list"].instance.move(ePoint(10, textsize[1]))
+self["list"].instance.resize(eSize(*listsize))
+
+# resize
+formsize = (wsizex, 127 + offset)
+self.instance.resize(eSize(*formsize))
+
+# center window
+newwidth = wsize[0]
+self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth)/2, orgpos.y()))
+</applet>
+  </screen>
+</skin>

@@ -1,0 +1,108 @@
+
+<screen name="MovieSelection" position="0,0" size="1920,1080" title="Select a movie" backgroundColor="background" flags="wfNoBorder">
+  <widget source="session.VideoPicture" render="Pig" position="1280,102" size="620,349" zPosition="20" backgroundColor="transparent" transparent="0" />
+  <widget source="Title" render="Label" position="90,34" size="1038,52" font="Regular;34" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+  <ePixmap pixmap="top_logo.png" position="42,39" size="40,40" alphatest="on" transparent="0" zPosition="98" />
+  <panel name="timedate" />
+  <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="1920,1080" zPosition="-99" />
+  <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+  <eLabel name="" position="31,30" size="1218,977" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="1" text="INFO" />
+  <ePixmap pixmap="buttons/media_button.png" position="1373,1011" size="300,60" zPosition="5" alphatest="blend" transparent="1" />
+  <widget name="DescriptionBorder" position="0,0" size="0,0" font="Regular;24" />
+  <widget name="list" position="50,102" size="1180,900" itemHeight="50" font="Regular;32" dateWidth="260" fontSizesCompact="38,30" fontSizesMinimal="36,32" pbarHeight="22" pbarLargeWidth="78" spaceRight="6" columnsOriginal="290,320" columnsCompactDescription="260,235,260" compactColumn="320" treeDescription="270" partIconeShiftMinimal="8" partIconeShiftCompact="2" partIconeShiftOriginal="3" iconsWidth="36" spaceIconeText="8" scrollbarMode="showOnDemand" scrollbarWidth="10" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarSliderBorderWidth="1" />
+  <widget name="freeDiskSpace" position="1280,966" size="500,40" zPosition="2" font="Regular;30" valign="center" backgroundColor="background" transparent="1" />
+  <widget source="Service" render="Label" position="1280,680" size="500,40" font="Regular;30" backgroundColor="background" transparent="1" valign="center" halign="left" zPosition="88">
+    <convert type="MovieInfo">RecordServiceName</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1760,966" size="140,40" font="Regular;30" halign="right" backgroundColor="background" transparent="1" zPosition="88" foregroundColor="cyan2">
+    <convert type="MovieInfo">FileSize</convert>
+  </widget>
+  <widget source="Service" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="1280,810" size="620,140" font="Regular;28" backgroundColor="background" transparent="1" valign="top" halign="left" zPosition="88">
+    <convert type="EventName">ExtendedDescription</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1280,505" size="620,42" font="Regular;30" foregroundColor="green" transparent="1" halign="left" zPosition="88" valign="center" noWrap="1">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1448,552" size="145,40" backgroundColor="background" transparent="1" zPosition="88" font="Regular;31" valign="center" halign="center">
+    <convert type="ServicePosition">Position,ShowHours</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1610,552" size="160,40" backgroundColor="background" transparent="1" zPosition="88" font="Regular;31" valign="center" halign="center" foregroundColor="yellow">
+    <convert type="ServicePosition">Remaining,Plus,ShowHours</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Progress" position="1280,602" size="620,14" backgroundColor="progbg" foregroundColor="fgcolor" cornerRadius="7">
+    <convert type="ServicePosition">Progress</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1780,680" size="120,40" font="Regular;30" halign="center" backgroundColor="background" transparent="1" zPosition="88">
+    <convert type="ServiceTime">Duration</convert>
+    <convert type="ClockToText">AsLength</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1280,552" size="160,40" font="Regular;30" foregroundColor="yellow" halign="center" backgroundColor="background" transparent="1" zPosition="88">
+    <convert type="ServiceTime">StartTime</convert>
+    <convert type="ClockToText">ShortDate</convert>
+  </widget>
+  <widget name="movie_sort" pixmaps="icons/az.png,icons/newtop.png,icons/shuffle.png,icons/za.png,icons/oldtop.png,icons/faz.png,icons/fza.png,icons/default.png" position="1280,1020" zPosition="1" size="45,24" transparent="1" alphatest="on" />
+  <widget name="movie_off" pixmaps="icons/ask.png,icons/movielist.png,icons/quit.png,icons/pause.png,icons/playlist.png,icons/playlistquit.png,icons/loop.png,icons/rep.png" position="1280,1048" zPosition="1" size="45,24" transparent="1" alphatest="on" />
+  <widget name="waitingtext" position="50,102" size="1180,900" font="Regular;36" halign="center" valign="center" zPosition="4" />
+  <widget name="chosenletter" position="50,102" size="1180,900" foregroundColor="yellow" font="Regular;84" halign="center" valign="center" transparent="1" zPosition="4" />
+</screen>
+<screen name="MoviePlayer" position="center,center" size="1920,1080" title="InfoBar" backgroundColor="transparent" flags="wfNoBorder" alphatest="on">
+  <!-- Main movie info -->
+  <widget source="session.CurrentService" render="AglareInfoEvents" emc="on" display="poster_right" position="50,45" size="1040,230" font="Regular;23" transparent="1" zPosition="5" />
+  <!-- Logo -->
+  <widget source="session.CurrentService" render="AglareLogo" emc="on" position="1565,45" size="300,150" transparent="1" zPosition="10" />
+  <!-- Backdrop card -->
+  <eLabel position="35,670" size="640,375" backgroundColor="#a0101010" cornerRadius="32" zPosition="-3" />
+  <widget source="session.CurrentService" render="AglareBackdrop" emc="on" position="50,685" size="610,343" zPosition="2" cornerRadius="30" />
+  <!-- Cast cards - 8 -->
+  <eLabel position="700,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="805,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="910,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1015,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1120,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1225,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1330,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1435,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="0" position="705,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="1" position="810,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="2" position="915,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="3" position="1020,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="4" position="1125,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="5" position="1230,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="6" position="1335,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="7" position="1440,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <!-- Poster card -->
+  <eLabel position="1650,690" size="240,350" backgroundColor="#a0101010" cornerRadius="34" zPosition="-3" />
+  <widget source="session.CurrentService" render="AglareStar" emc="on" position="1670,705" size="200,20" zPosition="12" transparent="1" />
+  <widget source="session.CurrentService" render="AglarePoster" emc="on" position="1670,735" size="200,300" zPosition="8" cornerRadius="30" />
+  <!-- Keep native Cover disabled because AglarePoster / AglareBackdrop are used -->
+  <widget name="Cover" position="0,0" size="0,0" zPosition="5" alphatest="blend" transparent="1" />
+  <!-- Infobar background -->
+  <eLabel backgroundColor="igsdt,igsd,vertical" cornerRadius="32" position="690,840" size="940,200" zPosition="-99" />
+  <!-- Recording icon -->
+  <widget source="session.RecordState" render="Pixmap" pixmap="main/rec1.png" position="1586,852" size="34,34" zPosition="2" alphatest="blend" transparent="1">
+    <convert type="ConditionalShowHide">Blink</convert>
+  </widget>
+  <!-- Movie title -->
+  <widget source="session.CurrentService" render="Label" position="715,852" size="850,50" font="Regular;34" transparent="1" noWrap="1" valign="center">
+    <convert type="AglareMediaInfo">MediaName</convert>
+  </widget>
+  <!-- Android-style metadata line -->
+  <widget source="session.CurrentService" render="Label" position="715,982" size="899,40" font="Regular;28" transparent="1" noWrap="1" valign="center">
+    <convert type="AglareMediaInfo">Android,sep=dot</convert>
+  </widget>
+  <!-- Current position -->
+  <widget source="session.CurrentService" render="Label" position="715,920" size="135,45" halign="right" font="Regular;31" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+    <convert type="ServicePosition">Position,ShowHours</convert>
+  </widget>
+  <!-- Progress bar -->
+  <widget source="session.CurrentService" render="Progress" position="865,936" size="580,14" backgroundColor="progbg" pixmap="main/prog_bar/fhd/prog_gyr_580_14.png" cornerRadius="7" zPosition="88">
+    <convert type="ServicePosition">Position</convert>
+  </widget>
+  <!-- Total length -->
+  <widget source="session.CurrentService" render="Label" position="1460,920" size="135,45" halign="left" font="Regular;31" backgroundColor="background" transparent="1" valign="center" zPosition="1">
+    <convert type="ServicePosition">Length,ShowHours</convert>
+  </widget>
+  <widget name="statusicon" position="1,1" zPosition="3" size="50,50" alphatest="blend" pixmaps="icons/pvr/play.png,icons/pvr/pause.png,icons/pvr/stop.png,icons/pvr/forward.png,icons/pvr/backward.png,icons/pvr/slow.png" />
+</screen>

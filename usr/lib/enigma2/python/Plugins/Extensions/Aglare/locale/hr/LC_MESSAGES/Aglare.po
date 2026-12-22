@@ -1,0 +1,2592 @@
+# Aglare translations
+# Copyright (C) 2025-2026 Lululla Team
+# This file is distributed under the same license as the Aglare package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Aglare\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-10 18:47+0800\n"
+"PO-Revision-Date: 2025-05-13 17:22+0200\n"
+"Last-Translator: milan58 <milan58>\n"
+"Language-Team: milan58\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+#: plugin.py:1740
+msgid "  Export Custom1 colors (OK)"
+msgstr ""
+
+#: plugin.py:1782
+msgid "  Export Custom2 colors (OK)"
+msgstr ""
+
+#: plugin.py:1749
+msgid "  Import Custom1 colors"
+msgstr ""
+
+#: plugin.py:1791
+msgid "  Import Custom2 colors"
+msgstr ""
+
+#: plugin.py:1720 plugin.py:1764
+msgid "  odem{} color"
+msgstr ""
+
+#: plugin.py:1771
+msgid "  odem{} transparency"
+msgstr ""
+
+#: plugin.py:1727
+msgid "  odem{} transparency %"
+msgstr ""
+
+#: AglareImageBrowser.py:166 AglareImageBrowser.py:251
+msgid "%s Downloader v%s"
+msgstr ""
+
+#: plugin.py:2644
+msgid "%s key imported!"
+msgstr "%s ključ uvezen!"
+
+#: api_config.py:701 api_config.py:711 plugin.py:1607 plugin.py:1634
+msgid "1 poster"
+msgstr "1 plakat"
+
+#: api_config.py:655 api_config.py:1044
+msgid "1-Column List (Classic / All Images)"
+msgstr ""
+
+#: api_config.py:390
+msgid "10%"
+msgstr ""
+
+#: api_config.py:656 api_config.py:1045
+msgid "2-Column Grid (New OpenBH / OpenViX)"
+msgstr ""
+
+#: api_config.py:391
+msgid "20%"
+msgstr ""
+
+#: api_config.py:392
+msgid "30%"
+msgstr ""
+
+#: api_config.py:393
+msgid "40%"
+msgstr ""
+
+#: api_config.py:394
+msgid "50%"
+msgstr ""
+
+#: api_config.py:395
+msgid "60%"
+msgstr ""
+
+#: api_config.py:396
+msgid "70%"
+msgstr ""
+
+#: api_config.py:397
+msgid "80%"
+msgstr ""
+
+#: api_config.py:398
+msgid "90%"
+msgstr ""
+
+#: api_config.py:697 api_config.py:757 plugin.py:1613
+msgid "ALL1"
+msgstr "SVE1"
+
+#: api_config.py:698 plugin.py:1614
+msgid "ALL2"
+msgstr "SVE2"
+
+#: Aglare_Substitute.py:143
+msgid "API Key Search"
+msgstr "Pretraživanje API ključa"
+
+#: addons/WeatherSearch.py:306
+msgid "Add"
+msgstr "Dodaj"
+
+#: api_config.py:229
+msgid "Aero Slate"
+msgstr "Aero škriljevac"
+
+#: plugin.py:3011
+msgid "Aglare skin directory not found at %s."
+msgstr ""
+
+#: plugin.py:2817
+msgid "Aglare skin.xml compiled for %s (%s) and reloaded successfully."
+msgstr ""
+
+#: plugin.py:2837
+msgid ""
+"Aglare skin.xml compiled successfully for %s (%s)!\n"
+"\n"
+"GUI needs a restart to apply changes. Restart now?"
+msgstr ""
+
+#: plugin.py:2388
+msgid "All png are removed from folder!"
+msgstr "Svi png su uklonjeni iz mape!"
+
+#: api_config.py:647 api_config.py:1035
+msgid "Android 3D"
+msgstr ""
+
+#: plugin.py:1815
+msgid "Animation Speed"
+msgstr ""
+
+#: plugin.py:1809
+msgid "Animation Style"
+msgstr ""
+
+#: api_config.py:230
+msgid "Anthracite Blue"
+msgstr "Antracit plava"
+
+#: api_config.py:231
+msgid "Arctic Blue Gray"
+msgstr "Arctic Blue Grey"
+
+#: Aglare_Substitute.py:674
+msgid ""
+"Are you sure you want to delete all Poster, Backdrop, Logo, and Info files for:\n"
+"\n"
+"'{}' ?"
+msgstr ""
+
+#: AglareTVKeyboard.py:579
+msgid "Arrows: Navigate   |   {hist}0-9: Digits   |   OK: Select"
+msgstr ""
+
+#: api_config.py:232
+msgid "Ash Fog"
+msgstr "Pepeljasta magla"
+
+#: api_config.py:233
+msgid "Asphalt Blue"
+msgstr "Plavi asfalt"
+
+#: api_config.py:197 api_config.py:1019
+msgid "Auto-Detect Image (Recommended)"
+msgstr ""
+
+#: plugin.py:2236
+msgid "Automatic download of backdrop"
+msgstr "Automatsko preuzimanje pozadine"
+
+#: plugin.py:2210
+msgid "Automatic download of poster"
+msgstr "Automatsko preuzimanje postera"
+
+#: plugin.py:2238
+msgid "Automatically fetch backdrop for favorite events based on EPG"
+msgstr "Automatski dohvati pozadinu za omiljene događaje na temelju EPG-a"
+
+#: plugin.py:2212
+msgid "Automatically fetch posters for favorite events based on EPG"
+msgstr "Automatski dohvatite plakate za omiljene događaje na temelju EPG-a"
+
+#: addons/WeatherSearch.py:305 addons/WeatherSearch.py:649
+msgid "Back"
+msgstr "Nazad"
+
+#: api_config.py:710 plugin.py:1643
+msgid "Backdrop"
+msgstr "Pozadina"
+
+#: plugin.py:2595
+msgid "Backdrop download error: {}"
+msgstr "Pogreška preuzimanja pozadine: {}"
+
+#: plugin.py:2572
+msgid ""
+"Backdrop download will start in 2 minutes.\n"
+"You can safely exit this menu."
+msgstr ""
+
+#: Aglare_Substitute.py:243
+msgid "Backup Folder (Press OK to change)"
+msgstr "Sigurnosna kopija mape (pritisnite OK za promjenu)"
+
+#: api_config.py:665
+msgid "BebasNeue"
+msgstr "BebasNeue"
+
+#: plugin.py:2058
+msgid "Bitrate Unit:"
+msgstr "Jedinica brzine prijenosa:"
+
+#: api_config.py:234 api_config.py:213
+msgid "Black"
+msgstr "Crna"
+
+#: api_config.py:217
+msgid "Blue"
+msgstr "Plava"
+
+#: api_config.py:235
+#, fuzzy
+msgid "Blue Ash"
+msgstr "Plava"
+
+#: api_config.py:236
+msgid "Blue Charcoal"
+msgstr "Plavi ugljen"
+
+#: api_config.py:237
+#, fuzzy
+msgid "Blue Fog"
+msgstr "Plava"
+
+#: api_config.py:238
+msgid "Blue Granite"
+msgstr "Plavi granit"
+
+#: api_config.py:239
+#, fuzzy
+msgid "Blue Gray"
+msgstr "Plava"
+
+#: api_config.py:240
+msgid "Blue Gray 700"
+msgstr "Plavo siva 700"
+
+#: api_config.py:241
+#, fuzzy
+msgid "Blue Haze"
+msgstr "Plava"
+
+#: api_config.py:242
+#, fuzzy
+msgid "Blue Mist"
+msgstr "Plava"
+
+#: api_config.py:243
+msgid "Blue Smoke"
+msgstr "Plavi dim"
+
+#: api_config.py:244
+msgid "Brick Red"
+msgstr ""
+
+#: api_config.py:245
+msgid "Bronze Night"
+msgstr "Brončana noć"
+
+#: api_config.py:214
+msgid "Brown"
+msgstr "Smeđa"
+
+#: api_config.py:246
+#, fuzzy
+msgid "Brown Night"
+msgstr "Smeđa"
+
+#: api_config.py:247
+msgid "Burgundy Night"
+msgstr "Burgundska noć"
+
+#: plugin.py:661
+msgid "Buttons background color."
+msgstr "Boja pozadine gumba."
+
+#: api_config.py:709 plugin.py:1629
+msgid "CD"
+msgstr "CD"
+
+#: api_config.py:699 plugin.py:1601
+#, fuzzy
+msgid "CD1"
+msgstr "CD"
+
+#: api_config.py:700 plugin.py:1602
+msgid "CD2"
+msgstr ""
+
+#: api_config.py:1001 plugin.py:108
+msgid "Caid + Protocol + Server + ECM Time"
+msgstr "Caid + protokol + poslužitelj + ECM vrijeme"
+
+#: api_config.py:1000 plugin.py:106
+msgid "Caid + Reader + Protocol + Server + ECM Time"
+msgstr ""
+
+#: AglareImageBrowser.py:171 Aglare_Substitute.py:227 Aglare_Substitute.py:229 plugin.py:299 addons/WeatherSearch.py:474
+msgid "Cancel"
+msgstr "Odustani"
+
+#: AglareTVKeyboard.py:477 AglareTVKeyboard.py:561 AglareTVKeyboard.py:568
+msgid "Cancel (Red)"
+msgstr ""
+
+#: api_config.py:248
+msgid "Carbon Gray"
+msgstr "Ugljično siva"
+
+#: plugin.py:2028
+#, fuzzy
+msgid "Channel Description Color:"
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:2014
+msgid "Channel Foreground Color:"
+msgstr "Boja prednjeg plana kanala:"
+
+#: plugin.py:2042
+#, fuzzy
+msgid "Channel Scrollbar Foreground Color:"
+msgstr "Boja prednjeg plana kanala:"
+
+#: plugin.py:2035
+#, fuzzy
+msgid "Channel Selected Description Color:"
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:2021
+#, fuzzy
+msgid "Channel Selected Foreground Color:"
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:1909
+msgid "ChannelSelection Style:"
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:1916
+#, fuzzy
+msgid "ChannelSelectionPIG Style:"
+msgstr "Stil Odabira Kanala:"
+
+#: api_config.py:790
+#, fuzzy
+msgid "ChannelSelectionPIG_4_Posters_PX"
+msgstr "Poster_4_Odabir_Kanala"
+
+#: api_config.py:793
+#, fuzzy
+msgid "ChannelSelectionPIG_6_Posters_PX_ALL1"
+msgstr "Poster_6_Odabir_Kanala"
+
+#: api_config.py:789
+#, fuzzy
+msgid "ChannelSelectionPIG_NO_Posters"
+msgstr "Odabir kanala_BEZ_Postera"
+
+#: api_config.py:777
+#, fuzzy
+msgid "ChannelSelection_1_Poster_EX"
+msgstr "Poster_1_Odabir_Kanala"
+
+#: api_config.py:776
+#, fuzzy
+msgid "ChannelSelection_1_Poster_PX"
+msgstr "Poster_1_Odabir_Kanala"
+
+#: api_config.py:779
+#, fuzzy
+msgid "ChannelSelection_4_Posters_EX"
+msgstr "Poster_4_Odabir_Kanala"
+
+#: api_config.py:778
+#, fuzzy
+msgid "ChannelSelection_4_Posters_PX"
+msgstr "Poster_4_Odabir_Kanala"
+
+#: api_config.py:782
+#, fuzzy
+msgid "ChannelSelection_6_Posters_EX"
+msgstr "Poster_6_Odabir_Kanala"
+
+#: api_config.py:780
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX"
+msgstr "Poster_6_Odabir_Kanala"
+
+#: api_config.py:781
+#, fuzzy
+msgid "ChannelSelection_6_Posters_PX_ALL1"
+msgstr "Poster_6_Odabir_Kanala"
+
+#: api_config.py:774
+#, fuzzy
+msgid "ChannelSelection_BackDrop_H_EX"
+msgstr "Odabir_Kanala_Pozadina_H"
+
+#: api_config.py:775
+#, fuzzy
+msgid "ChannelSelection_BackDrop_H_PX"
+msgstr "Odabir_Kanala_Pozadina_H"
+
+#: api_config.py:772
+#, fuzzy
+msgid "ChannelSelection_BackDrop_V_EX"
+msgstr "Odabir_Kanala_Pozadina_V"
+
+#: api_config.py:773
+#, fuzzy
+msgid "ChannelSelection_BackDrop_V_PX"
+msgstr "Odabir_Kanala_Pozadina_V"
+
+#: api_config.py:770
+msgid "ChannelSelection_NO_Posters"
+msgstr "Odabir kanala_BEZ_Postera"
+
+#: api_config.py:771
+msgid "ChannelSelection_NO_Posters_NO_Picon"
+msgstr "Odabir kanala_BEZ_Postera_BEZ_Pikona"
+
+#: api_config.py:783
+msgid "ChannelSelection_big_mini_tv"
+msgstr "Odabir Kanala_veliki_mini_tv"
+
+#: api_config.py:249
+msgid "Charcoal"
+msgstr "Drveni ugljen"
+
+#: api_config.py:250
+msgid "Chestnut"
+msgstr "Kesten"
+
+#: plugin.py:2060
+msgid "Choose whether bitrate is shown in Kb/s or Mb/s."
+msgstr "Odaberite hoće li bitrate biti prikazan u Kb/s ili Mb/s."
+
+#: addons/WeatherSearch.py:303 addons/WeatherSearch.py:485
+msgid "City"
+msgstr "Grad"
+
+#: api_config.py:251
+msgid "Classic Gray"
+msgstr "Klasična siva"
+
+#: api_config.py:649 api_config.py:1037
+msgid "Classic TV Keyboard"
+msgstr ""
+
+#: api_config.py:252
+msgid "Cloud Blue"
+msgstr "Plavi oblak"
+
+#: api_config.py:253
+msgid "Cloud Navy"
+msgstr "Oblačna mornarica"
+
+#: api_config.py:254
+msgid "Clouded Steel"
+msgstr "Oblačni čelik"
+
+#: api_config.py:255
+msgid "Coal"
+msgstr "Ugljen"
+
+#: api_config.py:256
+msgid "Cocoa"
+msgstr "Kakao"
+
+#: api_config.py:257
+msgid "Coffee Brown"
+msgstr "Kava smeđa"
+
+#: api_config.py:258
+msgid "Cold Fog"
+msgstr "Hladna magla"
+
+#: api_config.py:259
+msgid "Cold Mist"
+msgstr "Hladna magla"
+
+#: api_config.py:260
+msgid "Cold Steel"
+msgstr "Hladno oružje"
+
+#: plugin.py:1684
+msgid "Color Style:"
+msgstr "Stil Boje:"
+
+#: plugin.py:2222 plugin.py:2248
+msgid "Configure the delay time (in minutes) before starting the automatic poster download"
+msgstr "Konfigurirajte vrijeme odgode (u minutama) prije pokretanja automatskog preuzimanja postera"
+
+#: api_config.py:670
+msgid "Conthrax"
+msgstr ""
+
+#: plugin.py:735
+msgid "Could not create preset folder: {}"
+msgstr "Nije moguće stvoriti unaprijed postavljenu mapu: {}"
+
+#: api_config.py:823 api_config.py:844 api_config.py:865 api_config.py:886 api_config.py:908
+msgid "Crimson"
+msgstr "Grimizna"
+
+#: api_config.py:223
+msgid "Custom"
+msgstr "Običaj"
+
+#: plugin.py:2127
+msgid "Custom base path for poster, backdrop, logo, imovie, cast & company (e.g. /media/hdd/myfolder)"
+msgstr ""
+
+#: api_config.py:224
+msgid "Custom2"
+msgstr ""
+
+#: api_config.py:261
+#, fuzzy
+msgid "Dark Amber"
+msgstr "Zelena"
+
+#: api_config.py:262
+#, fuzzy
+msgid "Dark Frost"
+msgstr "Zelena"
+
+#: api_config.py:263
+msgid "Dark Silver Blue"
+msgstr "Tamno srebrno plava"
+
+#: api_config.py:264
+#, fuzzy
+msgid "Dark Steel Blue"
+msgstr "Plava"
+
+#: api_config.py:265
+msgid "Dark Teal Gray"
+msgstr "Tamno tirkizno siva"
+
+#: api_config.py:266
+msgid "Dark Walnut"
+msgstr "Tamni orah"
+
+#: api_config.py:267
+msgid "Deep Indigo"
+msgstr "Duboki indigo"
+
+#: api_config.py:268
+msgid "Deep Ochre"
+msgstr "Duboki oker"
+
+#: api_config.py:269
+msgid "Deep Olive Green"
+msgstr "Tamno maslinasto zelena"
+
+#: api_config.py:270
+#, fuzzy
+msgid "Deep Purple"
+msgstr "Ljubičasta"
+
+#: api_config.py:271
+msgid "Deep Slate"
+msgstr "Duboki škriljevac"
+
+#: api_config.py:272
+msgid "Deep Wine"
+msgstr "Duboko vino"
+
+#: api_config.py:212 api_config.py:662 api_config.py:674 api_config.py:679 api_config.py:737 api_config.py:806 api_config.py:810 api_config.py:902 plugin.py:1652
+msgid "Default"
+msgstr "Zadano"
+
+#: Aglare_Substitute.py:143
+msgid "Default Search (No API)"
+msgstr "Zadano pretraživanje (bez API-ja)"
+
+#: addons/File_Commander.py:202
+msgid "Del Line"
+msgstr ""
+
+#: addons/WeatherSearch.py:308 addons/WeatherSearch.py:476
+msgid "Delete"
+msgstr "Izbriši"
+
+#: AglareTVKeyboard.py:479 AglareTVKeyboard.py:570
+msgid "Delete (Yellow)"
+msgstr ""
+
+#: Aglare_Substitute.py:371
+msgid "Delete Info"
+msgstr ""
+
+#: Aglare_Substitute.py:720
+msgid "Deleted {} cached file(s) for '{}'"
+msgstr ""
+
+#: api_config.py:273
+msgid "Dim Mist"
+msgstr "Prigušena magla"
+
+#: api_config.py:274
+msgid "Dim Navy"
+msgstr "Prigušena mornarica"
+
+#: Aglare_Substitute.py:744 Aglare_Substitute.py:890
+msgid "Directory creation error: "
+msgstr ""
+
+#: plugin.py:2362
+msgid "Disabled"
+msgstr ""
+
+#: plugin.py:2196
+msgid "Download Backdrop Size"
+msgstr ""
+
+#: plugin.py:2189
+msgid "Download Poster Size"
+msgstr ""
+
+#: DownloadControl.py:40 DownloadControl.py:70
+msgid "Download error: {}"
+msgstr "Pogreška preuzimanja: {}"
+
+#: plugin.py:2229
+msgid "Download now backdrop"
+msgstr "Preuzmite sada pozadinu"
+
+#: plugin.py:2203
+#, fuzzy
+msgid "Download now poster"
+msgstr "Preuzimanje u tijeku..."
+
+#: api_config.py:275
+msgid "Dusk Gray"
+msgstr ""
+
+#: api_config.py:276
+#, fuzzy
+msgid "Dust Blue"
+msgstr "Plava"
+
+#: api_config.py:277
+msgid "Dust Gold"
+msgstr "Zlatna prašina"
+
+#: api_config.py:278
+msgid "Dust Haze"
+msgstr "Prašina izmaglica"
+
+#: api_config.py:279
+#, fuzzy
+msgid "Dust Purple"
+msgstr "Ljubičasta"
+
+#: api_config.py:280
+msgid "Dust Slate"
+msgstr "Prašinasti škriljevac"
+
+#: api_config.py:281
+msgid "Dusty Red"
+msgstr ""
+
+#: api_config.py:282
+msgid "Dusty Teal"
+msgstr ""
+
+#: plugin.py:2049
+msgid "ECM Short Format:"
+msgstr "ECM kratki format:"
+
+#: api_config.py:199 api_config.py:1021
+msgid "EGAMI"
+msgstr ""
+
+#: api_config.py:810
+msgid "EMC PX"
+msgstr ""
+
+#: plugin.py:2068
+#, fuzzy
+msgid "EMC screens Style:"
+msgstr "Stil Boje:"
+
+#: Aglare_Substitute.py:368
+msgid "EPG Title Substitution"
+msgstr ""
+
+#: Aglare_Substitute.py:233
+msgid "EPG: Close"
+msgstr ""
+
+#: Aglare_Substitute.py:375
+msgid "EPG: Del Sub"
+msgstr ""
+
+#: plugin.py:304
+msgid "EPG: Substitute"
+msgstr ""
+
+#: addons/WeatherSearch.py:307
+msgid "Edit"
+msgstr "Uredi"
+
+#: addons/File_Commander.py:248
+msgid "Edit Line"
+msgstr ""
+
+#: Aglare_Substitute.py:369
+msgid "Edit Query"
+msgstr ""
+
+#: Aglare_Substitute.py:581
+msgid "Edit Search Query"
+msgstr "Uredi upit za pretraživanje"
+
+#: plugin.py:1940
+#, fuzzy
+msgid "Enable Backdrop:"
+msgstr "Pozadina"
+
+#: plugin.py:1997
+msgid "Enable Cast Info:"
+msgstr ""
+
+#: plugin.py:1990
+msgid "Enable Cast:"
+msgstr ""
+
+#: plugin.py:2004
+msgid "Enable Company:"
+msgstr ""
+
+#: plugin.py:1981
+msgid "Enable Display Genre icons:"
+msgstr "Omogući prikaz ikona žanra:"
+
+#: plugin.py:1972
+msgid "Enable Display InfoEvents:"
+msgstr "Omogući prikaz infodogađaja:"
+
+#: plugin.py:2080
+#, fuzzy
+msgid "Enable Display XMC Backdrop:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:2108
+#, fuzzy
+msgid "Enable Display XMC Cast:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:2094
+#, fuzzy
+msgid "Enable Display XMC Info:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:2087
+#, fuzzy
+msgid "Enable Display XMC Logo:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:2115
+#, fuzzy
+msgid "Enable Display XMC Parental:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:2073
+msgid "Enable Display XMC Poster:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:2101
+#, fuzzy
+msgid "Enable Display XMC Star:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:1947
+msgid "Enable Logo:"
+msgstr "Omogući logotip:"
+
+#: plugin.py:1963
+msgid "Enable Parental Icons:"
+msgstr "Omogući roditeljske ikone:"
+
+#: plugin.py:1933
+#, fuzzy
+msgid "Enable Poster:"
+msgstr "Omogući prikaz XMC plakata:"
+
+#: plugin.py:1954
+msgid "Enable Rating Star:"
+msgstr "Omogući zvjezdicu ocjenjivanja:"
+
+#: plugin.py:1700
+msgid "Enable WebUI:"
+msgstr ""
+
+#: plugin.py:1702
+msgid "Enable or disable WebUI interface (port %d by default)."
+msgstr ""
+
+#: plugin.py:2182
+msgid "Enable or disable caching during event download to speed up repeated searches."
+msgstr "Omogućite ili onemogućite predmemoriju tijekom preuzimanja događaja kako biste ubrzali ponovljena pretraživanja."
+
+#: plugin.py:1942
+msgid "Enable or disable the display of backdrops."
+msgstr "Omogućite ili onemogućite prikaz pozadina."
+
+#: plugin.py:1999
+msgid "Enable or disable the display of cast name."
+msgstr ""
+
+#: plugin.py:1992
+msgid "Enable or disable the display of cast pictures."
+msgstr ""
+
+#: plugin.py:1949
+msgid "Enable or disable the display of channel/event logos."
+msgstr "Omogućite ili onemogućite prikaz logotipa kanala/događaja."
+
+#: plugin.py:1935
+msgid "Enable or disable the display of posters."
+msgstr "Omogućite ili onemogućite prikaz plakata."
+
+#: plugin.py:2006
+msgid "Enable or disable the display of production companies."
+msgstr ""
+
+#: plugin.py:1974
+msgid "Enable the display of extended event information, including full cast, crew, plot details, and other metadata, in the info widget."
+msgstr "Omogućite prikaz proširenih informacija o događaju, uključujući punu glumačku postavu, ekipu, pojedinosti radnje i druge metapodatke, u info widgetu."
+
+#: plugin.py:1079
+msgid "Enter {} color style name"
+msgstr "Unesite naziv stila boje {}"
+
+#: plugin.py:2797
+msgid ""
+"Error compiling Aglare skin:\n"
+"{}"
+msgstr ""
+
+#: api_config.py:143
+#, fuzzy
+msgid "Error loading: {}"
+msgstr "Pogreška pri preuzimanju datoteka!"
+
+#: plugin.py:2652
+msgid "Error {0}: {1}"
+msgstr "Pogreška {0}: {1}"
+
+#: AglareImageBrowser.py:507
+msgid "Error: %s"
+msgstr ""
+
+#: plugin.py:2521 plugin.py:2586
+msgid "Error: {}"
+msgstr "Greška: {}"
+
+#: api_config.py:283
+msgid "Espresso Brown"
+msgstr "Espresso smeđa"
+
+#: Aglare_Substitute.py:549
+msgid "Event ({}/{}) < >:"
+msgstr ""
+
+#: Aglare_Substitute.py:377 Aglare_Substitute.py:552
+msgid "Event Name (< / >):"
+msgstr "Naziv događaja (< / >):"
+
+#: Aglare_Substitute.py:764
+msgid "Event added to skip.json successfully!"
+msgstr ""
+
+#: Aglare_Substitute.py:760
+msgid "Event removed from skip.json (Un-Skipped)!"
+msgstr ""
+
+#: plugin.py:1923
+msgid "EventView Style:"
+msgstr "Stil Prikaza Događaja:"
+
+#: api_config.py:801
+msgid "EventView_7_Posters"
+msgstr "Posteri_7_Prikaza_Događaja"
+
+#: api_config.py:802
+#, fuzzy
+msgid "EventView_7_Posters_ALL1"
+msgstr "Posteri_7_Prikaza_Događaja"
+
+#: api_config.py:800
+msgid "EventView_NO_Posters"
+msgstr "Pregled Događaja_BEZ_ Postera"
+
+#: api_config.py:284
+msgid "Evergreen"
+msgstr "Zimzelen"
+
+#: addons/File_Commander.py:200
+msgid "Exit"
+msgstr "Izlaz"
+
+#: plugin.py:1742
+msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
+msgstr "Izvezite Custom1 vrijednosti boja u /etc/enigma2/aglare kao <name>_custum1_color.json."
+
+#: plugin.py:1784
+msgid "Export Custom2 named color and transparency selections to /etc/enigma2/aglare as <name>_custum2_color.json."
+msgstr "Izvezite Custom2 imenovane odabire boja i prozirnosti u /etc/enigma2/aglare kao <name>_custum2_color.json."
+
+#: plugin.py:1070
+#, fuzzy
+msgid "Export failed: {}"
+msgstr "Provjera ažuriranja nije uspjela: {}"
+
+#: api_config.py:642
+msgid "FHD (1920x1080)"
+msgstr ""
+
+#: Aglare_Substitute.py:837
+msgid "Failed to remove substitution: "
+msgstr ""
+
+#: addons/File_Commander.py:50
+msgid "File Commander - Addon"
+msgstr "File Commander - Dodatak"
+
+#: api_config.py:285
+msgid "Fjord Gray"
+msgstr ""
+
+#: api_config.py:286
+#, fuzzy
+msgid "Fog Blue"
+msgstr "Plava"
+
+#: api_config.py:287
+msgid "Forest Night"
+msgstr "Šumska noć"
+
+#: api_config.py:288
+msgid "Gentle Haze"
+msgstr "Nježna izmaglica"
+
+#: api_config.py:289
+msgid "Granite Blue"
+msgstr "Granitno plava"
+
+#: api_config.py:290
+#, fuzzy
+msgid "Graphite"
+msgstr "Bijela"
+
+#: api_config.py:291
+msgid "Graphite Blue"
+msgstr "Grafitno plava"
+
+#: api_config.py:215
+msgid "Green"
+msgstr "Zelena"
+
+#: api_config.py:220
+msgid "Green2"
+msgstr "Zelena2"
+
+#: api_config.py:666
+msgid "Greta"
+msgstr "Greta"
+
+#: api_config.py:292
+msgid "Gunmetal"
+msgstr ""
+
+#: api_config.py:203 api_config.py:1025
+msgid "HDSatelit"
+msgstr ""
+
+#: api_config.py:663
+msgid "HandelGotD"
+msgstr "HandelGotD"
+
+#: api_config.py:293
+msgid "Honey Bronze"
+msgstr "Medena bronca"
+
+#: Aglare_Substitute.py:374
+msgid "INFO: Del Sub"
+msgstr ""
+
+#: Aglare_Substitute.py:232
+msgid "INFO: Help"
+msgstr ""
+
+#: AglareImageBrowser.py:176 plugin.py:303
+msgid "INFO: Info"
+msgstr ""
+
+#: AglareImageBrowser.py:304
+msgid "Image %d/%d (< / >) - Press GREEN to Save"
+msgstr ""
+
+#: plugin.py:1185
+#, fuzzy
+msgid "Import failed: {}"
+msgstr "Provjera ažuriranja nije uspjela: {}"
+
+#: plugin.py:2611
+msgid "Import key {0} from {1}?"
+msgstr "Uvesti ključ {0} iz {1}?"
+
+#: plugin.py:1176
+msgid "Imported {} color style: {}"
+msgstr "Uvezeni {} stil boja: {}"
+
+#: api_config.py:294
+msgid "Indigo Plum"
+msgstr "Indigo šljiva"
+
+#: plugin.py:2391
+msgid "Info..."
+msgstr "Info..."
+
+#: plugin.py:1865
+msgid "InfoBar Date:"
+msgstr "Info Traka Datum:"
+
+#: plugin.py:1846
+#, fuzzy
+msgid "InfoBar ECM:"
+msgstr "Info Traka Datum:"
+
+#: plugin.py:1852
+msgid "InfoBar PosterX:"
+msgstr "Info Traka ПостерX:"
+
+#: plugin.py:1837
+msgid "InfoBar Style:"
+msgstr "Stil InfoTrake:"
+
+#: plugin.py:1871
+msgid "InfoBar Weather:"
+msgstr "Stil Info Prognoze:"
+
+#: plugin.py:1858
+msgid "InfoBar Xtraevent:"
+msgstr "Stil Info Xtraevent:"
+
+#: plugin.py:667
+msgid "Infobar lower color."
+msgstr "Infobar donja boja."
+
+#: plugin.py:668
+msgid "Infobar upper color."
+msgstr "Gornja boja info trake."
+
+#: api_config.py:718
+#, fuzzy
+msgid "Infobar_Date1"
+msgstr "Info Traka Datum:"
+
+#: api_config.py:719
+#, fuzzy
+msgid "Infobar_Date2"
+msgstr "Info Traka Datum:"
+
+#: api_config.py:720
+#, fuzzy
+msgid "Infobar_Date3"
+msgstr "Info Traka Datum:"
+
+#: api_config.py:721
+#, fuzzy
+msgid "Infobar_Date4"
+msgstr "Info Traka Datum:"
+
+#: api_config.py:722
+#, fuzzy
+msgid "Infobar_Date5"
+msgstr "Info Traka Datum:"
+
+#: api_config.py:730
+#, fuzzy
+msgid "Infobar_MSNWeather"
+msgstr "Info Traka Prognoze"
+
+#: api_config.py:717
+msgid "Infobar_NO_Date"
+msgstr "Info Traka_BEZ_Datuma"
+
+#: api_config.py:729
+msgid "Infobar_NO_Weather"
+msgstr "Info Traka_BEZ_Prognoze"
+
+#: api_config.py:731
+#, fuzzy
+msgid "Infobar_OAWeather"
+msgstr "Info Traka Prognoze"
+
+#: api_config.py:296
+msgid "Ink Steel"
+msgstr ""
+
+#: addons/File_Commander.py:203
+msgid "Ins Line"
+msgstr "Ins linija"
+
+#: plugin.py:523
+msgid "Invalid color value. Use #RRGGBB or #AARRGGBB, for example ff0000 or #80ff0000"
+msgstr "Nevažeća vrijednost boje. Koristite #RRGGBB ili #AARRGGBB, na primjer ff0000 ili #80ff0000"
+
+#: plugin.py:542
+msgid "Invalid color value. Use exactly 6 hex digits, for example ff0000"
+msgstr "Nevažeća vrijednost boje. Koristite točno 6 heksadecimalnih znamenki, na primjer ff0000"
+
+#: plugin.py:1017
+msgid "Invalid preset name."
+msgstr "Nevažeći unaprijed postavljeni naziv."
+
+#: api_config.py:297
+#, fuzzy
+msgid "Iron Blue"
+msgstr "Plava"
+
+#: api_config.py:298
+msgid "Iron Mist"
+msgstr "Željezna magla"
+
+#: Aglare_Substitute.py:777 Aglare_Substitute.py:935
+msgid "JSON Write Error: "
+msgstr ""
+
+#: api_config.py:299
+msgid "Jade Smoke"
+msgstr "Dim od žada"
+
+#: plugin.py:2634
+#, fuzzy
+msgid "Key empty"
+msgstr "OMDB ApiKey je prazan!"
+
+#: api_config.py:141
+msgid "Key file not found or empty"
+msgstr ""
+
+#: api_config.py:140
+msgid "Key {} successfully loaded!"
+msgstr "Ključ {} uspješno učitan!"
+
+#: AglareTVKeyboard.py:564
+msgid "Keys (Blue)"
+msgstr ""
+
+#: api_config.py:664
+msgid "KhalidArtboldRegular"
+msgstr "KhalidArtbold Regular"
+
+#: api_config.py:813
+msgid "Kilobit/s (Kb/s)"
+msgstr ""
+
+#: AglareTVKeyboard.py:480
+msgid "Language (Blue)"
+msgstr ""
+
+#: AglareTVKeyboard.py:574
+msgid "Language: ABC (Blue)"
+msgstr ""
+
+#: AglareTVKeyboard.py:572
+msgid "Language: abc (Blue)"
+msgstr ""
+
+#: AglareTVKeyboard.py:576
+msgid "Language: عربي (Blue)"
+msgstr ""
+
+#: api_config.py:300
+msgid "Lavender Smoke"
+msgstr "Dim od lavande"
+
+#: api_config.py:301
+#, fuzzy
+msgid "Lead Blue"
+msgstr "Plava"
+
+#: api_config.py:302
+#, fuzzy
+msgid "Leaf Green"
+msgstr "Zelena"
+
+#: api_config.py:828 api_config.py:849 api_config.py:870 api_config.py:891 api_config.py:913
+msgid "LightGray"
+msgstr "Svijetlosiva"
+
+#: api_config.py:826 api_config.py:847 api_config.py:868 api_config.py:889 api_config.py:911
+#, fuzzy
+msgid "LimeGreen"
+msgstr "Zelena"
+
+#: plugin.py:662
+msgid "List background color."
+msgstr "Boja pozadine popisa."
+
+#: AglareImageBrowser.py:167
+msgid "Loading..."
+msgstr ""
+
+#: addons/WeatherSearch.py:486
+msgid "Location code"
+msgstr "Šifra lokacije"
+
+#: api_config.py:669
+msgid "Lucida"
+msgstr ""
+
+#: AglareImageBrowser.py:175 Aglare_Substitute.py:231
+msgid "MENU: Close"
+msgstr ""
+
+#: Aglare_Substitute.py:373
+msgid "MENU: Set"
+msgstr ""
+
+#: addons/WeatherSearch.py:648
+msgid "MSN location search result"
+msgstr "Rezultat pretrage MSN lokacije"
+
+#: api_config.py:668
+msgid "MV Boli"
+msgstr "MV Boli"
+
+#: api_config.py:216
+msgid "Magenta"
+msgstr "Magenta"
+
+#: api_config.py:303
+msgid "Marine Gray"
+msgstr ""
+
+#: plugin.py:2125
+msgid "Media Data Folder (OK to browse, empty = Auto):"
+msgstr ""
+
+#: api_config.py:304
+msgid "Medium Gray"
+msgstr "Srednje siva"
+
+#: api_config.py:813
+msgid "Megabit/s (Mb/s)"
+msgstr ""
+
+#: plugin.py:665
+msgid "Menu selector middle color."
+msgstr "Srednja boja birača izbornika."
+
+#: plugin.py:666
+msgid "Menu selector upper and lower color."
+msgstr "Izbornik gornje i donje boje."
+
+#: api_config.py:305
+msgid "Midnight Ink"
+msgstr "Ponoćna tinta"
+
+#: api_config.py:295
+msgid "Midnight Navy"
+msgstr "Ponoćna mornarica"
+
+#: api_config.py:306
+msgid "Mild Steel"
+msgstr "Blagi čelik"
+
+#: api_config.py:819 api_config.py:840 api_config.py:861 api_config.py:882 api_config.py:904
+msgid "Mint"
+msgstr "Kovnica"
+
+#: api_config.py:307
+#, fuzzy
+msgid "Mist Blue"
+msgstr "Plava"
+
+#: api_config.py:221
+msgid "Mix1"
+msgstr ""
+
+#: api_config.py:648 api_config.py:1036
+msgid "Modern Dark Glass"
+msgstr ""
+
+#: api_config.py:308
+#, fuzzy
+msgid "Moss Green"
+msgstr "Zelena"
+
+#: api_config.py:309
+#, fuzzy
+msgid "Muted Brown"
+msgstr "Smeđa"
+
+#: api_config.py:310
+#, fuzzy
+msgid "Muted Crimson"
+msgstr "Grimizna"
+
+#: api_config.py:311
+msgid "Muted Denim"
+msgstr "Prigušeni traper"
+
+#: api_config.py:312
+msgid "Muted Emerald"
+msgstr "Prigušeni smaragd"
+
+#: api_config.py:313
+msgid "Muted Fog"
+msgstr "Prigušena magla"
+
+#: api_config.py:314
+msgid "Muted Gold"
+msgstr "Prigušeno zlato"
+
+#: api_config.py:315
+msgid "Muted Graphite"
+msgstr "Prigušeni grafit"
+
+#: api_config.py:316
+#, fuzzy
+msgid "Muted Green"
+msgstr "Zelena"
+
+#: api_config.py:317
+msgid "Muted Haze"
+msgstr "Prigušena izmaglica"
+
+#: api_config.py:318
+msgid "Muted Indigo Gray"
+msgstr "Prigušena indigo siva"
+
+#: api_config.py:319
+msgid "Muted Navy"
+msgstr "Prigušena mornarica"
+
+#: api_config.py:320
+#, fuzzy
+msgid "Muted Purple"
+msgstr "Ljubičasta"
+
+#: api_config.py:321
+msgid "Muted Purple Gray"
+msgstr "Prigušeno ljubičasto siva"
+
+#: api_config.py:322
+msgid "Muted Rose"
+msgstr "Prigušena ruža"
+
+#: api_config.py:323
+msgid "Muted Saffron"
+msgstr "Prigušeni šafran"
+
+#: api_config.py:324
+msgid "Muted Slate"
+msgstr "Prigušeni škriljevac"
+
+#: api_config.py:325
+msgid "Muted Storm"
+msgstr "Prigušena oluja"
+
+#: api_config.py:326
+msgid "Muted Violet"
+msgstr "Prigušena ljubičica"
+
+#: AglareImageBrowser.py:168 AglareImageBrowser.py:229
+msgid "Navigate events, then press OK to Search"
+msgstr ""
+
+#: api_config.py:327
+msgid "Navy Slate"
+msgstr "Mornarički škriljevac"
+
+#: api_config.py:328
+msgid "Near Black Blue"
+msgstr "U blizini Black Blue"
+
+#: api_config.py:329
+msgid "Neutral Gray"
+msgstr "Neutralno siva"
+
+#: AglareImageBrowser.py:174
+msgid "Next Event"
+msgstr ""
+
+#: api_config.py:330
+#, fuzzy
+msgid "Night Navy"
+msgstr "Svijetlosiva"
+
+#: AglareImageBrowser.py:204
+msgid "No Channel Selected"
+msgstr ""
+
+#: AglareImageBrowser.py:213
+msgid "No EPG Data"
+msgstr ""
+
+#: AglareImageBrowser.py:334
+msgid "No EPG data available to search."
+msgstr ""
+
+#: AglareImageBrowser.py:323
+msgid "No TMDB API Key Configured"
+msgstr ""
+
+#: plugin.py:2493 plugin.py:2558
+msgid "No active providers enabled"
+msgstr "Nema omogućenih aktivnih pružatelja usluga"
+
+#: Aglare_Substitute.py:788
+msgid ""
+"No active substitution found for:\n"
+"'{}'"
+msgstr ""
+
+#: plugin.py:606
+msgid "No description available for this option."
+msgstr "Nema dostupnog opisa za ovu opciju."
+
+#: AglareTVKeyboard.py:641
+msgid "No history yet"
+msgstr ""
+
+#: AglareTVKeyboard.py:485
+msgid ""
+"No previous entries yet\n"
+"Type and confirm to save"
+msgstr ""
+
+#: plugin.py:1090
+msgid "No saved {} color style available to import."
+msgstr "Nema spremljenih {} stilova boja dostupnih za uvoz."
+
+#: plugin.py:797 plugin.py:815 plugin.py:825
+msgid "No saved {} color styles"
+msgstr "Nema spremljenih {} stilova boja"
+
+#: api_config.py:331
+msgid "Nord Blue Gray"
+msgstr "Nord Blue Grey"
+
+#: api_config.py:332
+msgid "Nord Gray"
+msgstr ""
+
+#: api_config.py:389 api_config.py:690 api_config.py:695 api_config.py:707 api_config.py:755 api_config.py:763 plugin.py:1596 plugin.py:1624 plugin.py:1600 plugin.py:1628 plugin.py:1606 plugin.py:1611 plugin.py:1633 plugin.py:1638
+msgid "OFF"
+msgstr "Isklj"
+
+#: addons/WeatherSearch.py:475 addons/WeatherSearch.py:650
+msgid "OK"
+msgstr "OK"
+
+#: AglareTVKeyboard.py:478 AglareTVKeyboard.py:569
+msgid "OK / Confirm (Green)"
+msgstr ""
+
+#: AglareTVKeyboard.py:645
+msgid "OK / GREEN: Select | YELLOW: Delete"
+msgstr ""
+
+#: AglareTVKeyboard.py:486
+msgid "OK: Select | YELLOW: Delete"
+msgstr ""
+
+#: api_config.py:690 api_config.py:696 api_config.py:708 api_config.py:756 api_config.py:764 plugin.py:1612 plugin.py:1639
+msgid "ON"
+msgstr "UKLJ"
+
+#: plugin.py:1846
+msgid "ON/OFF ECM in infobar style."
+msgstr "ON/OFF ECM u stilu infotrake."
+
+#: api_config.py:333
+msgid "Obsidian Blue"
+msgstr "Opsidijan plava"
+
+#: api_config.py:334
+msgid "Ocean Mist"
+msgstr "Oceanska magla"
+
+#: api_config.py:335
+msgid "Ocean Steel"
+msgstr ""
+
+#: api_config.py:336
+msgid "Old Gold"
+msgstr "Staro zlato"
+
+#: api_config.py:198 api_config.py:1020
+msgid "OpenATV / OpenPLi Foxbob"
+msgstr ""
+
+#: api_config.py:204 api_config.py:1026
+msgid "OpenBH / BlackHole"
+msgstr ""
+
+#: api_config.py:206 api_config.py:1028
+msgid "OpenPLi / SatLodge / TeamBlue / PLi-based"
+msgstr ""
+
+#: api_config.py:201 api_config.py:1023
+msgid "OpenSPA"
+msgstr ""
+
+#: api_config.py:205 api_config.py:1027
+msgid "OpenViX"
+msgstr ""
+
+#: api_config.py:830 api_config.py:851 api_config.py:872 api_config.py:893 api_config.py:915
+msgid "Orange"
+msgstr "Narančasto"
+
+#: Aglare_Substitute.py:151
+msgid "Original Name (Native)"
+msgstr "Izvorni naziv (nativni)"
+
+#: api_config.py:337
+msgid "Oxblood"
+msgstr "volovska krv"
+
+#: api_config.py:202 api_config.py:1024
+msgid "PKTeam / Hyperion"
+msgstr ""
+
+#: api_config.py:338
+msgid "Pale Slate"
+msgstr ""
+
+#: api_config.py:339
+#, fuzzy
+msgid "Petrol Blue"
+msgstr "Plava"
+
+#: api_config.py:340
+msgid "Pine Night"
+msgstr "Borova noć"
+
+#: api_config.py:832 api_config.py:853 api_config.py:874 api_config.py:895 api_config.py:917
+msgid "Pink"
+msgstr "Ružičasta"
+
+#: addons/WeatherSearch.py:570 addons/WeatherSearch.py:544
+msgid "Please enter a valid city name."
+msgstr "Unesite važeće ime grada."
+
+#: addons/WeatherSearch.py:575 addons/WeatherSearch.py:549
+msgid "Please enter a valid location code for the city."
+msgstr "Unesite važeći kod lokacije za grad."
+
+#: plugin.py:1828
+msgid "PluginBrowser Style (OpenBH/OpenViX):"
+msgstr ""
+
+#: api_config.py:341
+msgid "Plum Smoke"
+msgstr "Dim od šljive"
+
+#: plugin.py:1710
+msgid "Port used by WebUI server (default: 4004)."
+msgstr ""
+
+#: plugin.py:2530
+msgid "Poster download error: {}"
+msgstr "Pogreška preuzimanja postera: {}"
+
+#: plugin.py:2507
+msgid ""
+"Poster download will start in 2 minutes.\n"
+"You can safely exit this menu."
+msgstr ""
+
+#: AglareImageBrowser.py:173
+msgid "Prev Event"
+msgstr ""
+
+#: plugin.py:670
+msgid "Progress bar background color."
+msgstr "Boja pozadine trake napretka."
+
+#: api_config.py:200 api_config.py:1022
+msgid "PurE2"
+msgstr ""
+
+#: api_config.py:219 api_config.py:831 api_config.py:852 api_config.py:873 api_config.py:894 api_config.py:916
+msgid "Purple"
+msgstr "Ljubičasta"
+
+#: AglareTVKeyboard.py:577
+msgid "RIGHT: History   |   "
+msgstr ""
+
+#: addons/WeatherSearch.py:364 addons/WeatherSearch.py:594
+msgid "Really delete this WeatherPlugin Entry?"
+msgstr "Stvarno izbrisati ovaj unos WeatherPlugina?"
+
+#: AglareTVKeyboard.py:483 AglareTVKeyboard.py:636
+msgid "Recent History"
+msgstr ""
+
+#: AglareTVKeyboard.py:636
+msgid "Recent History ({count}/10)"
+msgstr ""
+
+#: api_config.py:218 api_config.py:822 api_config.py:843 api_config.py:864 api_config.py:885 api_config.py:907
+msgid "Red"
+msgstr "Crvena"
+
+#: api_config.py:342
+msgid "Red Night"
+msgstr "Crvena noć"
+
+#: AglareTVKeyboard.py:563
+msgid "Remove (Yellow)"
+msgstr ""
+
+#: plugin.py:2132
+msgid "Remove all png (poster - backdrop) (OK)"
+msgstr "Ukloni sve png (poster - pozadina) (OK)"
+
+#: Aglare_Substitute.py:798
+msgid ""
+"Remove substitution rule?\n"
+"\n"
+"'{}' -> '{}' [{}]"
+msgstr ""
+
+#: plugin.py:302
+msgid "Renderer"
+msgstr ""
+
+#: plugin.py:2843
+msgid "Restart GUI now?"
+msgstr "Ponovno pokreniti GUI sada?"
+
+#: api_config.py:343
+msgid "Rosewood"
+msgstr "ružino drvo"
+
+#: plugin.py:664
+msgid "Rounded icon background lower color."
+msgstr "Donja boja pozadine zaobljene ikone."
+
+#: plugin.py:663
+msgid "Rounded icon background upper color."
+msgstr "Gornja boja pozadine zaobljene ikone."
+
+#: Aglare_Substitute.py:228 plugin.py:300 addons/File_Commander.py:201
+msgid "Save"
+msgstr "Spremi"
+
+#: AglareImageBrowser.py:172
+msgid "Save Image"
+msgstr ""
+
+#: AglareImageBrowser.py:547
+msgid ""
+"Saved successfully to:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:660
+msgid "Screen background lower color."
+msgstr "Donja boja pozadine zaslona."
+
+#: plugin.py:659
+msgid "Screen background middle color."
+msgstr "Srednja boja pozadine zaslona."
+
+#: plugin.py:658
+msgid "Screen background upper color."
+msgstr "Gornja boja pozadine zaslona."
+
+#: plugin.py:671
+msgid "Screen icon background left color."
+msgstr "Lijeva boja pozadine ikone zaslona."
+
+#: plugin.py:672
+msgid "Screen icon background right color."
+msgstr "Desna boja pozadine ikone zaslona."
+
+#: api_config.py:344
+msgid "Sea Ash"
+msgstr "morski pepeo"
+
+#: api_config.py:345
+msgid "Sea Slate"
+msgstr "morski škriljevac"
+
+#: addons/WeatherSearch.py:477
+msgid "Search Code"
+msgstr "Šifra za pretragu"
+
+#: Aglare_Substitute.py:240
+#, fuzzy
+msgid "Search Method"
+msgstr "Šifra za pretragu"
+
+#: Aglare_Substitute.py:378
+#, fuzzy
+msgid "Search Query:"
+msgstr "Šifra za pretragu"
+
+#: Aglare_Substitute.py:370
+#, fuzzy
+msgid "Search TMDb"
+msgstr "Šifra za pretragu"
+
+#: AglareImageBrowser.py:280
+msgid "Searching TMDB..."
+msgstr ""
+
+#: plugin.py:669
+msgid "Second Infobar background color."
+msgstr "Boja pozadine druge infotrake."
+
+#: api_config.py:748
+#, fuzzy
+msgid "Second Infobar_MSNWeather"
+msgstr "Info Traka Prognoze"
+
+#: api_config.py:747
+#, fuzzy
+msgid "Second Infobar_NO_Weather"
+msgstr "Info Traka_BEZ_Prognoze"
+
+#: api_config.py:749
+#, fuzzy
+msgid "Second Infobar_OAWeather"
+msgstr "Info Traka Prognoze"
+
+#: plugin.py:1892
+msgid "SecondInfobar Posterx:"
+msgstr "Druga Info Traka Posterx:"
+
+#: plugin.py:1878
+msgid "SecondInfobar Style:"
+msgstr "Druga Info Traka Stil:"
+
+#: plugin.py:1885
+#, fuzzy
+msgid "SecondInfobar Weather:"
+msgstr "Druga Info Traka Posterx:"
+
+#: plugin.py:1899
+msgid "SecondInfobar Xtraevent:"
+msgstr "Druga Info Traka Xtraevent:"
+
+#: api_config.py:667
+msgid "Segoe UI light"
+msgstr "Segoe UI Light"
+
+#: Aglare_Substitute.py:230
+msgid "Select"
+msgstr ""
+
+#: plugin.py:1830
+msgid "Select 1-column classic list or 2-column grid for new OpenBH/OpenViX PluginBrowser."
+msgstr ""
+
+#: plugin.py:1815
+msgid "Select Animation Speed"
+msgstr ""
+
+#: plugin.py:1809
+msgid "Select Animation Style"
+msgstr ""
+
+#: plugin.py:2198
+msgid "Select Backdrop Size"
+msgstr ""
+
+#: Aglare_Substitute.py:277
+msgid "Select Backup Folder"
+msgstr "Odaberite mapu sigurnosne kopije"
+
+#: plugin.py:2068
+msgid "Select EMC style."
+msgstr "Odaberite EMC stil."
+
+#: Aglare_Substitute.py:278
+#, fuzzy
+msgid "Select Folder"
+msgstr "Odaberi Svoj Font:"
+
+#: plugin.py:2870
+msgid "Select Media Data Folder"
+msgstr ""
+
+#: plugin.py:2191
+msgid "Select Poster Size"
+msgstr ""
+
+#: plugin.py:1802
+msgid "Select Your Font:"
+msgstr "Odaberi Svoj Font:"
+
+#: plugin.py:1751
+msgid "Select a saved Custom1 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Odaberite spremljeni Custom1 JSON stil boje iz /etc/enigma2/aglare, zatim pritisnite OK za uvoz."
+
+#: plugin.py:1793
+msgid "Select a saved Custom2 JSON color style from /etc/enigma2/aglare, then press OK to import it."
+msgstr "Odaberite spremljeni Custom2 JSON stil boje iz /etc/enigma2/aglare, zatim pritisnite OK za uvoz."
+
+#: plugin.py:2030
+#, fuzzy
+msgid "Select channel list description color."
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:2016
+#, fuzzy
+msgid "Select channel list foreground color."
+msgstr "Boja prednjeg plana kanala:"
+
+#: plugin.py:2044
+msgid "Select channel list scrollbar foreground color."
+msgstr "Odaberite boju prednjeg plana trake za pomicanje popisa kanala."
+
+#: plugin.py:2037
+#, fuzzy
+msgid "Select channel list se;ected description color."
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:2023
+#, fuzzy
+msgid "Select channel list selected foreground color."
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:1918
+msgid "Select channel selection PIG screen style."
+msgstr "Odaberite odabir kanala PIG stil zaslona."
+
+#: plugin.py:1911
+#, fuzzy
+msgid "Select channel selection screen style."
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:1925
+msgid "Select event view screen style."
+msgstr "Odaberite stil zaslona prikaza događaja."
+
+#: plugin.py:2871
+msgid "Select folder for Poster, Backdrop, Logo & Info"
+msgstr ""
+
+#: plugin.py:1802
+#, fuzzy
+msgid "Select font style."
+msgstr "Stil Odabira Kanala:"
+
+#: plugin.py:1839
+msgid "Select infobar style. Style5 forces ECM off and allows only OFF/CD for PosterX and Xtraevent. Style6 forces OFF for ECM, PosterX, and Xtraevent."
+msgstr "Odaberite stil infotrake. Style5 prisilno isključuje ECM i dopušta samo OFF/CD za PosterX i Xtraevent. Style6 prisilno ISKLJUČUJE za ECM, PosterX i Xtraevent."
+
+#: plugin.py:1686
+msgid "Select main color of the skin. Custom = write RGB hex and transparency percent. Custom2 = choose predefined color and transparency."
+msgstr "Odaberite glavnu boju kože. Prilagođeno = upišite RGB hex i postotak prozirnosti. Custom2 = odaberite unaprijed definiranu boju i prozirnost."
+
+#: plugin.py:1852 plugin.py:1894
+#, fuzzy
+msgid "Select posterx."
+msgstr "1 plakat"
+
+#: plugin.py:1880
+#, fuzzy
+msgid "Select second infobar style."
+msgstr "Druga Info Traka Stil:"
+
+#: plugin.py:1672
+msgid "Select target Enigma2 image profile or Auto-Detect."
+msgstr ""
+
+#: plugin.py:1679
+msgid "Select the skin resolution. Requires GUI restart."
+msgstr "Odaberite razlučivost kože. Zahtijeva ponovno pokretanje GUI-ja."
+
+#: plugin.py:1773
+msgid "Select transparency for odem{}."
+msgstr "Odaberite prozirnost za odem{}."
+
+#: plugin.py:1695
+msgid "Select virtual keyboard style (Android 3D, Modern Dark Glass, or Classic)."
+msgstr ""
+
+#: plugin.py:1821
+msgid "Select volume style."
+msgstr "Odaberite stil glasnoće."
+
+#: plugin.py:2051
+msgid "Select which ECM fields are shown when the skin uses Short MYEMUPARA."
+msgstr "Odaberite koja će ECM polja biti prikazana kada skin koristi Short MYEMUPARA."
+
+#: plugin.py:1860 plugin.py:1901
+msgid "Select xtraevent."
+msgstr "Odaberite xtraevent."
+
+#: plugin.py:1102
+msgid "Select {} color style to import"
+msgstr "Odaberite {} stil boje za uvoz"
+
+#: plugin.py:2246
+msgid "Set Time our - minute for Backdrop download"
+msgstr "Postavite vrijeme - minuta za preuzimanje Pozadine"
+
+#: plugin.py:2220
+msgid "Set Time our - minute for Poster download"
+msgstr "Postavite vrijeme - minuta za preuzimanje postera"
+
+#: plugin.py:2144
+msgid "Settings Apikey Server"
+msgstr "Postavke Apikey Servera"
+
+#: plugin.py:2370
+#, fuzzy
+msgid "Setup Aglare Skin Info"
+msgstr "Postavke Aglare"
+
+#: plugin.py:2365
+msgid ""
+"Setup Aglare Skin v{1}\n"
+"Universal Image: {0}\n"
+"\n"
+"by Lululla @2020 & MNASR\n"
+"\n"
+"Support forum on linuxsat-support.com\n"
+"\n"
+"Skinner creator: Odem2014\n"
+"\n"
+"WebUI Interface:\n"
+"{2}"
+msgstr ""
+
+#: api_config.py:346
+msgid "Shadow Blue"
+msgstr "Plava sjena"
+
+#: plugin.py:2082
+#, fuzzy
+msgid "Show backdrop from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#: plugin.py:2110
+#, fuzzy
+msgid "Show cast from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#: plugin.py:1983
+msgid "Show icons representing the genre of each event (e.g., action, comedy, drama)"
+msgstr "Prikaži ikone koje predstavljaju žanr svakog događaja (npr. akcija, komedija, drama)"
+
+#: plugin.py:2096
+#, fuzzy
+msgid "Show info from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#: plugin.py:2089
+#, fuzzy
+msgid "Show logo from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#: plugin.py:2117
+#, fuzzy
+msgid "Show parental from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#: plugin.py:1965
+msgid "Show parental guidance icons on events to indicate content rating and age suitability."
+msgstr "Prikažite ikone roditeljskog nadzora na događajima kako biste označili ocjenu sadržaja i dobnu dob."
+
+#: plugin.py:2075
+msgid "Show poster from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#: plugin.py:2103
+#, fuzzy
+msgid "Show star from movie in local folder"
+msgstr "Prikaži poster iz filma u lokalnoj mapi"
+
+#: plugin.py:1865
+msgid "Shows date on infobar."
+msgstr "Prikazuje datum na infotraci."
+
+#: plugin.py:1873
+msgid "Shows weather on infobar."
+msgstr "Prikazuje vremensku prognozu na infotraci."
+
+#: plugin.py:1887
+msgid "Shows weather on second infobar."
+msgstr "Prikazuje vrijeme na drugoj infotraci."
+
+#: api_config.py:829 api_config.py:850 api_config.py:871 api_config.py:892 api_config.py:914
+msgid "Sienna"
+msgstr ""
+
+#: api_config.py:347
+msgid "Silver Haze"
+msgstr "Srebrna izmaglica"
+
+#: api_config.py:348
+msgid "Silver Slate"
+msgstr "Srebrni škriljevac"
+
+#: plugin.py:1677
+msgid "Skin Resolution:"
+msgstr "Razlučivost kože:"
+
+#: plugin.py:1806
+msgid "Skin Style:"
+msgstr "Stil Skina:"
+
+#: Aglare_Substitute.py:372 Aglare_Substitute.py:559
+msgid "Skip Event"
+msgstr ""
+
+#: api_config.py:349
+msgid "Slate Carbon"
+msgstr "Ugljični škriljevac"
+
+#: api_config.py:350
+msgid "Slate Dust"
+msgstr "Prašina škriljevca"
+
+#: api_config.py:351
+msgid "Slate Fog"
+msgstr ""
+
+#: api_config.py:352
+msgid "Slate Haze"
+msgstr ""
+
+#: api_config.py:353
+msgid "Slate Mist"
+msgstr ""
+
+#: api_config.py:354
+msgid "Slate Night"
+msgstr ""
+
+#: api_config.py:355
+msgid "Slate Ocean"
+msgstr ""
+
+#: api_config.py:356
+msgid "Smoke Slate"
+msgstr "Dimni škriljevac"
+
+#: api_config.py:357
+msgid "Smoky Blue"
+msgstr ""
+
+#: api_config.py:358
+msgid "Smoky Steel"
+msgstr "Zadimljeni čelik"
+
+#: api_config.py:820 api_config.py:841 api_config.py:862 api_config.py:883 api_config.py:905
+msgid "SnowWhite"
+msgstr "Bijel kao snijeg"
+
+#: api_config.py:359
+#, fuzzy
+msgid "Soft Black"
+msgstr "Crna"
+
+#: api_config.py:360
+#, fuzzy
+msgid "Soft Brown"
+msgstr "Smeđa"
+
+#: api_config.py:361
+#, fuzzy
+msgid "Soft Green"
+msgstr "Zelena"
+
+#: api_config.py:362
+msgid "Soft Haze"
+msgstr "Meka izmaglica"
+
+#: api_config.py:363
+msgid "Soft Indigo"
+msgstr "Mekani indigo"
+
+#: api_config.py:364
+msgid "Soft Lavender"
+msgstr "Meka lavanda"
+
+#: api_config.py:365
+msgid "Soft Mustard"
+msgstr "Meki senf"
+
+#: api_config.py:366
+msgid "Soft Red"
+msgstr "Nježna crvena"
+
+#: api_config.py:367
+msgid "Soft Steel"
+msgstr "Meki čelik"
+
+#: api_config.py:368
+#, fuzzy
+msgid "Soft White"
+msgstr "Bijel kao snijeg"
+
+#: plugin.py:102
+msgid "Source +  Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr "Izvor + Caid + Reader + Protocol + Server + Port + ECM Time"
+
+#: api_config.py:995
+msgid "Source + Caid + ECM Time"
+msgstr ""
+
+#: api_config.py:997 plugin.py:95
+msgid "Source + Caid + Reader + ECM Time"
+msgstr "Izvor + Caid + Reader + ECM Vrijeme"
+
+#: api_config.py:999
+msgid "Source + Caid + Reader + Protocol + Server + Port + ECM Time"
+msgstr ""
+
+#: api_config.py:994 plugin.py:90
+msgid "Source + Prov + Caid + ECM Time"
+msgstr "Izvor + Prov + Caid + ECM vrijeme"
+
+#: api_config.py:998 plugin.py:98
+msgid "Source + Prov + Caid + Protocol + Server + Port + ECM Time"
+msgstr "Izvor + Prov + Caid + Protokol + Server + Port + ECM Vrijeme"
+
+#: api_config.py:996
+msgid "Source + Prov + Caid + Reader + ECM Time"
+msgstr ""
+
+#: plugin.py:93
+msgid "Source + Prov + Caid + Server + Port + ECM Time"
+msgstr "Izvor + Prov + Caid + Server + Port + ECM Vrijeme"
+
+#: Aglare_Substitute.py:150
+msgid "Standard Name (Translated)"
+msgstr "Standardni naziv (preveden)"
+
+#: plugin.py:2231
+msgid "Start downloading backdrop immediately"
+msgstr "Odmah počnite preuzimati pozadinu"
+
+#: plugin.py:2205
+msgid "Start downloading poster immediately"
+msgstr "Odmah počnite preuzimati postere"
+
+#: api_config.py:369
+msgid "Steel Fog"
+msgstr "Čelična magla"
+
+#: api_config.py:370
+msgid "Steel Gray"
+msgstr "Čelično siva"
+
+#: api_config.py:371
+msgid "Steel Mist"
+msgstr "Čelična magla"
+
+#: api_config.py:825 api_config.py:846 api_config.py:867 api_config.py:888 api_config.py:910
+#, fuzzy
+msgid "SteelBlue"
+msgstr "Plava"
+
+#: api_config.py:372
+#, fuzzy
+msgid "Stone Blue"
+msgstr "Plava"
+
+#: api_config.py:373
+msgid "Stone Gray"
+msgstr "Kameno siva"
+
+#: api_config.py:374
+#, fuzzy
+msgid "Storm Blue"
+msgstr "Plava"
+
+#: api_config.py:375
+msgid "Storm Fog"
+msgstr "Olujna magla"
+
+#: api_config.py:376
+msgid "Storm Gray"
+msgstr "Olujno sivo"
+
+#: api_config.py:377
+msgid "Storm Haze"
+msgstr "Olujna izmaglica"
+
+#: api_config.py:378
+msgid "Storm Mist"
+msgstr "Olujna magla"
+
+#: api_config.py:680 api_config.py:738 plugin.py:1653
+msgid "Style2"
+msgstr "Stil 2"
+
+#: api_config.py:681 api_config.py:739 plugin.py:1654
+msgid "Style3"
+msgstr "Stil 3"
+
+#: api_config.py:682 api_config.py:740 plugin.py:1655
+msgid "Style4"
+msgstr "Stil 4"
+
+#: api_config.py:683 plugin.py:1656
+msgid "Style5 CD"
+msgstr "Stil 5 CD"
+
+#: api_config.py:684 plugin.py:1657
+#, fuzzy
+msgid "Style6"
+msgstr "Stil 2"
+
+#: api_config.py:685 api_config.py:741 plugin.py:1658
+msgid "Style7"
+msgstr ""
+
+#: Aglare_Substitute.py:226
+msgid "Substitution Settings"
+msgstr ""
+
+#: Aglare_Substitute.py:830
+msgid "Substitution removed successfully!"
+msgstr ""
+
+#: Aglare_Substitute.py:929
+msgid "Substitution saved to JSON successfully!"
+msgstr ""
+
+#: AglareImageBrowser.py:253
+msgid "Switched to %s. Press OK to Search"
+msgstr ""
+
+#: addons/WeatherSearch.py:304 addons/WeatherSearch.py:487
+msgid "System"
+msgstr "Sustav"
+
+#: plugin.py:306
+msgid "TEXT: Keybd"
+msgstr ""
+
+#: plugin.py:305
+msgid "TV/5: Check"
+msgstr ""
+
+#: api_config.py:379
+msgid "Tailwind Gray"
+msgstr "Sivi stražnji vjetar"
+
+#: plugin.py:1670
+msgid "Target Image Profile:"
+msgstr ""
+
+#: api_config.py:821 api_config.py:842 api_config.py:863 api_config.py:884 api_config.py:906
+msgid "Teal"
+msgstr ""
+
+#: api_config.py:380
+msgid "Teal Smoke"
+msgstr ""
+
+#: plugin.py:2617
+#, fuzzy
+msgid "The file %s is empty."
+msgstr "TMDB ApiKey je prazan!"
+
+#: plugin.py:2624
+msgid "The file %s was not found."
+msgstr "Datoteka %s nije pronađena."
+
+#: Aglare_Substitute.py:866
+msgid ""
+"This event name already exists in substitutions.json.\n"
+"Do you want to override it?"
+msgstr ""
+
+#: plugin.py:1956
+msgid "This operation enable the display of rating stars for events, based on the selected rating source."
+msgstr "Ova operacija omogućuje prikaz zvjezdica za događaje na temelju odabranog izvora ocjenjivanja."
+
+#: plugin.py:2134
+msgid "This operation remove all png from folder device (Poster-Backdrop)"
+msgstr "Ova operacija uklanja sav png iz uređaja mape (poster-pozadina)"
+
+#: Aglare_Substitute.py:241
+msgid "Title Preference"
+msgstr "Postavka naslova"
+
+#: api_config.py:824 api_config.py:845 api_config.py:866 api_config.py:887 api_config.py:909
+msgid "Tomato"
+msgstr "Rajčica"
+
+#: plugin.py:1729
+msgid "Transparency percent for odem{}. 0 = OFF, 100 = fully transparent."
+msgstr "Postotak prozirnosti za odem{}. 0 = ISKLJUČENO, 100 = potpuno prozirno."
+
+#: api_config.py:381
+msgid "Twilight Blue"
+msgstr "Plava sumraka"
+
+#: AglareTVKeyboard.py:566
+msgid "UP/DOWN: Select Item   |   OK / GREEN: Confirm   |   YELLOW: Delete   |   LEFT: Back to Keys"
+msgstr ""
+
+#: Aglare_Substitute.py:557
+msgid "Un-Skip Event"
+msgstr ""
+
+#: plugin.py:3038
+msgid "Universal Customization Tool for Aglare Skin v%s"
+msgstr ""
+
+#: plugin.py:301
+msgid "Update"
+msgstr ""
+
+#: AglareTVKeyboard.py:562
+msgid "Use Selected (Green)"
+msgstr ""
+
+#: api_config.py:382
+msgid "Violet Night"
+msgstr "Ljubičasta noć"
+
+#: AglareTVKeyboard.py:462
+msgid "Virtual Keyboard"
+msgstr ""
+
+#: plugin.py:1693
+msgid "Virtual Keyboard Style:"
+msgstr ""
+
+#: plugin.py:1821
+msgid "VolumeBar Style:"
+msgstr "Stil Trake Tona:"
+
+#: api_config.py:642
+msgid "WQHD (2560x1440)"
+msgstr ""
+
+#: api_config.py:383
+msgid "Walnut"
+msgstr "Orah"
+
+#: api_config.py:384
+msgid "Warm Brass"
+msgstr "Topla mjed"
+
+#: api_config.py:385
+#, fuzzy
+msgid "Warm Brown"
+msgstr "Smeđa"
+
+#: plugin.py:2498 plugin.py:2563
+msgid ""
+"Warning: You are using default API keys!\n"
+"We strongly recommend configuring your own API keys in the plugin settings."
+msgstr ""
+
+#: addons/WeatherSearch.py:461
+msgid "WeatherPlugin: Edit Entry"
+msgstr "WeatherPlugin: Uredi Unos"
+
+#: addons/WeatherSearch.py:302
+msgid "WeatherPlugin: List of Entries"
+msgstr "WeatherPlugin: Popis Unosa"
+
+#: plugin.py:1708
+msgid "WebUI Port:"
+msgstr ""
+
+#: api_config.py:386 api_config.py:818 api_config.py:839 api_config.py:860 api_config.py:881 api_config.py:903
+msgid "White"
+msgstr "Bijela"
+
+#: api_config.py:827 api_config.py:848 api_config.py:869 api_config.py:890 api_config.py:912
+#, fuzzy
+msgid "YellowGreen"
+msgstr "Zelena"
+
+#: addons/WeatherSearch.py:496
+msgid "You need to enter a valid city name before you can search for the location code."
+msgstr "Morate unijeti važeći naziv grada prije nego što možete tražiti kod lokacije."
+
+#: plugin.py:2264
+msgid ""
+"[Checkskin] This operation checks if the skin has its components (not guaranteed)...\n"
+"Do you really want to continue?"
+msgstr ""
+
+#: plugin.py:2376
+msgid ""
+"[RemovePng] This operation will remove all PNGs from the device folder (Poster-Backdrop)...\n"
+"Do you really want to continue?"
+msgstr ""
+
+#: addons/WeatherSearch.py:280
+msgid "imperial system"
+msgstr "imperijalni sustav"
+
+#: addons/WeatherSearch.py:280
+msgid "metric system"
+msgstr "metrički sustav"
+
+#: addons/File_Commander.py:51
+msgid "play/show Files"
+msgstr "reprodukcija/prikaz Datoteka"
+
+#: api_config.py:222
+msgid "tfrc"
+msgstr ""
+
+#: api_config.py:806
+msgid "volume2"
+msgstr "ton2"
+
+#: plugin.py:673
+msgid "window title foreground."
+msgstr "naslov prozora prednji plan."
+
+#: plugin.py:1061
+msgid "{} color style exported to {}"
+msgstr "{} stil boja izvezen u {}"
+
+#: plugin.py:1165
+msgid "{} preset data was not found in this file."
+msgstr "{} unaprijed postavljeni podaci nisu pronađeni u ovoj datoteci."
+
+msgid "Activate/Deactivate ELCINEMA"
+msgstr "Aktivirajte/deaktivirajte ELCINEMA"
+
+msgid "Activate/Deactivate GOOGLE"
+msgstr "Aktiviraj/deaktiviraj GOOGLE"
+
+msgid "Activate/Deactivate IMDB"
+msgstr "Aktiviraj/deaktiviraj IMDB"
+
+msgid "Activate/Deactivate MOLOTOV"
+msgstr "Aktiviraj/deaktiviraj MOLOTOV"
+
+msgid "Activate/Deactivate PROGRAMMETV"
+msgstr "Aktiviraj/deaktiviraj PROGRAMMETV"
+
+msgid "Activate/Deactivate {}"
+msgstr "Aktiviraj/deaktiviraj {}"
+
+msgid "Automatic"
+msgstr "Automatski"
+
+#, fuzzy
+msgid "Customization tool for %s Skin"
+msgstr "Podešavajući alat za Aglare-FHD Skin"
+
+msgid "Directory creation error:"
+msgstr "Pogreška pri stvaranju imenika:"
+
+#, fuzzy
+msgid "Download in progress…"
+msgstr "Preuzimanje u tijeku..."
+
+msgid "Downloading Aglare..."
+msgstr "Preuzimanje Aglare..."
+
+msgid "Edit Event Name"
+msgstr "Uredi naziv događaja"
+
+msgid "Error by processing the skin file: {}"
+msgstr "Pogreška pri obradi datoteke skina: {}"
+
+msgid "Error downloading files!"
+msgstr "Pogreška pri preuzimanju datoteka!"
+
+msgid "Export Custom1 colors (OK)"
+msgstr "Izvoz Custom1 boja (OK)"
+
+msgid "Export Custom2 colors (OK)"
+msgstr "Izvezi Custom2 boje (OK)"
+
+msgid "File {} not found or empty"
+msgstr "Datoteka {} nije pronađena ili je prazna"
+
+msgid "Import Custom1 colors"
+msgstr "Uvezite Custom1 boje"
+
+msgid "Import Custom2 colors"
+msgstr "Uvezite Custom2 boje"
+
+#, fuzzy
+msgid "Installing updates..."
+msgstr "Instalacija ispravke!"
+
+msgid "JSON Write Error:"
+msgstr "Pogreška pri pisanju JSON-a:"
+
+#, fuzzy
+msgid "Load from /tmp/{}key.txt"
+msgstr "Učitavanje OMDB Apikey iz /tmp/omdbkey.txt"
+
+msgid "Local build ({}) is newer than server build ({})."
+msgstr "Lokalna verzija ({}) je novija od verzije poslužitelja ({})."
+
+msgid "MENU: Settings"
+msgstr "IZBORNIK: Postavke"
+
+msgid "OMDB Only"
+msgstr "Samo OMDB"
+
+#, fuzzy
+msgid "ON/OFF E2iplayer Skins."
+msgstr "Podrška E2iplayer Skina:"
+
+msgid "ON/OFF SubsSupport Skins."
+msgstr "ON/OFF SubsSupport Skinovi."
+
+msgid "Off"
+msgstr "Isključeno"
+
+msgid "Personal API key for {}"
+msgstr "Osobni API ključ za {}"
+
+msgid "Save Selected"
+msgstr "Spremi odabrano"
+
+msgid "Support E2iplayer Skins:"
+msgstr "Podrška E2iplayer Skina:"
+
+#, fuzzy
+msgid "Support SubsSupport Skins:"
+msgstr "Podrška E2iplayer Skina:"
+
+msgid "TMDB Only"
+msgstr "Samo TMDB"
+
+msgid "Update URL not initialised – open the plugin once from the Plugins menu first."
+msgstr "Ažuriranje URL-a nije inicijalizirano – prvo otvorite dodatak jednom iz izbornika Dodaci."
+
+msgid "Update check failed: {}"
+msgstr "Provjera ažuriranja nije uspjela: {}"
+
+msgid "Update package not found!"
+msgstr "Paket ažuriranja nije pronađen!"
+
+#, fuzzy
+msgid "You already have the latest version ({})."
+msgstr "Imate trenutnu verziju Aglare!"
+
+msgid "odem{} color"
+msgstr "odem{} boja"
+
+msgid "odem{} transparency"
+msgstr "odem{} prozirnost"
+
+msgid "odem{} transparency %"
+msgstr "odem{} prozirnost %"
+

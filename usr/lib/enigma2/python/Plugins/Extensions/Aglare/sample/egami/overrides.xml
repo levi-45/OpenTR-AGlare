@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <screen name="egamiteamlogo" flags="wfNoBorder">
+    <ePixmap name="" position="1270,850" size="416,70" zPosition="88" pixmap="egami/team_logo.png" alphatest="blend" />
+  </screen>
+  <screen name="DownloadOnLineImage" position="fill" title="EGAMIBoot - Download Image" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="imageList" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular; 30" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+  </screen>
+  <screen name="EGAMIBackupPanel" position="fill" title="EGAMI Image Backup Panel - STEP 1" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="egamiteamlogo" />
+    <panel name="pigscreen885" />
+    <widget name="label1" position="36,100" size="890,40" zPosition="1" halign="left" font="Regular; 30" backgroundColor="background" transparent="1" />
+    <widget name="label2" position="36,150" size="890,40" zPosition="1" halign="left" font="Regular;30" foregroundColor="foreground" backgroundColor="background" transparent="1" />
+    <widget name="label3" position="36,200" size="890,40" zPosition="1" halign="left" font="Regular;30" backgroundColor="background" transparent="1" />
+    <widget name="list" position="36,250" size="890,750" font="Regular;30" itemHeight="50" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+  </screen>
+  <screen name="EGAMIBackupPanel_Step2" position="fill" title="EGAMI Image Backup Panel - STEP 2" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="egamiteamlogo" />
+    <panel name="pigscreen885" />
+    <widget name="label1" position="36,98" size="890,40" zPosition="1" halign="left" font="Regular;32" backgroundColor="background" transparent="1" />
+    <widget name="label2" position="36,146" size="890,120" zPosition="1" halign="left" font="Regular;30" foregroundColor="yellow" backgroundColor="background" transparent="1" />
+    <widget name="config" position="36,280" size="890,700" font="Regular;30" itemHeight="50" scrollbarMode="showOnDemand" transparent="1" />
+  </screen>
+  <screen name="EGAMIBackupPanel_Step3" position="0,0" size="1920,1080" title="EGAMI Backup in progress..." backgroundColor="transparent" flags="wfNoBorder">
+    <widget name="status" position="center,225" size="680,281" zPosition="2" transparent="1" pixmaps="egami/connection_1.png,egami/connection_2.png,egami/connection_3.png,egami/connection_1.png,egami/connection_2.png,egami/connection_3.png" alphatest="blend" />
+    <widget name="label" position="0,510" halign="center" size="1920,100" zPosition="3" backgroundColor="background" font="Regular;63" valign="top" transparent="1" />
+    <ePixmap pixmap="egami/bar_center.png" position="center,220" size="1186,372" transparent="1" zPosition="1" alphatest="blend" />
+  </screen>
+  <screen name="EGAMIBootImageChoose" position="fill" title="EGAMI Multiboot Image Choose" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    
+    <widget name="label10" position="36,110" size="700,50" font="Regular;34" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="3" />
+    <widget name="label11" position="779,110" size="158,50" font="Regular;40" halign="right" valign="center" foregroundColor="yellow" backgroundColor="background" transparent="1" zPosition="3" />
+    <widget name="label1" position="36,158" size="890,80" font="Regular;32" halign="left" valign="center" foregroundColor="yellow" backgroundColor="background" transparent="1" zPosition="3" />
+    
+    <widget name="config" position="42,250" size="884,350" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular;30" valign="center" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="12" itemCornerRadiusSelected="12" padding="15,4" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" zPosition="3" />
+    
+    <widget name="label2" position="42,620" size="868,42" halign="left" valign="center" font="Regular;30" backgroundColor="background" transparent="1" zPosition="3" />
+    <widget name="label6" position="60,662" size="867,42" halign="left" valign="center" font="Regular;30" foregroundColor="yellow" backgroundColor="background" transparent="1" zPosition="3" />
+    
+    <widget name="label4" position="42,720" size="300,40" font="Regular;30" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="3" />
+    <widget name="label8" position="344,720" size="270,40" font="Regular;30" halign="left" valign="center" foregroundColor="yellow" backgroundColor="background" transparent="1" zPosition="3" />
+    <widget name="free_space_progressbar" position="40,764" size="880,20" backgroundColor="progbg" foregroundColor="green,yellow,red,horizontal" cornerRadius="10" zPosition="3" />
+    <widget name="label3" position="42,790" size="300,40" font="Regular;34" halign="left" valign="center" foregroundColor="foreground" backgroundColor="background" transparent="1" zPosition="3" />
+    <widget name="label7" position="344,790" size="270,40" font="Regular;34" halign="left" valign="center" foregroundColor="yellow" backgroundColor="background" transparent="1" zPosition="3" />
+    
+    <widget name="label5" position="42,880" size="868,42" font="Regular;30" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="3" />
+    <widget name="label9" position="60,922" size="862,42" font="Regular;30" halign="left" valign="center" foregroundColor="yellow" backgroundColor="background" transparent="1" zPosition="3" />
+    
+    <widget name="device_icon" position="944,924" size="0,0" alphatest="blend" transparent="1" />
+    
+    <eLabel position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="1" text="EXIT" />
+    
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" zPosition="-1" />
+    <eLabel position="1660,826" size="180,180" font="icomoon;100" text="" halign="center" valign="center" zPosition="99" transparent="1" />
+  </screen>
+  <screen name="EGAMIBootImageInstall" position="fill" title="EGAMIBoot - Image Installation" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="configlist45" />
+    <panel name="pigscreen885" />
+    <widget name="HelpWindow" position="988,688" size="758,170" transparent="1" alphatest="on" zPosition="5" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="EGAMIBootInstallation" position="fill" title="EGAMI Multiboot Installation" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="label1" position="36,120" size="890,150" zPosition="1" halign="left" valign="top" font="Regular;32" backgroundColor="background" transparent="1" foregroundColor="yellow" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="label2" position="36,270" size="890,194" zPosition="1" halign="left" font="Regular;30" backgroundColor="background" transparent="1" />
+    <widget name="config" position="36,490" size="890,350" transparent="1" font="Regular; 30" zPosition="8" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" itemHeight="50" padding="20,0" textPadding="20,0" scrollbarMode="showNever" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGAMIChooseOnLineImage" position="fill" title="EGAMIBoot - Download OnLine Images" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget source="list" render="Listbox" position="36,98" size="890,880" itemHeight="80" enableWrapAround="1" transparent="1" font="Regular; 50" scrollbarMode="showNever">
+      <convert type="TemplatedMultiContent">
+				{"template": [
+MultiContentEntryText(pos = (150, 2), size = (690, 35), font=0, color=0x3589ff, flags = RT_HALIGN_LEFT, text = 0),
+MultiContentEntryPixmapAlphaBlend(pos = (5, 5), size = (140, 70), png = 1),
+MultiContentEntryText(pos = (150, 37), size = (690, 32), font=1, flags = RT_VALIGN_TOP | RT_HALIGN_LEFT, text = 3),
+					],
+					"fonts": [gFont("Regular", 30),gFont("Regular", 28)],
+					"itemHeight": 80
+				}
+			</convert>
+    </widget>
+  </screen>
+  <screen name="EGAMIMainNews" position="fill" title="EGAMI News" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="image_stb" position="997,801" alphatest="blend" size="500,148" transparent="1" zPosition="1" />
+    <widget source="menu" render="Listbox" position="36,98" size="890,840" zPosition="3" transparent="1" itemHeight="70" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="12" scrollbarMode="showNever">
+      <convert type="TemplatedMultiContent" transparent="0">
+	{"template": [
+MultiContentEntryPixmapAlphaBlend(pos = (15, 10), size = (50, 50), png = 2), # index 4 is the status pixmap
+MultiContentEntryText(pos = (80, 0), size = (800, 70), font=0, color=0xffffff, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
+		],
+	"fonts": [gFont("Regular", 34),gFont("Regular", 26)],
+	"itemHeight": 70
+	}
+	</convert>
+    </widget>
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGAMIRestorePanel_Step1" position="fill" title="EGAMI Image Restore Panel - STEP 1" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="egamiteamlogo" />
+    <panel name="pigscreen885" />
+    <widget name="config" position="36,98" size="890,900" font="Regular;30" itemHeight="50" scrollbarMode="showOnDemand" transparent="1" zPosition="3" />
+  </screen>
+  <screen name="EGAMIRestorePanel_Step2" position="0,0" size="1920,1080" title="EGAMI Restore in progress..." backgroundColor="transparent" flags="wfNoBorder">
+    <widget name="status" position="center,225" size="680,281" zPosition="2" transparent="1" pixmaps="egami/connection_1.png,egami/connection_2.png,egami/connection_3.png,egami/connection_1.png,egami/connection_2.png,egami/connection_3.png" alphatest="blend" />
+    <widget name="label" position="0,510" halign="center" size="1920,100" zPosition="3" backgroundColor="background" font="Regular;63" valign="top" transparent="1" />
+    <ePixmap pixmap="egami/bar_center.png" position="center,220" size="1186,372" transparent="1" zPosition="1" alphatest="blend" />
+  </screen>
+  <screen name="EGAMISwap" position="fill" title="EGAMI Swap" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="label1" position="36,120" size="890,40" zPosition="1" halign="left" font="Regular;32" backgroundColor="background" transparent="1" />
+    <widget name="label2" position="36,180" size="890,40" zPosition="1" halign="left" font="Regular;30" backgroundColor="background" transparent="1" />
+    <widget name="label3" position="36,240" size="890,40" zPosition="1" halign="left" font="Regular;30" backgroundColor="background" transparent="1" />
+    <widget name="lab1" position="36,300" size="890,700" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular; 30" />
+    <ePixmap name="" position="1660,788" size="180,180" zPosition="1" pixmap="main/ico/swapp.png" transparent="1" alphatest="on" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGAMIUpdateInfo" position="fill" title="EGAMI News" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="update" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular; 30" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGAMI_UsbFormat" position="fill" title="EGAMI Usb Format" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="lab1" position="36,98" size="890,900" font="Regular;30" itemHeight="50" scrollbarMode="showOnDemand" zPosition="1" transparent="1" />
+  </screen>
+  <screen name="EGAddonInfo" position="fill" title="EGAMI Addon Informations" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="image" position="36,98" size="890,900" alphatest="on" zPosition="1" transparent="1" />
+    <widget name="text" position="997,948" size="510,50" font="Regular; 32" halign="left" backgroundColor="background" transparent="1" zPosition="5" valign="center" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGAddonMenu" position="fill" title="EGAMI Addons Panel" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="list" position="36,98" size="890,900" itemHeight="80" enableWrapAround="1" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGAddonRemove" position="fill" title="EGAMI Remove Addons" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <panel name="pigscreen885" />
+    <widget name="status" position="36,98" size="890,50" font="Regular;30" halign="left" backgroundColor="background" transparent="1" foregroundColor="yellow" />
+    <widget name="remove" position="36,170" size="890,810" font="Regular;30" itemHeight="45" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGCCcamConfigEdit" position="0,0" size="1920,1080" title="Config Edit" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="menu" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular; 30" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" />
+    <widget source="statusbar" render="Label" position="997,607" size="885,180" font="Regular; 24" halign="left" valign="top" backgroundColor="background" transparent="1" zPosition="55" />
+    <ePixmap name="" position="1660,788" size="180,180" zPosition="1" pixmap="main/ico/cccamlogo.png" transparent="1" alphatest="on" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGCCcamEditAddLine" position="0,0" size="1920,1080" title="EGAMI CCcam Lines Editor" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="config" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular; 30" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" />
+    <widget name="HelpText" position="997,607" size="885,180" font="Regular; 24" halign="left" valign="top" backgroundColor="background" transparent="1" zPosition="55" />
+    <ePixmap name="" position="1660,788" size="180,180" zPosition="1" pixmap="main/ico/cccamlogo.png" transparent="1" alphatest="on" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGConnectionAnimation" position="0,0" size="1920,1080" title="EGAMI" backgroundColor="transparent" flags="wfNoBorder">
+    <widget name="connect" position="center,225" size="680,281" zPosition="2" transparent="1" pixmaps="egami/connection_1.png,egami/connection_2.png,egami/connection_3.png,egami/connection_1.png,egami/connection_2.png,egami/connection_3.png" alphatest="blend" />
+    <widget name="lab1" position="0,510" halign="center" size="1920,100" zPosition="3" backgroundColor="background" font="Regular; 56" valign="top" transparent="1" />
+    <ePixmap pixmap="egami/bar_center.png" position="center,220" size="1186,372" transparent="1" zPosition="1" alphatest="blend" />
+  </screen>
+  <screen name="EGDeviceManager" position="fill" title="EGAMI Devices Panel" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="lab1" position="34,92" size="1,1" font="Regular;32" halign="center" backgroundColor="background" transparent="1" zPosition="2" />
+    <widget source="list" render="Listbox" position="36,98" size="890,768" itemHeight="128" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8">
+      <convert type="TemplatedMultiContent">
+	{"template": [
+	MultiContentEntryText(pos = (135, 0), size = (750, 45), font=0, text = 0),
+	MultiContentEntryText(pos = (165, 45), size = (750, 75), font=1, flags = RT_VALIGN_TOP, text = 1),
+	MultiContentEntryPixmapAlphaBlend(pos = (0, 0), size = (120, 120), png = 2, flags = BT_SCALE),
+				],
+				"fonts": [gFont("Regular",36),gFont("Regular",30)],
+				"itemHeight": 128
+				}
+</convert>
+    </widget>
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGDeviceManager_Setup" position="fill" title="EGAMI Devices Panel" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="configlist45" />
+    <panel name="pigscreen885" />
+  </screen>
+  <screen name="EGDropbearConfig" position="fill" title="EGAMI DropBear Setup" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="menutemp" />
+    <widget name="state" position="36,98" size="890,45" font="Regular;34" halign="center" valign="center" noWrap="1" backgroundColor="red" foregroundColor="white" transparent="0" />
+    <widget name="config" position="36,166" size="890,810" font="Regular;30" itemHeight="45" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+    <panel name="pigscreen885" />
+  </screen>
+  <screen name="EGEmuInfoScript" position="fill" title="EGAMI Emu Info Scripts" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <panel name="2menulist45" />
+    <widget name="statuslab" position="997,948" size="550,50" font="Regular; 32" halign="left" backgroundColor="background" transparent="1" zPosition="5" valign="center" />
+  </screen>
+  <screen name="EGEmuManagerStarting" position="center,150" size="700,350" title="EGAMI StartCam">
+    <widget name="text" position="10,10" size="680,100" halign="center" valign="center" font="Regular;32" foregroundColor="foreground2" backgroundColor="background" transparent="1" zPosition="1" />
+    <widget name="starting" position="center,110" size="200,200" zPosition="1" pixmaps="egami/sc1.png,egami/sc2.png,egami/sc3.png,egami/sc4.png,egami/sc5.png,egami/sc6.png,egami/sc7.png,egami/sc8.png,egami/sc9.png,egami/sc10.png,egami/sc11.png,egami/sc12.png,egami/sc13.png" alphatest="blend" />
+  </screen>
+  <screen name="EGEnigma2ConfigInfo" position="fill" title="EGAMI Enigma2 Config" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="3menulist45" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGExecute" position="0,0" size="1920,1080" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="pigscreen885" />
+    <widget name="linelist" position="36,98" size="890,900" font="Regular;30" itemHeight="50" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+  </screen>
+  <screen name="EGFullBackup" position="fill" title="EGAMI Full Image Backup Panel - STEP 1" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="config" position="36,98" size="890,840" itemHeight="70" enableWrapAround="1" transparent="1" font="Regular; 28" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" scrollbarMode="showNever" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget source="options" render="Label" position="2,130" size="0,0" halign="center" font="Regular; 22" backgroundColor="black" foregroundColor="foreground2" />
+    <widget source="description" render="Label" position="997,607" size="885,180" font="Regular; 24" halign="left" valign="top" backgroundColor="background" transparent="1" zPosition="55" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGGreenPanel" position="fill" title="EGAMI Green Panel" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    
+    <widget name="list" position="36,98" size="890,880" font="Regular; 30" zPosition="3" transparent="1" selectionZoom="4" itemHeight="80" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGKernelInfo" position="fill" title="EGAMI Kernel Informations" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="3menulist45" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGNetBrowser" position="fill" title="Select Network Interface" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget source="list" render="Listbox" position="36,98" size="890,900" font="Regular;30" itemHeight="50" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" padding="20,0" textPadding="20,0" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5">
+      <convert type="StringList" />
+    </widget>
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGProcessInfo" position="fill" title="EGAMI Process Informations" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="3menulist45" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGScript" position="fill" title="EGAMI Smart Script" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="2menulist45" />
+    <panel name="pigscreen885" />
+    <widget name="statuslab" position="997,948" size="510,50" font="Regular; 32" halign="left" backgroundColor="background" transparent="1" zPosition="5" valign="center" />
+    <ePixmap name="" position="1660,788" size="180,180" zPosition="1" pixmap="main/ico/script.png" transparent="1" alphatest="on" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGSoftCamInfo" position="fill" title="EGAMI Softcam Info" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    
+    <widget name="menu" position="36,98" size="890,900" halign="left" font="Regular; 30" itemHeight="50" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" padding="15,6" textPadding="15,6" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGStreamInfo" position="fill" title="EGAMI Stream Informations" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="3menulist45" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EGSwapManager" position="fill" title="EGAMI Swap File Manager" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="state" position="36,98" size="890,50" font="Regular;30" halign="left" noWrap="1" backgroundColor="red" />
+    <widget name="config" position="36,168" size="890,800" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular; 30" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <ePixmap name="" position="1660,788" size="180,180" zPosition="1" pixmap="main/ico/swapp.png" transparent="1" alphatest="on" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EG_InternetAddons" position="fill" title="EGAMI Internet Addons" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="status" position="36,98" size="890,50" font="Regular;35" halign="left" valign="center" backgroundColor="background" transparent="1" foregroundColor="yellow" zPosition="5" />
+    <widget name="progress" conditional="progress" position="36,98" size="890,50" backgroundColor="background" foregroundColor="green,yellow,red,horizontal" zPosition="4" />
+    <widget name="menu" position="36,162" size="890,800" font="Regular;30" itemHeight="80" enableWrapAround="1" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemCornerRadius="8" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EG_Manual_installation" position="fill" title="EGAMI Manual Addons Installation" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="status" position="36,98" size="890,50" font="Regular;30" halign="left" backgroundColor="background" transparent="1" foregroundColor="yellow" />
+    <widget name="listaaddonow" position="36,162" size="890,840" font="Regular;30" itemHeight="60" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EG_PrzegladaczAddonow" position="fill" title="EGAMI Internet Addons" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    
+    <widget name="menu" position="36,170" size="890,800" itemHeight="70" enableWrapAround="1" transparent="1" font="Regular; 30" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" />
+    <widget name="status" position="36,98" size="890,50" font="Regular;35" halign="left" valign="center" backgroundColor="background" foregroundColor="yellow" transparent="1" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EgamiBootLogoSelector" title="Egami BootLogo Selector" position="fill" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <widget name="config" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular; 30" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" valign="center" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" padding="20,0" textPadding="20,0" />
+    <eLabel text="Preview" position="1266,646" size="390,70" font="Regular;40" halign="center" valign="center" backgroundColor="background" transparent="1" zPosition="2" foregroundColor="green" />
+    <widget name="Preview" position="1266,740" size="390,220" alphatest="on" zPosition="10" />
+  </screen>
+  <screen name="EgamiMainPanel" position="fill" title="EGAMI Panel - Main Menu" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
+    <widget name="description" position="997,607" size="885,180" font="Regular; 24" halign="left" valign="top" backgroundColor="background" transparent="1" zPosition="55" />
+    <widget name="list" position="36,98" size="890,880" itemHeight="80" enableWrapAround="1" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" valign="center" />
+    <eLabel name="" position="1660,826" size="180,180" font="icomoon; 100" text="" halign="center" zPosition="99" transparent="1" />
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" />
+  </screen>
+  <screen name="EmuManager" position="0,0" size="1920,1080" title="EMU Manager" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="pigscreen885" />
+    
+    <ePixmap position="834,38" size="80,40" pixmap="icons/icon_crypt.png" alphatest="blend" transparent="1" zPosition="4" />
+    <widget source="session.CurrentService" render="Pixmap" pixmap="icons/icon_crypt.png" position="834,38" size="80,40" alphatest="blend" transparent="1" zPosition="5">
+      <convert type="ServiceInfo">IsCrypted</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    
+    <widget name="choose_cam" position="36,98" size="680,50" font="Regular;30" halign="left" valign="center" backgroundColor="background" transparent="1" zPosition="2" padding="20,0" />
+    <eLabel text="OK to Start" position="724,98" size="200,50" font="Regular;30" halign="right" valign="center" backgroundColor="background" transparent="1" zPosition="2" />
+    
+    <widget name="config" position="36,176" size="818,50" font="Regular;30" halign="left" valign="center" itemHeight="50" transparent="1" zPosition="2" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="8" itemCornerRadiusSelected="8" padding="20,0" scrollbarMode="showNever" />
+    <eLabel position="862,176" size="66,50" font="icomoon;44" text="" transparent="1" valign="center" halign="center" zPosition="2" />
+    
+    <widget source="session.CurrentService" render="Label" position="36,245" size="890,50" font="Regular;40" halign="left" valign="center" backgroundColor="background" transparent="1" foregroundColor="green" zPosition="2">
+      <convert type="EGExtraInfo">E-C-N</convert>
+    </widget>
+    
+    <widget name="ecminfo" position="36,316" size="890,450" font="Regular;28" zPosition="2" backgroundColor="background" transparent="1" valign="top" halign="left" padding="20,0" />
+    
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="36,786" size="400,3" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="524,786" size="400,3" zPosition="99" />
+    <eLabel position="416,770" size="132,40" font="icomoon;36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    
+    <widget source="session.CurrentService" render="Label" position="36,800" size="890,200" font="Regular;22" halign="left" valign="center" backgroundColor="background" transparent="1" foregroundColor="green" zPosition="2" text="EcmInfo">
+      <convert type="AglareAccess">Default</convert>
+    </widget>
+    
+    <widget name="lb_channel" position="997,788" size="550,40" font="Regular;30" halign="left" valign="center" zPosition="2" backgroundColor="background" transparent="1" />
+    <widget name="lb_provider" position="997,833" size="550,40" font="Regular;30" halign="left" valign="center" zPosition="2" backgroundColor="background" transparent="1" />
+    <widget name="lb_videosize" position="997,878" size="550,40" font="Regular;30" halign="left" valign="center" zPosition="2" backgroundColor="background" transparent="1" />
+    <widget name="lb_aspectratio" position="997,923" size="550,40" font="Regular;30" halign="left" valign="center" zPosition="2" backgroundColor="background" transparent="1" />
+    
+    <eLabel backgroundColor="sidec1,sidec2,horizontal" cornerRadius="90" position="1600,788" size="500,180" zPosition="-1" />
+    <eLabel position="1660,826" size="180,180" font="icomoon;100" text="" halign="center" zPosition="99" transparent="1" />
+    
+    <eLabel position="1658,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="1" text="MENU" />
+    <eLabel position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="UpdateEGAMI" position="center,center" size="900,300" title="Software update">
+    <widget name="activityslider" position="30,162" size="840,14" backgroundColor="foreground2" zPosition="1" />
+    <widget source="package" render="Label" position="20,25" size="860,90" font="Regular;30" halign="center" valign="center" backgroundColor="background" transparent="1" />
+    <eLabel position="20,150" size="860,40" backgroundColor="foreground2" transparent="1" zPosition="1" />
+    <widget name="slider" position="25,155" size="850,30" backgroundColor="progbg" foregroundColor="fgcolor" cornerRadius="10" zPosition="1" />
+    <widget source="status" render="Label" position="20,200" size="860,100" font="Regular;30" halign="center" valign="center" backgroundColor="background" transparent="1" />
+  </screen>
+</skin>

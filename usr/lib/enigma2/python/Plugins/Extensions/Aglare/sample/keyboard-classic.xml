@@ -1,0 +1,24 @@
+  <screen name="VirtualKeyBoard" position="center,center" size="1200,760" zPosition="99" title="Virtual KeyBoard" flags="wfNoBorder" backgroundColor="#141B24">
+    <widget source="key_red" render="Label" position="65,545" size="240,45" zPosition="11" font="Regular; 30" noWrap="1" valign="center" halign="left" backgroundColor="background" transparent="1" />
+    <widget source="key_green" render="Label" position="65,595" size="240,45" zPosition="11" font="Regular; 30" noWrap="1" valign="center" halign="left" backgroundColor="background" transparent="1" />
+    <widget source="key_yellow" render="Label" position="65,645" size="240,45" zPosition="11" font="Regular; 30" noWrap="1" valign="center" halign="left" backgroundColor="background" transparent="1" />
+    <widget source="key_blue" render="Label" position="65,695" size="240,45" zPosition="11" font="Regular; 30" noWrap="1" valign="center" halign="left" backgroundColor="background" transparent="1" />
+    <widget font="Bold; 30" halign="right" position="688,18" render="Label" size="500,40" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%a %d.%m | %H:%M</convert>
+    </widget>
+    <eLabel backgroundColor="buttonsc" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+    <widget name="prompt" conditional="prompt" position="28,59" size="1148,50" font="Regular; 36" backgroundColor="background" halign="left" transparent="1" noWrap="1" valign="center" />
+    <widget name="text" position="25,122" size="1148,50" backgroundColor="mcolor5tsel" cornerRadius="8" zPosition="3" font="Regular; 40" noWrap="1" padding="10,2" />
+    <widget name="list" position="25,183" size="1148,340" selectionDisabled="1" transparent="1" scrollbarMode="showNever" />
+    <widget name="mode" conditional="mode" position="901,704" size="100,44" font="Regular; 30" backgroundColor="background" foregroundColor="white" halign="right" transparent="1" noWrap="1" />
+    <widget name="language" conditional="language" position="0,34" size="0,0" font="Regular; 28" backgroundColor="background" foregroundColor="foreground" transparent="1" noWrap="1" />
+    <widget name="locale" conditional="locale" position="474,532" size="700,34" font="Regular; 28" foregroundColor="white" halign="left" backgroundColor="background" valign="center" transparent="1" />
+    <eLabel name="" position="1070,700" size="55,44" backgroundGradient="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular; 17" zPosition="1" text="TXT" />
+    <eLabel name="" position="1010,700" size="55,44" backgroundGradient="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular; 17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1130,700" size="55,44" backgroundGradient="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular; 17" zPosition="1" text="EXIT" />
+    <ePixmap name="" pixmap="buttons/redbutton.png" alphatest="blend" position="10,550" size="54, 34" />
+    <ePixmap name="" pixmap="buttons/greenbutton.png" alphatest="blend" position="10,600" size="54, 34" />
+    <ePixmap name="" pixmap="buttons/yellowbutton.png" alphatest="blend" position="10,650" size="54, 34" />
+    <ePixmap name="" pixmap="buttons/bluebutton.png" alphatest="blend" position="10,700" size="54, 34" />
+  </screen>
+

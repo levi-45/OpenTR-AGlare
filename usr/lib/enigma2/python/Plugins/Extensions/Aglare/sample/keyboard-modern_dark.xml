@@ -1,0 +1,46 @@
+  <screen name="VirtualKeyBoard" position="center,center" size="1280,800" zPosition="99" title="Virtual KeyBoard" flags="wfNoBorder" backgroundColor="#141B24">
+    <!-- Modern Dark Glass Card (Solid Dark Finish with Cyan Glow Border) -->
+    <eLabel position="0,0" size="1280,800" backgroundColor="mcolor2t" cornerRadius="24" zPosition="-99" />
+    <eLabel position="0,0" size="1280,800" borderWidth="2" borderColor="#00B0FF" cornerRadius="24" zPosition="-98" />
+
+    <!-- Modern Header -->
+    <widget name="prompt" conditional="prompt" position="40,22" size="860,45" font="Regular; 34" backgroundColor="background" foregroundColor="#00E5FF" halign="left" transparent="1" noWrap="1" valign="center" zPosition="2" />
+    <widget font="Bold; 28" halign="right" position="920,24" render="Label" size="320,40" source="global.CurrentTime" transparent="1" foregroundColor="#90A4AE" zPosition="2">
+      <convert type="ClockToText">Format:%a %d.%m | %H:%M</convert>
+    </widget>
+
+    <!-- Floating Dark Glass Input Bar -->
+    <eLabel position="40,78" size="1200,66" backgroundColor="#1A141D26" cornerRadius="14" zPosition="1" />
+    <eLabel position="40,78" size="1200,66" borderWidth="2" borderColor="#00838F" cornerRadius="14" zPosition="2" />
+    <widget name="text" position="55,80" size="1170,62" backgroundColor="#1A141D26" foregroundColor="#FFFFFF" zPosition="3" font="Regular; 42" noWrap="1" halign="left" valign="center" padding="10,2" />
+
+    <!-- Key Grid Area -->
+    <widget name="list" position="40,158" size="1200,470" selectionDisabled="1" transparent="1" scrollbarMode="showNever" zPosition="4" />
+
+    <!-- Badges & Mode -->
+    <widget name="mode" conditional="mode" position="945,715" size="100,44" font="Regular; 28" backgroundColor="background" foregroundColor="#B0BEC5" halign="right" transparent="1" noWrap="1" zPosition="2" />
+    <widget name="language" conditional="language" position="0,34" size="0,0" font="Regular; 28" backgroundColor="background" foregroundColor="foreground" transparent="1" noWrap="1" />
+    <widget name="locale" conditional="locale" position="40,715" size="700,34" font="Regular; 26" foregroundColor="#78909C" halign="left" backgroundColor="background" valign="center" transparent="1" zPosition="2" />
+
+    <!-- Modern Pill Action Buttons with Neon Accents -->
+    <eLabel position="40,650" size="280,50" backgroundColor="#2A080E" cornerRadius="14" zPosition="1" />
+    <eLabel position="40,650" size="280,50" borderWidth="2" borderColor="#FF1744" cornerRadius="14" zPosition="2" />
+    <widget source="key_red" render="Label" position="40,650" size="280,50" zPosition="3" font="Regular; 26" noWrap="1" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="#FFFFFF" />
+
+    <eLabel position="345,650" size="280,50" backgroundColor="#082A14" cornerRadius="14" zPosition="1" />
+    <eLabel position="345,650" size="280,50" borderWidth="2" borderColor="#00E676" cornerRadius="14" zPosition="2" />
+    <widget source="key_green" render="Label" position="345,650" size="280,50" zPosition="3" font="Regular; 26" noWrap="1" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="#FFFFFF" />
+
+    <eLabel position="650,650" size="280,50" backgroundColor="#2A1E06" cornerRadius="14" zPosition="1" />
+    <eLabel position="650,650" size="280,50" borderWidth="2" borderColor="#FFD600" cornerRadius="14" zPosition="2" />
+    <widget source="key_yellow" render="Label" position="650,650" size="280,50" zPosition="3" font="Regular; 26" noWrap="1" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="#FFFFFF" />
+
+    <eLabel position="955,650" size="280,50" backgroundColor="#081E38" cornerRadius="14" zPosition="1" />
+    <eLabel position="955,650" size="280,50" borderWidth="2" borderColor="#00E5FF" cornerRadius="14" zPosition="2" />
+    <widget source="key_blue" render="Label" position="955,650" size="280,50" zPosition="3" font="Regular; 26" noWrap="1" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="#FFFFFF" />
+
+    <!-- Auxiliary Action Badges -->
+    <eLabel position="1075,715" size="80,40" backgroundGradient="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular; 18" zPosition="3" text="INFO" />
+    <eLabel position="1170,715" size="70,40" backgroundGradient="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular; 18" zPosition="3" text="EXIT" />
+  </screen>
+

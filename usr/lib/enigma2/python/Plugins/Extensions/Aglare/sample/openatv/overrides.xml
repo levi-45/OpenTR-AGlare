@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <screen name="ChannelSelectionCarousel" label="Aglare Carousel (Live TV)" base="ChannelSelection" position="0,0" size="1920,1080" title="Channel Selection" backgroundColor="transparent" flags="wfNoBorder">
+    <eLabel name="" position="45,530" size="1830,450" backgroundColor="mcolor2t" cornerRadius="14" borderColor="mcolor4" borderWidth="2" zPosition="-15" />
+    <eLabel name="" position="45,530" size="1830,72" backgroundColor="mcolor2" cornerRadius="14" zPosition="-10" />
+    <eLabel name="" position="68,548" size="8,36" backgroundColor="mcolor5" cornerRadius="4" zPosition="-5" />
+    <widget source="Title" render="Label" position="90,544" size="460,44" font="Bold;30" foregroundColor="white" backgroundColor="mcolor2" valign="center" noWrap="1" transparent="1" zPosition="2" />
+    <widget source="ServiceEvent" render="Label" position="560,544" size="880,44" font="Bold;26" foregroundColor="gold" backgroundColor="mcolor2" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="ServiceEvent" render="Label" position="1450,546" size="210,40" font="Regular;22" foregroundColor="silver" backgroundColor="mcolor2" halign="right" valign="center" transparent="1" zPosition="2">
+      <convert type="EventTime">Remaining</convert>
+      <convert type="RemainingToText">NoSeconds</convert>
+    </widget>
+    <widget source="global.CurrentTime" render="Label" position="1670,544" size="180,44" font="Bold;32" foregroundColor="gold" backgroundColor="mcolor2" halign="right" valign="center" transparent="1" zPosition="2">
+      <convert type="ClockToText">Default</convert>
+    </widget>
+    <widget name="list" position="76,626" size="1768,320" itemCornerRadius="10" itemCornerRadiusSelected="10" backgroundColor="mcolor2t" backgroundColorSelected="mcolor5tsel" foregroundColor="white" foregroundColorSelected="yellow" colorServiceRecorded="red" scrollbarMode="showNever" transparent="1" zPosition="4" />
+    <panel name="ScreenTemplateButtonRed_menu" />
+    <panel name="ScreenTemplateButtonGreen_menu" />
+    <panel name="ScreenTemplateButtonYellow_menu" />
+    <panel name="ScreenTemplateButtonBlue_menu" />
+    <eLabel name="" position="1565,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="OK" />
+    <eLabel name="" position="1625,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1685,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="EPG" />
+    <eLabel name="" position="1745,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1805,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="ChannelSelectionDefault" label="Aglare Default" base="ChannelSelection" position="0,0" size="1920,1080" title="Channel Selection" backgroundColor="black" flags="wfNoBorder">
+    <panel name="ChannelSelection" />
+  </screen>
+  <screen name="ChannelSelectionFull" label="Aglare Full Screen (Grid / Columns)" base="ChannelSelection" position="0,0" size="1920,1080" title="Channel Selection" backgroundColor="black" flags="wfNoBorder">
+    <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="1920,1080" zPosition="-99" />
+    <panel name="timedate" />
+    <widget source="Title" render="Label" position="60,40" size="1300,52" font="Regular;34" foregroundColor="white" transparent="1" valign="center" halign="left" noWrap="1" zPosition="2" />
+    <widget source="ServiceEvent" render="Label" position="60,96" size="760,34" font="Bold;24" foregroundColor="gold" backgroundColor="mcolor2t" transparent="1" valign="center" halign="left" noWrap="1" zPosition="2">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="ServiceEvent" render="Label" position="830,96" size="1030,34" font="Regular;24" foregroundColor="mint" backgroundColor="mcolor2t" transparent="1" valign="center" halign="right" noWrap="1" zPosition="2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <eLabel name="" position="60,136" size="1800,840" backgroundColor="mcolor2t" cornerRadius="14" borderColor="mcolor4" borderWidth="1" zPosition="-15" />
+    <widget name="list" position="76,152" size="1768,808" itemCornerRadius="10" itemCornerRadiusSelected="10" backgroundColor="mcolor2t" backgroundColorSelected="mcolor5tsel" foregroundColor="white" foregroundColorSelected="yellow" colorServiceRecorded="red" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5tsel" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="8" scrollbarBorderWidth="1" scrollbarRadius="4" transparent="1" zPosition="4" />
+    <panel name="ScreenTemplateButtonRed_menu" />
+    <panel name="ScreenTemplateButtonGreen_menu" />
+    <panel name="ScreenTemplateButtonYellow_menu" />
+    <panel name="ScreenTemplateButtonBlue_menu" />
+    <eLabel name="" position="1565,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="OK" />
+    <eLabel name="" position="1625,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="MENU" />
+    <eLabel name="" position="1685,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="EPG" />
+    <eLabel name="" position="1745,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="INFO" />
+    <eLabel name="" position="1805,1014" size="55,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="10" font="Regular;17" zPosition="1" text="EXIT" />
+  </screen>
+  <screen name="ChannelSelectionRadio" position="0,0" size="1920,1080" title="Radio Channels" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="list" position="36,98" size="890,880" serviceItemHeight="50" serviceNumberFont="Regular;30" serviceNameFont="Regular;30" serviceInfoFont="Regular;26" foregroundColor="white" colorServiceDescription="mint" colorServiceDescriptionSelected="white" foregroundColorServiceNotAvail="#444444" colorEventProgressbarBorderSelected="white" colorEventProgressbarBorder="white" picServiceEventProgressbar="main/chprogressbar.png" progressbarHeight="6" progressBarWidth="100" progressbarBorderWidth="1" foregroundColorSelected="yellow" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5tsel" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" zPosition="4" />
+    <widget source="ServiceEvent" render="Picon" position="1480,220" size="260,156" scale="1" transparent="1" alphatest="blend" zPosition="10">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget source="ServiceEvent" render="Label" position="960,400" size="900,44" font="Bold;30" foregroundColor="gold" backgroundColor="background" halign="center" valign="center" noWrap="1" transparent="1" zPosition="5">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="ServiceEvent" render="Label" position="960,456" size="900,42" font="Regular;28" foregroundColor="white" backgroundColor="background" halign="left" valign="center" noWrap="1" transparent="1" zPosition="5">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="ServiceEvent" render="Progress" position="960,508" size="900,10" backgroundColor="progbg" foregroundGradient="green,yellow,red,horizontal" cornerRadius="5" zPosition="5">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="ServiceEvent" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="960,534" size="900,480" font="Regular;26" foregroundColor="silver" backgroundColor="background" halign="left" valign="top" transparent="1" zPosition="5">
+      <convert type="EventName">FullDescription</convert>
+    </widget>
+    </screen>
+  <screen name="ChannelSelectionRadioDABList" position="0,0" size="1920,1080" title="DAB+ Radio Channels" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="list" position="36,98" size="890,880" serviceItemHeight="52" itemHeight="52" itemCornerRadius="8" itemCornerRadiusSelected="8" serviceNumberFont="Regular;26" serviceNameFont="Regular;28" serviceInfoFont="Regular;24" progressInfoFont="Regular;22" foregroundColor="white" foregroundColorSelected="yellow" colorServiceDescription="mint" colorServiceDescriptionSelected="white" colorServiceStreamed="green" colorServiceRecorded="red" foregroundColorServiceNotAvail="#444444" colorEventProgressbar="mcolor5tsel" colorEventProgressbarSelected="white" colorEventProgressbarBorder="mcolor4" colorEventProgressbarBorderSelected="white" progressbarHeight="8" progressBarWidth="72" progressbarBorderWidth="1" fieldMargins="24" nonplayableMargins="14" itemsDistances="12" listMarginLeft="10" listMarginRight="30" zPosition="4" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5tsel" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" backgroundColorMarked="#00131a1d" />
+    <eLabel name="" position="944,200" size="940,800" backgroundColor="mcolor2t" cornerRadius="14" borderColor="mcolor4" borderWidth="1" zPosition="-10" />
+    <widget source="session.CurrentService" render="Label" position="960,218" size="900,42" font="Bold;30" foregroundColor="gold" backgroundColor="mcolor2t" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="960,264" size="900,34" font="Regular;24" foregroundColor="mint" backgroundColor="mcolor2t" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABEnsemble</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Picon" position="1284,350" size="260,156" scale="1" transparent="1" alphatest="blend" zPosition="1">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget name="DabImage" position="1214,308" size="400,280" scaleFlags="centerScaled" alphatest="off" zPosition="2" />
+    <widget source="session.CurrentService" render="Label" position="960,604" size="900,92" font="Regular;25" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="top" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABDynamicLabel</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="960,706" size="900,36" font="Bold;25" foregroundColor="yellow" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABTitle</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="960,746" size="900,34" font="Regular;24" foregroundColor="mint" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABArtist</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="960,792" size="300,32" font="Regular;22" foregroundColor="silver" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABPTY</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1650,792" size="230,32" font="Regular;22" foregroundColor="silver" backgroundColor="mcolor2t" halign="right" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABLanguage</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="960,836" size="900,64" font="Regular;22" foregroundColor="gold" backgroundColor="mcolor2t" halign="left" valign="center" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABTechnical</convert>
+    </widget>
+    <eLabel name="" text="FIC" position="960,916" size="54,32" font="Bold;20" foregroundColor="silver" backgroundColor="mcolor2t" valign="center" transparent="1" zPosition="2" />
+    <widget source="session.CurrentService" render="Progress" position="1030,924" size="730,14" cornerRadius="5" backgroundColor="black1" foregroundColor="mcolor5tsel" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABFICQuality</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1775,916" size="85,32" font="Bold;20" foregroundColor="gold" backgroundColor="mcolor2t" halign="right" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABFICQuality</convert>
+    </widget>
+    <eLabel name="" text="MSC" position="960,960" size="54,32" font="Bold;20" foregroundColor="silver" backgroundColor="mcolor2t" valign="center" transparent="1" zPosition="2" />
+    <widget source="session.CurrentService" render="Progress" position="1030,968" size="730,14" cornerRadius="5" backgroundColor="black1" foregroundColor="mcolor5tsel" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABMSCQuality</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1775,960" size="85,32" font="Bold;20" foregroundColor="gold" backgroundColor="mcolor2t" halign="right" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABMSCQuality</convert>
+    </widget>
+    </screen>
+  <screen name="ChannelSelectionRadioDABWithEPG" position="0,0" size="1920,1080" title="Radio Channel Selection" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="list" position="36,98" size="890,880" serviceItemHeight="52" itemHeight="52" itemCornerRadius="8" itemCornerRadiusSelected="8" serviceNumberFont="Regular;26" serviceNameFont="Regular;28" serviceInfoFont="Regular;24" progressInfoFont="Regular;22" foregroundColor="white" foregroundColorSelected="yellow" colorServiceDescription="mint" colorServiceDescriptionSelected="white" colorServiceStreamed="green" colorServiceRecorded="red" foregroundColorServiceNotAvail="#444444" colorEventProgressbar="mcolor5tsel" colorEventProgressbarSelected="white" colorEventProgressbarBorder="mcolor4" colorEventProgressbarBorderSelected="white" progressbarHeight="8" progressBarWidth="72" progressbarBorderWidth="1" fieldMargins="24" nonplayableMargins="14" itemsDistances="12" listMarginLeft="10" listMarginRight="30" zPosition="4" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5tsel" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" backgroundColorMarked="#00131a1d" />
+    <eLabel name="" position="944,200" size="940,800" backgroundColor="mcolor2t" cornerRadius="14" borderColor="mcolor4" borderWidth="1" zPosition="-10" />
+    <widget source="session.CurrentService" render="Label" position="960,218" size="900,42" font="Bold;30" foregroundColor="gold" backgroundColor="mcolor2t" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="960,264" size="900,34" font="Regular;24" foregroundColor="mint" backgroundColor="mcolor2t" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABEnsemble</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Picon" position="1284,346" size="260,156" scale="1" transparent="1" alphatest="blend" zPosition="1">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget name="DabImage" position="1224,308" size="380,260" scaleFlags="centerScaled" alphatest="off" zPosition="2" />
+    <widget source="ServiceEvent" render="Label" position="960,582" size="900,40" font="Bold;26" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="ServiceEvent" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="960,628" size="900,210" font="Regular;24" foregroundColor="silver" backgroundColor="mcolor2t" halign="left" valign="top" transparent="1" zPosition="2">
+      <convert type="EventName">FullDescription</convert>
+    </widget>
+    <widget source="ServiceEvent" render="Label" position="960,852" size="100,36" font="Bold;24" foregroundColor="gold" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="EventTime">NextStartTime</convert>
+      <convert type="ClockToText">Default</convert>
+    </widget>
+    <widget source="ServiceEvent" render="Label" position="1070,852" size="790,36" font="Regular;24" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="EventName">NextName</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="960,906" size="900,76" font="Regular;22" foregroundColor="mint" backgroundColor="mcolor2t" halign="left" valign="center" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABTechnical</convert>
+    </widget>
+    </screen>
+  <screen name="DABSlideDisplay" position="0,0" size="1920,1080" zPosition="-20" backgroundColor="black" flags="wfNoBorder">
+    <ePixmap name="" position="0,0" size="1920,1080" pixmap="icons/radio_wallpaper.png" scale="1" zPosition="-10" />
+    <widget name="picture" position="560,90" size="800,800" zPosition="1" alphatest="blend" scaleFlags="centerScaled" />
+  </screen>
+  <screen name="DabRdsDisplay" position="0,0" size="1920,1080" zPosition="-2" backgroundColor="transparent" flags="wfNoBorder">
+    <ePixmap name="" position="0,0" size="1920,1080" pixmap="icons/radio_wallpaper.png" scale="1" zPosition="-50" />
+    <eLabel name="" position="80,100" size="640,640" backgroundColor="mcolor2t" cornerRadius="16" borderColor="mcolor4" borderWidth="2" zPosition="0" />
+    <widget source="session.CurrentService" render="Picon" position="180,260" size="440,264" scale="1" alphatest="blend" transparent="1" zPosition="1">
+      <convert type="ServiceName">Reference</convert>
+    </widget>
+    <widget name="DabImage" position="100,120" size="600,600" alphatest="off" scaleFlags="centerScaled" zPosition="2" />
+    <eLabel name="" position="760,100" size="1080,640" backgroundColor="mcolor2t" cornerRadius="16" borderColor="mcolor4" borderWidth="1" zPosition="1" />
+    <widget name="RassLogo" pixmap="icons/rass_logo.png" position="800,126" size="100,50" alphatest="blend" transparent="1" zPosition="2" />
+    <widget source="session.CurrentService" render="Label" position="920,126" size="560,44" font="Bold;32" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1490,126" size="310,44" font="Bold;24" foregroundColor="gold" backgroundColor="mcolor2t" halign="right" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABEnsemble</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="800,180" size="680,34" font="Regular;24" foregroundColor="mint" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABPTY</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1490,180" size="310,34" font="Regular;24" foregroundColor="silver" backgroundColor="mcolor2t" halign="right" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABEnsembleId</convert>
+    </widget>
+    <eLabel name="" position="800,224" size="1000,2" backgroundColor="mcolor4" zPosition="2" />
+    <widget source="session.CurrentService" render="Label" position="800,244" size="1000,114" font="Regular;30" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="top" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABDynamicLabel</convert>
+    </widget>
+    <widget name="RadioText" position="800,244" size="1000,114" font="Regular;30" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="top" transparent="0" zPosition="3" />
+    <widget source="session.CurrentService" render="Label" position="800,372" size="1000,44" font="Bold;28" foregroundColor="gold" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABTitle</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="800,420" size="1000,38" font="Regular;25" foregroundColor="mint" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABArtist</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="800,464" size="1000,34" font="Regular;22" foregroundColor="silver" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABGenre</convert>
+    </widget>
+    <widget name="RtpText" position="800,504" size="1000,44" font="Regular;24" foregroundColor="yellow" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="3" />
+    <eLabel name="" position="800,564" size="1000,2" backgroundColor="mcolor4" zPosition="2" />
+    <widget source="session.CurrentService" render="Label" position="800,582" size="250,34" font="Regular;22" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABChannelMode</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1060,582" size="200,34" font="Regular;22" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABSampleRate</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1270,582" size="280,34" font="Regular;22" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABLanguage</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1560,582" size="240,34" font="Regular;22" foregroundColor="silver" backgroundColor="mcolor2t" halign="right" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABProtection</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="800,636" size="1000,40" font="Regular;24" foregroundColor="gold" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABTechnical</convert>
+    </widget>
+    <eLabel name="" position="80,768" size="1760,96" backgroundColor="mcolor2t" cornerRadius="14" borderColor="mcolor4" borderWidth="1" zPosition="1" />
+    <eLabel name="" text="FIC" position="110,796" size="60,36" font="Bold;22" foregroundColor="silver" backgroundColor="mcolor2t" valign="center" transparent="1" zPosition="2" />
+    <widget source="session.CurrentService" render="Progress" position="176,804" size="240,18" cornerRadius="6" backgroundColor="black1" foregroundColor="mcolor5tsel" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABFICQuality</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="428,796" size="90,36" font="Bold;22" foregroundColor="gold" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABFICQuality</convert>
+    </widget>
+    <eLabel name="" text="MSC" position="560,796" size="70,36" font="Bold;22" foregroundColor="silver" backgroundColor="mcolor2t" valign="center" transparent="1" zPosition="2" />
+    <widget source="session.CurrentService" render="Progress" position="636,804" size="240,18" cornerRadius="6" backgroundColor="black1" foregroundColor="mcolor5tsel" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABMSCQuality</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="888,796" size="90,36" font="Bold;22" foregroundColor="gold" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABMSCQuality</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1020,796" size="340,36" font="Regular;22" foregroundColor="mint" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABChannel</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="1370,796" size="430,36" font="Regular;22" foregroundColor="silver" backgroundColor="mcolor2t" halign="right" valign="center" noWrap="1" transparent="1" zPosition="2">
+      <convert type="AglareServiceInfoEX">DABReceiver</convert>
+    </widget>
+  </screen>
+  <screen name="MessageBox" position="365,320" size="1190,310" zPosition="1" title="Message" backgroundColor="background">
+    <widget name="icon" pixmaps="icons/input_question.png,icons/input_info.png,icons/input_warning.png,icons/input_error.png,icons/input_message.png" position="12,12" size="80,80" alphatest="blend" conditional="icon" scale="1" transparent="1" />
+    <widget name="text" position="108,12" size="1077,152" font="Regular;32" valign="top" halign="left" backgroundColor="background" foregroundColor="white" transparent="1" />
+    <widget name="list" position="15,200" size="1170,100" conditional="list" valign="center" enableWrapAround="1" padding="12,0" itemHeight="50" font="Regular;30" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <applet type="onLayoutFinish">
+from enigma import eSize, ePoint, getDesktop
+
+desktop = getDesktop(0).size()
+FB_W, FB_H = desktop.width(), desktop.height()
+sc = (FB_W / 1920.0) if FB_W &gt; 0 else 1.0
+S = lambda v, _sc=sc: int(round(v * _sc))
+
+has_icon = bool(getattr(self, "picon", False)) and ("icon" in self) and (self["icon"].instance is not None)
+LEFT_PAD = S(108) if has_icon else S(24)
+RIGHT_PAD, TOP_PAD = S(70), S(12)
+ICON_X, ICON_Y = S(12), S(12)
+ICON_W, ICON_H = S(80), S(80)
+ROW_H = S(50)
+MIN_LIST_ROWS = 2
+MAX_LIST_ROWS = 13
+MIN_TXT_H = S(104)
+MIN_W, MAX_W = S(689), S(1200)
+MAX_H = S(900)
+BOTTOM_MARGIN = S(10)
+LIST_PAD_X = S(10)
+
+items = getattr(self, "list", None) or []
+rows_real = min(len(items), MAX_LIST_ROWS)
+rows_show = 0 if rows_real == 0 else max(rows_real, MIN_LIST_ROWS)
+list_h = rows_show * ROW_H
+
+avail_w = MAX_W - (LEFT_PAD + RIGHT_PAD)
+self["text"].instance.resize(eSize(avail_w, 9999))
+txt_w_raw, txt_h_raw = self["text"].getSize()
+
+win_w = txt_w_raw + LEFT_PAD + RIGHT_PAD
+if win_w &lt; MIN_W:
+    win_w = MIN_W
+elif win_w &gt; MAX_W:
+    win_w = MAX_W
+
+text_w = win_w - (LEFT_PAD + RIGHT_PAD)
+self["text"].instance.resize(eSize(text_w, 9999))
+txt_h_raw = self["text"].getSize()[1]
+txt_h = txt_h_raw + (TOP_PAD * 2)
+
+if txt_h &lt; MIN_TXT_H:
+    txt_h = MIN_TXT_H
+    self["text"].instance.resize(eSize(text_w, txt_h - TOP_PAD * 2))
+
+needed_h = txt_h + list_h + BOTTOM_MARGIN
+
+if needed_h &gt; MAX_H and rows_real:
+    list_h = MIN_LIST_ROWS * ROW_H
+    needed_h = txt_h + list_h + BOTTOM_MARGIN
+
+if needed_h &gt; MAX_H:
+    txt_h_available = MAX_H - list_h - BOTTOM_MARGIN
+    if txt_h_available &lt; MIN_TXT_H:
+        txt_h_available = MIN_TXT_H
+    self["text"].instance.resize(eSize(text_w, txt_h_available - TOP_PAD * 2))
+    txt_h = txt_h_available
+    needed_h = txt_h + list_h + BOTTOM_MARGIN
+
+self.instance.resize(eSize(win_w, needed_h))
+
+if has_icon:
+    self["icon"].instance.move(ePoint(ICON_X, ICON_Y))
+    self["icon"].instance.resize(eSize(ICON_W, ICON_H))
+
+self["text"].instance.move(ePoint(LEFT_PAD, TOP_PAD))
+if "list" in self and self["list"].instance is not None:
+    self["list"].instance.move(ePoint(LIST_PAD_X, txt_h))
+    self["list"].instance.resize(eSize(win_w - (LIST_PAD_X * 2), list_h))
+
+self.instance.move(ePoint((FB_W - win_w) // 2, (FB_H - needed_h) // 2))
+</applet>
+  </screen>
+  <screen name="MessageBoxSimple" position="365,320" size="1190,310" title="Message" backgroundColor="background">
+    <widget name="icon" pixmaps="icons/input_question.png,icons/input_info.png,icons/input_warning.png,icons/input_error.png,icons/input_message.png" position="12,12" size="80,80" alphatest="blend" conditional="icon" scale="1" transparent="1" />
+    <widget name="text" position="108,12" size="1077,152" font="Regular;32" valign="top" halign="left" backgroundColor="background" foregroundColor="white" transparent="1" />
+    <widget name="list" position="14,199" size="1170,100" conditional="list" valign="center" enableWrapAround="1" padding="12,0" itemHeight="50" font="Regular;30" transparent="1" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <applet type="onLayoutFinish">
+from enigma import eSize, ePoint, getDesktop
+
+desktop = getDesktop(0).size()
+FB_W, FB_H = desktop.width(), desktop.height()
+sc = (FB_W / 1920.0) if FB_W &gt; 0 else 1.0
+S = lambda v, _sc=sc: int(round(v * _sc))
+
+has_icon = bool(getattr(self, "picon", False)) and ("icon" in self) and (self["icon"].instance is not None)
+LEFT_PAD = S(108) if has_icon else S(24)
+RIGHT_PAD, TOP_PAD = S(70), S(12)
+ICON_X, ICON_Y = S(12), S(12)
+ICON_W, ICON_H = S(80), S(80)
+ROW_H = S(50)
+MIN_LIST_ROWS = 2
+MAX_LIST_ROWS = 13
+MIN_TXT_H = S(104)
+MIN_W, MAX_W = S(689), S(1200)
+MAX_H = S(900)
+BOTTOM_MARGIN = S(10)
+LIST_PAD_X = S(10)
+
+items = getattr(self, "list", None) or []
+rows_real = min(len(items), MAX_LIST_ROWS)
+rows_show = 0 if rows_real == 0 else max(rows_real, MIN_LIST_ROWS)
+list_h = rows_show * ROW_H
+
+avail_w = MAX_W - (LEFT_PAD + RIGHT_PAD)
+self["text"].instance.resize(eSize(avail_w, 9999))
+txt_w_raw, txt_h_raw = self["text"].getSize()
+
+win_w = txt_w_raw + LEFT_PAD + RIGHT_PAD
+if win_w &lt; MIN_W:
+    win_w = MIN_W
+elif win_w &gt; MAX_W:
+    win_w = MAX_W
+
+text_w = win_w - (LEFT_PAD + RIGHT_PAD)
+self["text"].instance.resize(eSize(text_w, 9999))
+txt_h_raw = self["text"].getSize()[1]
+txt_h = txt_h_raw + (TOP_PAD * 2)
+
+if txt_h &lt; MIN_TXT_H:
+    txt_h = MIN_TXT_H
+    self["text"].instance.resize(eSize(text_w, txt_h - TOP_PAD * 2))
+
+needed_h = txt_h + list_h + BOTTOM_MARGIN
+
+if needed_h &gt; MAX_H and rows_real:
+    list_h = MIN_LIST_ROWS * ROW_H
+    needed_h = txt_h + list_h + BOTTOM_MARGIN
+
+if needed_h &gt; MAX_H:
+    txt_h_available = MAX_H - list_h - BOTTOM_MARGIN
+    if txt_h_available &lt; MIN_TXT_H:
+        txt_h_available = MIN_TXT_H
+    self["text"].instance.resize(eSize(text_w, txt_h_available - TOP_PAD * 2))
+    txt_h = txt_h_available
+    needed_h = txt_h + list_h + BOTTOM_MARGIN
+
+self.instance.resize(eSize(win_w, needed_h))
+
+if has_icon:
+    self["icon"].instance.move(ePoint(ICON_X, ICON_Y))
+    self["icon"].instance.resize(eSize(ICON_W, ICON_H))
+
+self["text"].instance.move(ePoint(LEFT_PAD, TOP_PAD))
+if "list" in self and self["list"].instance is not None:
+    self["list"].instance.move(ePoint(LIST_PAD_X, txt_h))
+    self["list"].instance.resize(eSize(win_w - (LIST_PAD_X * 2), list_h))
+
+self.instance.move(ePoint((FB_W - win_w) // 2, (FB_H - needed_h) // 2))
+</applet>
+  </screen>
+  <screen name="MovieListPreviewScreen" position="0,0" size="1920,1080" title="Movie List Preview" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <widget name="list" position="36,98" size="890,880" font="Regular;32" itemHeight="52" enableWrapAround="1" transparent="1" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5tsel" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <widget name="preview" position="960,220" size="560,340" alphatest="blend" scale="1" transparent="1" zPosition="5" />
+    <widget name="description" position="960,580" size="560,380" font="Regular;28" foregroundColor="white" backgroundColor="background" valign="top" halign="left" transparent="1" zPosition="5" />
+    </screen>
+  <screen name="MovieLocationBox" position="0,0" size="1920,1080" title="Movie Location" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="LocationBox" />
+  </screen>
+  <screen name="PlaybackLocationBox" position="0,0" size="1920,1080" title="Playback Location" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="LocationBox" />
+  </screen>
+  <screen name="RassInteractive" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="transparent">
+    <widget name="subpages_1" position="80,100" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_2" position="80,190" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_3" position="80,280" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_4" position="80,370" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_5" position="80,460" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_6" position="80,550" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_7" position="80,640" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_8" position="80,730" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="subpages_9" position="80,820" size="80,80" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="Marker" position="40,100" size="30,80" font="Bold;32" foregroundColor="gold" halign="center" valign="center" transparent="1" zPosition="3" />
+  </screen>
+  <screen name="RdsDisplay" position="0,0" size="1920,1080" zPosition="-2" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="RdsInfoDisplay" />
+  </screen>
+  <screen name="RdsInfoDisplay" position="0,0" size="1920,1080" zPosition="-2" backgroundColor="transparent" flags="wfNoBorder">
+    <widget source="session.CurrentService" render="Pixmap" pixmap="icons/radio_wallpaper.png" position="0,0" size="1920,1080" scale="1" zPosition="-50">
+      <convert type="AglareServiceInfoEX">IsRadio</convert>
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="RassLogo" pixmap="icons/rass_logo.png" position="84,910" size="100,50" alphatest="blend" transparent="1" zPosition="2" />
+    <widget name="RadioText" position="214,906" size="1620,50" font="Bold;32" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2" />
+    <widget name="RtpText" position="214,962" size="1620,44" font="Regular;26" foregroundColor="gold" backgroundColor="mcolor2t" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2" />
+  </screen>
+  <screen name="InfoBarSummary" position="0,0" size="132,64">
+    <widget source="session.CurrentService" render="Label" position="2,2" size="128,22" font="Bold;16" halign="center" valign="center" noWrap="1">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Label" position="2,24" size="128,20" font="Regular;14" halign="left" valign="center" noWrap="1">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget source="session.Event_Now" render="Progress" position="2,48" size="58,12" borderWidth="1">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <widget source="global.CurrentTime" render="Label" position="64,45" size="66,18" font="Regular;15" halign="right" valign="center">
+      <convert type="ClockToText">WithSeconds</convert>
+    </widget>
+    <widget source="session.RecordState" render="FixedLabel" text=" " position="64,45" size="66,18" zPosition="1">
+      <convert type="ConfigEntryTest">config.usage.blinking_display_clock_during_recording,True,CheckSourceBoolean</convert>
+      <convert type="ConditionalShowHide">Blink</convert>
+    </widget>
+  </screen>
+  <screen name="MenuHorizontal" title="Menu" position="center,340" size="1760,390" backgroundColor="transparent" flags="wfNoBorder">
+    <eLabel name="" position="0,0" size="1760,390" backgroundColor="mcolor2t" cornerRadius="24" borderColor="mcolor4" borderWidth="2" zPosition="-10" />
+    <ePixmap pixmap="top_logo.png" position="32,20" size="38,38" alphatest="on" transparent="1" zPosition="2" />
+    <widget source="Title" render="Label" position="82,16" size="1640,46" font="Bold;32" foregroundColor="white" backgroundColor="mcolor2t" halign="left" valign="center" transparent="1" zPosition="2" />
+    <eLabel backgroundColor="buttonsc" cornerRadius="2" position="30,68" size="1700,3" zPosition="2" />
+    <widget source="menu" render="Listbox" position="30,84" size="1700,156" listOrientation="horizontal" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadiusSelected="16" foregroundColor="white" foregroundColorSelected="white" backgroundColor="mcolor2t" transparent="1" zPosition="5">
+      <template name="Default" fonts="Regular;28" itemHeight="148" itemWidth="332">
+        <mode name="default">
+          <text index="NumberText" position="10,0" size="312,148" font="0" horizontalAlignment="center" padding="12" verticalAlignment="center" wrap="on" />
+        </mode>
+        <mode name="text">
+          <text index="Text" position="10,0" size="312,148" font="0" horizontalAlignment="center" padding="12" verticalAlignment="center" wrap="on" />
+        </mode>
+        <mode name="number">
+          <text index="Number" position="10,12" size="312,34" font="0" horizontalAlignment="center" verticalAlignment="center" />
+          <text index="Text" position="10,48" size="312,92" font="0" horizontalAlignment="center" padding="10" verticalAlignment="center" wrap="on" />
+        </mode>
+        <mode name="image">
+          <text index="Text" position="10,0" size="312,148" font="0" horizontalAlignment="center" padding="12" verticalAlignment="center" wrap="on" />
+        </mode>
+        <mode name="both">
+          <text index="Number" position="10,12" size="312,34" font="0" horizontalAlignment="center" verticalAlignment="center" />
+          <text index="Text" position="10,48" size="312,92" font="0" horizontalAlignment="center" padding="10" verticalAlignment="center" wrap="on" />
+        </mode>
+      </template>
+    </widget>
+    <widget source="description" render="Label" position="30,252" size="1700,56" font="Regular;26" foregroundColor="gold" backgroundColor="mcolor2t" halign="center" valign="center" transparent="1" zPosition="2" />
+    <widget source="key_red" render="Label" position="30,322" size="240,46" backgroundColor="mcolor3" cornerRadius="10" font="Regular;24" foregroundColor="white" halign="center" valign="center" zPosition="2">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="key_green" render="Label" position="290,322" size="240,46" backgroundColor="mcolor3" cornerRadius="10" font="Regular;24" foregroundColor="white" halign="center" valign="center" zPosition="2">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="key_yellow" render="Label" position="550,322" size="240,46" backgroundColor="mcolor3" cornerRadius="10" font="Regular;24" foregroundColor="white" halign="center" valign="center" zPosition="2">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="key_blue" render="Label" position="810,322" size="240,46" backgroundColor="mcolor3" cornerRadius="10" font="Regular;24" foregroundColor="white" halign="center" valign="center" zPosition="2">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="key_menu" render="Label" position="1460,322" size="125,46" backgroundColor="mcolor3" cornerRadius="10" font="Regular;22" foregroundColor="white" halign="center" valign="center" zPosition="2">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget source="key_help" render="Label" position="1605,322" size="125,46" backgroundColor="mcolor3" cornerRadius="10" font="Regular;22" foregroundColor="white" halign="center" valign="center" zPosition="2">
+      <convert type="ConditionalShowHide" />
+    </widget>
+    <widget name="menuimage" position="0,0" size="1,1" alphatest="blend" transparent="1" zPosition="-99" />
+  </screen>
+  <screen name="MenuHorizontalmainmenu" title="Main menu" position="center,340" size="1760,390" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="MenuHorizontal" />
+  </screen>
+  <screen name="SeekBar" title="Seek" position="center,80" size="1080,96" zPosition="10" backgroundColor="transparent" flags="wfNoBorder">
+    <eLabel name="" position="0,0" size="1080,96" backgroundColor="mcolor2t" cornerRadius="12" borderColor="mcolor4" borderWidth="2" zPosition="-10" />
+    <widget name="target" position="20,22" size="148,52" font="Regular;30" foregroundColor="gold" backgroundColor="mcolor2t" halign="center" valign="center" transparent="1" zPosition="2" />
+    <eLabel name="" position="180,42" size="720,12" backgroundColor="progbg" cornerRadius="6" zPosition="1" />
+    <widget source="session.CurrentService" render="PositionGauge" position="180,38" size="720,20" transparent="1" zPosition="2">
+      <convert type="ServicePosition">Gauge</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Progress" position="180,42" size="720,12" backgroundColor="progbg" foregroundColor="mcolor5tsel" cornerRadius="6" zPosition="3">
+      <convert type="ServicePosition">Position</convert>
+    </widget>
+    <widget name="cursor" position="180,35" size="12,27" pixmap="epg/dvr/position_arrow.png" alphatest="blend" transparent="1" zPosition="6" />
+    <widget name="length" position="912,22" size="148,52" font="Regular;30" foregroundColor="silver" backgroundColor="mcolor2t" halign="center" valign="center" transparent="1" zPosition="2" />
+  </screen>
+  <screen name="TimeshiftLocationBox" position="0,0" size="1920,1080" title="Timeshift Location" backgroundColor="transparent" flags="wfNoBorder">
+    <panel name="LocationBox" />
+  </screen>
+  <screen name="setup_channelselection" position="fill" title="Setup" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="configlist45" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="description" />
+    <panel name="pigscreen885" />
+  </screen>
+  <screen name="setup_recording" position="fill" title="Setup" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="configlist45" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="description" />
+    <panel name="pigscreen885" />
+  </screen>
+  <screen name="setup_subtitlesetup" position="fill" title="Setup" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="configlist45" />
+    <panel name="description" />
+    <panel name="pigscreen885" />
+  </screen>
+  <screen name="setup_timeshift" position="fill" title="Setup" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="titletemp" />
+    <panel name="menutemp" />
+    <panel name="configlist45" />
+    <panel name="ScreenTemplateAllColorButtons_menu" />
+    <panel name="description" />
+    <panel name="pigscreen885" />
+  </screen>
+</skin>

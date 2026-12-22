@@ -1,0 +1,77 @@
+
+<screen name="MovieSelection" position="0,0" size="1920,1080" title="Select a movie" backgroundColor="background" flags="wfNoBorder">
+  <eLabel backgroundColor="wpmc" cornerRadius="0" position="0,0" size="1920,1080" zPosition="-99" />
+  <eLabel backgroundColor="buttonsc" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <widget name="DescriptionBorder" position="0,0" size="0,0" />
+  <!-- Top-left preview & backdrop card -->
+  <eLabel position="20,30" size="640,470" backgroundColor="#98101010" cornerRadius="30" zPosition="-5" />
+  <widget source="Title" render="Label" position="36,38" size="608,40" font="Regular;28" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+  <widget source="session.VideoPicture" render="Pig" position="50,94" size="580,326" zPosition="18" backgroundColor="transparent" transparent="0" />
+  <widget source="Service" render="AglareBackdrop" emc="on" position="32,88" size="616,346" zPosition="22" cornerRadius="24" />
+  <widget name="moviedetails" position="36,446" size="608,38" font="Regular;24" foregroundColor="yellow" backgroundColor="background" transparent="1" valign="center" halign="center" noWrap="1" zPosition="25" />
+  <!-- Top-middle movie info, cast & logo card -->
+  <eLabel position="674,30" size="910,470" backgroundColor="#98101010" cornerRadius="30" zPosition="-5" />
+  <widget source="Service" render="Label" position="700,39" size="770,52" font="Bold;34" foregroundColor="yellow" transparent="1" noWrap="1" valign="center" zPosition="5">
+    <convert type="AglareMediaInfo">MediaName</convert>
+  </widget>
+  <widget source="Service" render="AglareParental" emc="on" position="1498,42" size="60,60" zPosition="15" transparent="1" alphatest="blend" />
+  <widget source="Service" render="AglareInfoEvents" emc="on" display="poster_right" position="700,100" size="860,224" font="Regular;23" transparent="1" zPosition="5" />
+  <eLabel position="700,338" size="98,150" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="805,338" size="98,150" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="910,338" size="98,150" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1015,338" size="98,150" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <widget source="Service" render="AglareCast" emc="on" cast="0" position="704,344" size="90,136" zPosition="20" cornerRadius="14" />
+  <widget source="Service" render="AglareCast" emc="on" cast="1" position="809,344" size="90,136" zPosition="20" cornerRadius="14" />
+  <widget source="Service" render="AglareCast" emc="on" cast="2" position="914,344" size="90,136" zPosition="20" cornerRadius="14" />
+  <widget source="Service" render="AglareCast" emc="on" cast="3" position="1019,344" size="90,136" zPosition="20" cornerRadius="14" />
+  <widget source="Service" render="AglareLogo" emc="on" position="1220,342" size="340,144" transparent="1" zPosition="10" alphatest="blend" />
+  <!-- Top-right poster, stars & disk space card -->
+  <eLabel position="1600,30" size="300,470" backgroundColor="#b0101010" cornerRadius="30" zPosition="-5" />
+  <widget source="Service" render="AglarePoster" emc="on" position="1640,62" size="220,330" zPosition="8" cornerRadius="24" />
+  <widget source="Service" render="AglareStar" emc="on" position="1650,406" size="200,24" zPosition="12" transparent="1" />
+  <widget name="freeDiskSpace" position="1616,444" size="268,40" font="Regular;24" foregroundColor="cyan2" halign="center" valign="center" backgroundColor="background" transparent="1" zPosition="12" />
+  <!-- Bottom wide MovieList panel -->
+  <eLabel position="20,516" size="1880,486" backgroundColor="mcolor2" cornerRadius="28" zPosition="-5" />
+  <widget name="list" position="40,534" size="1840,450" fontName="Regular" itemHeights="110,76,50" fontSizesOriginal="32,24,24" fontSizesCompact="30,24" fontSizesMinimal="30,26" pbarShift="14" pbarHeight="22" pbarLargeWidth="78" spaceLeft="10" spaceRight="14" columnsOriginal="320,340" columnsCompactDescription="300,280,300" compactColumn="340" treeDescription="300" partIconeShiftMinimal="8" partIconeShiftCompact="8" partIconeShiftOriginal="8" iconsWidth="34" spaceIconeText="10" trashShift="8" dirShift="8" transparent="1" scrollbarMode="showOnDemand" scrollbarWidth="10" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarSliderBorderWidth="1" itemCornerRadius="12" />
+  <widget name="waitingtext" position="40,534" size="1840,450" zPosition="5" font="Regular;36" halign="center" valign="center" transparent="1" />
+  <widget name="chosenletter" position="40,534" size="1840,450" foregroundColor="yellow" font="Regular;84" halign="center" valign="center" transparent="1" zPosition="6" />
+  <!-- Bottom status & action buttons -->
+  <widget name="movie_sort" pixmaps="icons/az.png,icons/newtop.png,icons/shuffle.png,icons/za.png,icons/oldtop.png,icons/faz.png,icons/fza.png,icons/default.png" position="1280,1018" zPosition="10" size="45,24" transparent="1" alphatest="on" />
+  <widget name="movie_off" pixmaps="icons/ask.png,icons/movielist.png,icons/quit.png,icons/pause.png,icons/playlist.png,icons/playlistquit.png,icons/loop.png,icons/rep.png" position="1280,1046" zPosition="10" size="45,24" transparent="1" alphatest="on" />
+  <ePixmap pixmap="buttons/media_button.png" position="1373,1014" size="300,60" zPosition="5" alphatest="blend" transparent="1" />
+  <widget source="key_menu" render="Label" position="1700,1018" size="64,52" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="10" />
+  <widget source="key_info" render="Label" position="1774,1018" size="64,52" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="10" />
+  <eLabel name="" position="1844,1018" size="52,52" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="10" text="EXIT" />
+</screen>
+<screen name="MoviePlayer" position="center,center" size="1920,1080" title="InfoBar" backgroundColor="transparent" flags="wfNoBorder" alphatest="on">
+  <panel name="mediaplayertemp" />
+  <!-- Main movie info -->
+  <widget source="session.CurrentService" render="AglareInfoEvents" emc="on" position="50,45" size="1040,230" font="Regular;23" transparent="1" zPosition="5" />
+  <!-- Logo -->
+  <widget source="session.CurrentService" render="AglareLogo" emc="on" position="1565,45" size="300,150" transparent="1" zPosition="10"  alphatest="blend" />
+  <!-- Backdrop card -->
+  <eLabel position="35,450" size="640,375" backgroundColor="#a0101010" cornerRadius="32" zPosition="-3" />
+  <widget source="session.CurrentService" render="AglareBackdrop" emc="on" position="50,465" size="610,343" zPosition="2" cornerRadius="30" />
+  <!-- Cast cards - 8 -->
+  <eLabel position="700,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="805,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="910,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1015,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1120,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1225,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1330,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <eLabel position="1435,682" size="95,145" backgroundColor="#70101010" cornerRadius="16" zPosition="10" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="0" position="705,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="1" position="810,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="2" position="915,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="3" position="1020,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="4" position="1125,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="5" position="1230,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="6" position="1335,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <widget source="session.CurrentService" render="AglareCast" emc="on" cast="7" position="1440,690" size="85,128" zPosition="20" cornerRadius="14" />
+  <!-- Poster card -->
+  <eLabel position="1650,470" size="240,350" backgroundColor="#a0101010" cornerRadius="34" zPosition="-3" />
+  <widget source="session.CurrentService" render="AglareStar" emc="on" position="1670,490" size="200,20" zPosition="12" transparent="1" />
+  <widget source="session.CurrentService" render="AglarePoster" emc="on" position="1670,515" size="200,300" zPosition="8" cornerRadius="30" />
+</screen>

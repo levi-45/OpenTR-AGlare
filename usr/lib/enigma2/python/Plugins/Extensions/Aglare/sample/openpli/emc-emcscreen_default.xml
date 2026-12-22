@@ -1,0 +1,56 @@
+
+<screen name="MovieSelection" position="0,0" size="1920,1080" title="Select a movie" backgroundColor="background" flags="wfNoBorder">
+  <eLabel backgroundColor="wpmc" cornerRadius="0" position="0,0" size="1920,1080" zPosition="-99" />
+  <eLabel backgroundColor="buttonsc" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
+  <eLabel name="" position="31,30" size="1218,977" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" foregroundColor="mcolor2" />
+  <ePixmap pixmap="top_logo.png" position="42,39" size="40,40" alphatest="on" transparent="1" zPosition="98" />
+  <widget source="Title" render="Label" position="90,34" size="1138,52" font="Regular;34" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
+  <eLabel backgroundColor="buttonsc" cornerRadius="3" position="42,92" size="1196,3" zPosition="5" />
+  <panel name="timedate" />
+  <panel name="ScreenTemplateAllColorButtons_menu" />
+  <widget name="DescriptionBorder" position="0,0" size="0,0" />
+  <widget name="list" position="50,104" size="1180,890" fontName="Regular" itemHeights="110,76,50" fontSizesOriginal="32,24,24" fontSizesCompact="30,24" fontSizesMinimal="30,26" pbarShift="14" pbarHeight="22" pbarLargeWidth="78" spaceLeft="8" spaceRight="10" columnsOriginal="280,300" columnsCompactDescription="260,240,260" compactColumn="300" treeDescription="260" partIconeShiftMinimal="8" partIconeShiftCompact="8" partIconeShiftOriginal="8" iconsWidth="34" spaceIconeText="10" trashShift="8" dirShift="8" transparent="1" scrollbarMode="showOnDemand" scrollbarWidth="10" scrollbarSliderForegroundColor="mcolor5" scrollbarSliderBorderColor="mcolor2" scrollbarSliderBorderWidth="1" itemCornerRadius="10" />
+  <widget name="waitingtext" position="50,104" size="1180,890" font="Regular;36" halign="center" valign="center" transparent="1" zPosition="4" />
+  <widget name="chosenletter" position="50,104" size="1180,890" foregroundColor="yellow" font="Regular;84" halign="center" valign="center" transparent="1" zPosition="4" />
+  <widget source="session.VideoPicture" render="Pig" position="1274,104" size="622,350" zPosition="20" backgroundColor="transparent" transparent="0" cornerRadius="14" />
+  <widget source="session.CurrentService" render="Label" position="1274,468" size="622,40" font="Regular;28" foregroundColor="green" transparent="1" halign="left" valign="center" noWrap="1" zPosition="10">
+    <convert type="ServiceName">Name</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Progress" position="1274,516" size="622,12" backgroundColor="progbg" foregroundColor="mcolor5" cornerRadius="6" zPosition="10">
+    <convert type="ServicePosition">Position</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1274,536" size="200,36" backgroundColor="background" transparent="1" zPosition="10" font="Regular;28" valign="center" halign="left">
+    <convert type="ServicePosition">Position,ShowHours</convert>
+  </widget>
+  <widget source="session.CurrentService" render="Label" position="1696,536" size="200,36" backgroundColor="background" transparent="1" zPosition="10" font="Regular;28" valign="center" halign="right" foregroundColor="yellow">
+    <convert type="ServicePosition">Remaining,Plus,ShowHours</convert>
+  </widget>
+  <eLabel backgroundColor="mcolor4" position="1274,582" size="622,2" zPosition="5" />
+  <widget source="Service" render="Label" position="1274,594" size="622,40" font="Bold;30" foregroundColor="yellow" backgroundColor="background" transparent="1" valign="center" halign="left" noWrap="1" zPosition="10">
+    <convert type="EventName">Name</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1274,640" size="460,36" font="Regular;26" backgroundColor="background" transparent="1" valign="center" halign="left" noWrap="1" zPosition="10">
+    <convert type="MovieInfo">RecordServiceName</convert>
+  </widget>
+  <widget source="Service" render="Label" position="1746,640" size="150,36" font="Regular;26" halign="right" valign="center" backgroundColor="background" transparent="1" zPosition="10">
+    <convert type="ServiceTime">Duration</convert>
+    <convert type="ClockToText">AsLength</convert>
+  </widget>
+  <widget name="moviedetails" position="1274,680" size="622,34" font="Regular;24" foregroundColor="cyan2" backgroundColor="background" transparent="1" valign="center" halign="left" noWrap="1" zPosition="10" />
+  <widget source="Service" render="AglareRunningText" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" position="1274,722" size="622,226" font="Regular;26" backgroundColor="background" transparent="1" valign="top" halign="left" zPosition="10">
+    <convert type="EventName">ExtendedDescription</convert>
+  </widget>
+  <widget name="freeDiskSpace" position="1274,960" size="460,40" zPosition="10" font="Regular;28" valign="center" halign="left" backgroundColor="background" transparent="1" />
+  <widget source="Service" render="Label" position="1746,960" size="150,40" font="Regular;28" halign="right" valign="center" backgroundColor="background" transparent="1" zPosition="10" foregroundColor="cyan2">
+    <convert type="MovieInfo">FileSize</convert>
+  </widget>
+  <widget name="movie_sort" pixmaps="icons/az.png,icons/newtop.png,icons/shuffle.png,icons/za.png,icons/oldtop.png,icons/faz.png,icons/fza.png,icons/default.png" position="1280,1018" zPosition="10" size="45,24" transparent="1" alphatest="on" />
+  <widget name="movie_off" pixmaps="icons/ask.png,icons/movielist.png,icons/quit.png,icons/pause.png,icons/playlist.png,icons/playlistquit.png,icons/loop.png,icons/rep.png" position="1280,1046" zPosition="10" size="45,24" transparent="1" alphatest="on" />
+  <ePixmap pixmap="buttons/media_button.png" position="1373,1014" size="300,60" zPosition="5" alphatest="blend" transparent="1" />
+  <widget source="key_menu" render="Label" position="1700,1018" size="64,52" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="10" />
+  <widget source="key_info" render="Label" position="1774,1018" size="64,52" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="10" />
+  <eLabel name="" position="1844,1018" size="52,52" backgroundColor="mcolor4" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular;17" zPosition="10" text="EXIT" />
+</screen>
+<screen name="MoviePlayer" position="center,center" size="1920,1080" title="InfoBar" backgroundColor="transparent" flags="wfNoBorder" alphatest="on">
+  <panel name="mediaplayertemp" />
+</screen>
