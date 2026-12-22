@@ -61,23 +61,23 @@
     </widget>
   </screen>
   <screen name="menudesc" flags="wfNoBorder">
-    <widget source="description" render="Label" position="36,941" size="890,60" conditional="description" font="Regular; 24" valign="center" halign="left" backgroundColor="background" transparent="1" zPosition="44">
+    <widget source="description" render="Label" position="36,928" size="890,50" conditional="description" font="Regular; 24" valign="center" halign="left" backgroundColor="background" transparent="1" zPosition="44">
       <convert type="ConditionalShowHide" />
     </widget>
   </screen>
   <screen name="menusep" flags="wfNoBorder">
-    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="36,932" size="400,3" zPosition="99" />
-    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="524,932" size="400,3" zPosition="99" />
-    <eLabel name="" position="416,916" size="132,40" font="icomoon; 36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+    <eLabel backgroundColor="mcolor2,white,horizontal" cornerRadius="3" position="36,916" size="400,3" zPosition="99" />
+    <eLabel backgroundColor="white,mcolor2,horizontal" cornerRadius="3" position="524,916" size="400,3" zPosition="99" />
+    <eLabel name="" position="416,900" size="132,40" font="icomoon; 36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
   </screen>
   <screen name="2menulist45" flags="wfNoBorder">
-    <widget name="list" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular;30" halign="left" valign="center" padding="15,6" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <widget name="list" position="36,98" size="890,875" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular;30" halign="left" valign="center" padding="15,6" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
   </screen>
   <screen name="3menulist45" flags="wfNoBorder">
-    <widget name="menu" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular;30" halign="left" valign="center" padding="15,10" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <widget name="menu" position="36,98" size="890,875" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular;30" halign="left" valign="center" padding="15,10" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
   </screen>
   <screen name="configlist45" flags="wfNoBorder">
-    <widget name="config" position="36,98" size="890,900" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular;30" valign="center" padding="15,6" itemCornerRadius="8" itemCornerRadiusSelected="8" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
+    <widget name="config" position="36,98" size="890,875" itemHeight="50" enableWrapAround="1" transparent="1" font="Regular;30" valign="center" padding="15,6" itemCornerRadius="8" itemCornerRadiusSelected="8" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" scrollbarMode="showOnDemand" scrollbarForegroundColor="mcolor5" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" />
   </screen>
   <screen name="ScreenPath" flags="wfNoBorder">
     <widget source="ScreenPath" render="Label" position="30,4" size="1380,22" backgroundColor="background" transparent="1" zPosition="1" font="Regular;19" valign="center" halign="left" />

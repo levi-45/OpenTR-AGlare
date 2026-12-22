@@ -8,12 +8,12 @@
   <eLabel backgroundColor="buttonsc,yellow,buttonsc,horizontal" cornerRadius="3" position="662,994" size="280,8" zPosition="-11" />
   <eLabel backgroundColor="buttonsc,blue,buttonsc,horizontal" cornerRadius="3" position="972,994" size="280,8" zPosition="-11" />
   <eLabel backgroundColor="buttonsc,buttonsc,buttonsc,vertical" cornerRadius="30" position="20,992" size="1880,58" zPosition="-80" />
-  <widget source="ServiceEvent" render="AglareNextEpgInfo2" position="970,673" size="920,290" zPosition="3" font="Regular; 26" transparent="1" backgroundColor="background" NumberOfItems="10" timeColor="yellow" />
+  <widget source="ServiceEvent" render="AglareNextEpgInfo2" position="970,664" size="920,272" zPosition="3" font="Regular; 26" transparent="1" backgroundColor="background" NumberOfItems="10" timeColor="yellow" />
   <eLabel backgroundColor="white,mcolor3,horizontal" cornerRadius="3" position="970,468" size="920,3" zPosition="99" />
   <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" cornerRadius="0" position="0,0" size="1920,1080" zPosition="-99" />
   <widget source="Title" render="Label" position="36,32" size="890,52" font="Regular; 32" noWrap="1" transparent="1" valign="center" zPosition="1" halign="left" />
   <!--channelselectionmodification/-->
-  <widget name="list" position="36,94" size="890,900" serviceItemHeight="50" serviceNumberFont="Regular;30" serviceNameFont="Regular;30" serviceInfoFont="Regular;28" foregroundColor="white" colorServiceDescription="#77ca5b" colorServiceDescriptionSelected="#D3D3D3" colorServiceStreamed="green" foregroundColorServiceNotAvail="#444444" colorEventProgressbarBorderSelected="white" colorEventProgressbarBorder="white" zPosition="4" transparent="1" halign="left" itemHeight="50" picServiceEventProgressbar="main/chprogressbar.png" progressBarWidth="100" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" backgroundColorMarked="#00131a1d" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" foregroundColorSelected="#32CD32" itemCornerRadius="10" />
+  <widget name="list" position="36,94" size="890,880" serviceItemHeight="50" serviceNumberFont="Regular;30" serviceNameFont="Regular;30" serviceInfoFont="Regular;28" foregroundColor="white" colorServiceDescription="#77ca5b" colorServiceDescriptionSelected="#D3D3D3" colorServiceStreamed="green" foregroundColorServiceNotAvail="#444444" colorEventProgressbarBorderSelected="white" colorEventProgressbarBorder="white" zPosition="4" transparent="1" halign="left" itemHeight="50" picServiceEventProgressbar="main/chprogressbar.png" progressBarWidth="100" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" backgroundColorMarked="#00131a1d" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" foregroundColorSelected="#32CD32" itemCornerRadius="10" />
   <!--channelselectionmodification/-->
   <widget source="ServiceEvent" render="Picon" position="1048,80" size="230,132" transparent="1" alphatest="blend" zPosition="22">
     <convert type="ServiceName">Reference</convert>
@@ -67,9 +67,9 @@
   <eLabel name="" position="1778,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="INFO" />
   <eLabel name="" position="1838,996" size="50,50" backgroundColor="mcolor3,mcolor4,vertical" halign="center" valign="center" transparent="0" cornerRadius="26" font="Regular; 17" zPosition="1" text="EXIT" />
   <eLabel name="" position="1368,622" size="132,40" font="icomoon; 36" text="" transparent="1" valign="center" halign="center" zPosition="99" />
-  <widget source="ServiceEvent" render="Label" position="1000,976" size="905,34" font="Bold; 28" backgroundColor="background" transparent="1" noWrap="1" zPosition="8" valign="top">
+  <widget source="ServiceEvent" render="Label" position="1000,946" size="905,34" font="Bold; 28" backgroundColor="background" transparent="1" noWrap="1" zPosition="8" valign="top">
     <convert type="AglareEventName2">PrimeTimeWithDuration</convert>
   </widget>
-  <eLabel name="" position="970,976" size="30,30" font="icomoon; 24" text="" transparent="1" valign="center" halign="center" zPosition="99" />
+  <eLabel name="" position="970,946" size="30,30" font="icomoon; 24" text="" transparent="1" valign="center" halign="center" zPosition="99" />
   <eLabel name="" position="970,332" size="40,40" font="icomoon; 30" text="" halign="center" zPosition="99" transparent="1" />
 </screen>

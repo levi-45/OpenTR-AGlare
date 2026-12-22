@@ -210,7 +210,7 @@ class AglareBoxInfo(Poll, Converter, object):
                                 "Welcome to opendroid", "Welcome to openspa",
                                 "Welcome to hyperion", "Welcome to pkteam",
                                 "Welcome to hdsatelit", "Welcome to hd satelit",
-                                r"\n", r"\l", r"\\"
+                                "Welcome to opentr", r"\m", r"\n", r"\l", r"\\"
                             ]:
                                 clean_line = clean_line.replace(r, "")
 
@@ -229,6 +229,7 @@ class AglareBoxInfo(Poll, Converter, object):
                     "Openvix": ("displaydistro", "imgversion", "imagebuild", " "),
                     "Openhdf": ("displaydistro", "imgversion", "imagebuild", " r"),
                     "Pure2": ("displaydistro", "imgversion", "imagedevbuild", " - R "),
+                    "Opentr": ("displaydistro", "imgversion", "", ""),
                     "Openatv": ("displaydistro", "imgversion", "", ""),
                     "Openspa": ("displaydistro", "imgversion", "", ""),
                     "Hyperion": ("displaydistro", "imgversion", "", ""),
@@ -271,7 +272,11 @@ class AglareBoxInfo(Poll, Converter, object):
                 distro = (BoxInfo.getItem("displaydistro") or "").upper()
                 distro_id = (BoxInfo.getItem("distro") or "").lower()
 
-                if distro == "PURE2":
+                if distro == "OPENTR" or distro_id == "opentr":
+                    v = BoxInfo.getItem("imgversion") or BoxInfo.getItem("imageversion") or ""
+                    software = ("OpenTR %s" % v).strip()
+
+                elif distro == "PURE2":
                     v = BoxInfo.getItem("imgversion") or ""
                     b = BoxInfo.getItem("imagedevbuild") or ""
                     software = "%s %s-%s" % (distro, v, b)

@@ -5,7 +5,7 @@
   <eLabel backgroundColor="wpuc,wpmc,wplc,vertical" position="0,0" size="1920,1080" zPosition="-98" />
   <eLabel position="31,30" size="901,955" zPosition="-90" cornerRadius="18" backgroundColor="mcolor2" />
   <!--channelselectionmodification/-->
-  <widget name="list" position="36,94" size="890,900" zPosition="4" transparent="1" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" backgroundColorMarked="#00131a1d" foregroundColor="white" foregroundColorSelected="yellow" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" serviceNumberFont="Regular;30" serviceNameFont="Regular;30" serviceInfoFont="Regular;28" colorServiceDescription="mint" colorServiceDescriptionSelected="white" colorServiceStreamed="green" foregroundColorServiceNotAvail="#444444" progressbarBorderWidth="1" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa" />
+  <widget name="list" position="36,94" size="890,880" zPosition="4" transparent="1" scrollbarMode="showAlways" scrollbarForegroundColor="mcolor5" scrollbarBackgroundColor="black" scrollbarBorderColor="mcolor2" scrollbarWidth="10" scrollbarBorderWidth="1" scrollbarRadius="5" backgroundColorMarked="#00131a1d" foregroundColor="white" foregroundColorSelected="yellow" itemGradientSelected="mcolor6,mcolor5,mcolor6,vertical" itemCornerRadius="10" itemCornerRadiusSelected="10" serviceNumberFont="Regular;30" serviceNameFont="Regular;30" serviceInfoFont="Regular;28" colorServiceDescription="mint" colorServiceDescriptionSelected="white" colorServiceStreamed="green" foregroundColorServiceNotAvail="#444444" progressbarBorderWidth="1" serviceNotAvailColor="#00444444" serviceNotAvailColorSelected="#00444444" recordColor="#00b40431" recordColorSelected="#00ff4444" streamColor="#0000ff00" streamColorSelected="#0000ff00" pseudoColor="#0041b1ec" pseudoColorSelected="#0041b1ec" fallbackColor="#00777777" fallbackColorSelected="#00aaaaaa" />
   <!--channelselectionmodification/-->
   <widget source="ServiceEvent" render="Picon" position="1048,80" size="230,132" transparent="1" alphatest="blend" zPosition="22">
     <convert type="ServiceName">Reference</convert>
@@ -65,8 +65,8 @@
   <widget source="ServiceEvent" render="AglarePoster" nexts="1" position="1202,672" size="200,300" cornerRadius="20" zPosition="95" />
   <widget source="ServiceEvent" render="AglarePoster" nexts="2" position="1456,672" size="200,300" cornerRadius="20" zPosition="95" />
   <widget source="ServiceEvent" render="AglarePoster" nexts="3" position="1686,672" size="200,300" cornerRadius="20" zPosition="95" />
-  <eLabel position="970,976" size="30,30" font="icomoon;24" text="" transparent="1" valign="center" halign="center" zPosition="99" foregroundColor="gold" />
-  <widget source="ServiceEvent" render="Label" position="1000,976" size="905,34" font="Bold;28" backgroundColor="background" transparent="1" noWrap="1" zPosition="8" foregroundColor="gold" valign="top">
+  <eLabel position="970,946" size="30,30" font="icomoon;24" text="" transparent="1" valign="center" halign="center" zPosition="99" foregroundColor="gold" />
+  <widget source="ServiceEvent" render="Label" position="1000,946" size="905,34" font="Bold;28" backgroundColor="background" transparent="1" noWrap="1" zPosition="8" foregroundColor="gold" valign="top">
     <convert type="AglareEventName2">PrimeTimeWithDuration</convert>
   </widget>
   <widget source="session.VideoPicture" render="Pig" position="1386,120" zPosition="20" size="500,282" backgroundColor="transparent" transparent="0" />
